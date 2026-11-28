@@ -1,3 +1,8 @@
+---
+title: "Tensions: issue tracking and team discussions"
+description: Tensions handle issue tracking and team discussions in Fractale. Learn the five tension types, labels, assignees, closing and who gets notified.
+---
+
 <style>
 g { color: #1ca64c }
 b { color: #209cee }
@@ -6,35 +11,34 @@ r { color: #ff5338 }
 pr { color: #375a7f }
 </style>
 
-# Tensions
+# Tensions: issue tracking and team discussions
+
+Tensions handle issue tracking and team discussions in Fractale: a [tension](glossary.md#tension) is a discussion thread sent to a circle or a role to share, track and keep a record of a task, an issue, an idea or a question.
+
+--8<-- "tension-life.html"
+The life of a tension: a role sends it to a circle, people comment on it, then it is closed.
 
 ## Definition
 
-Twitter use tweets, Gmail use e-mails, Fractale use tensions. A tension is a general communication object that is akin to an email and can be sent to any circle in Fractale. They are particularly suit to share, track and keep record of tasks, issues, ideas or questions.
-Philosophically, a tension is defined as the distance between where you are and where you want to be.
-A tension belong to a certain type according to the problem to deal with. There are five different types:
+Twitter uses tweets, Gmail uses emails, Fractale uses tensions. A tension is a general communication object, akin to an email, that can be sent to any circle or role.
+Philosophically, a tension is the distance between where you are and where you want to be.
 
-* **<g>Operational</g>**: A general category of tension for everyday activities. it could be a task, an issue or whatever that needs to be share in an organisation.
-* **<b>Governance</b>**: For topics related to governance, organisational structure, mandates, etc.
-* **<o>Help</o>**: For help requests, questions or clarifications.
-* **<r>Alert</r>**: For alert requests, internal communication.
-* **<pr>Announcement</pr>**: For announcement, external communication.
+A tension has a type, according to the problem it deals with. There are five types:
 
-Each tension type has a notification policy and an access policy which limit respectively who will be notified at tension creation and who can do it.
+* **<g>Operational</g>**: the general type for everyday activities: a task, an issue or anything that needs to be shared in the organisation.
+* **<b>Governance</b>**: for topics about governance, the organisational structure, mandates, etc.
+* **<o>Help</o>**: for help requests, questions or clarifications.
+* **<r>Alert</r>**: for alerts and internal communication. Sending one needs [Coordinator](circle.md#coordinator) rights on the receiving circle.
+* **<pr>Announcement</pr>**: for announcements and external communication. It is sent to the root circle only, by a Coordinator.
 
-Furthermore, tensions can be closed when they are solved, or reopen if needed. Closed tensions are not visible in default view, yet they can be searched and displayed.
+Each type has a notification policy and an access policy, which set who is notified when the tension is created and who can create it.
 
-User-defined labels can be attached to it which gives visual hints and filtering capabilities. 
+Tensions are closed when they are solved, and can be reopened if needed. Closed tensions are hidden in the default view, but they can still be searched and displayed.
 
-Users can be assigned to tensions if they are in charge of them.
+Labels can be attached to a tension, for visual hints and filtering. People in charge of a tension can be assigned to it.
 
 ## Notifications
 
-When a tension is created, notifications will be sent to a set of user which depends on the type of tension created:
-
-- For **Operational**, **Governance** and **Help** tensions, notifications will be sent to users who have a role (lead link) in the targeted circle.
-- For **Alert** tensions, notifications will be sent to all members below the targeted circle (including all sub-circles recursively). If the recipient is the root circle, all member including [Guest](circle.md#guest) will be notified. Otherwise, this will include the roles lead links.
-- For **Announcement** tensions, notifications will be sent to all users that watch the organisation.
-
-
-Once a tension is created, it has a discussion thread with a list of subscribed users. Users can subscribe or unsubscribe to a tension if they have read access to it. A subscribed users will be notify of new comments or status changes. At tension creation only its author is subscribed by default.
+At creation, an **Operational**, **Governance** or **Help** tension notifies the people involved in the receiving circle, an **Alert** notifies every member under that circle, and an **Announcement** notifies everyone who watches the organisation.
+After that, the tension's subscribers are notified of new comments and status changes. You are subscribed when you create, comment on, close or reopen a tension, and you can **Subscribe** or **Unsubscribe** at any time.
+See [Notifications and email](notifications.md) for who gets what, and how to receive fewer notifications.

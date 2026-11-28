@@ -1,10 +1,18 @@
 site_name: Fractale documentation
+site_description: Fractale is an open-source self-organisation platform to map circles and roles, discuss in tensions and run projects on kanban boards.
 site_url: https://doc.fractale.co/
 repo_url: https://github.com/fractal6/doc
 repo_name: 'Source' # works with repo_url
 copyright: 'Copyright &copy; 2024 The Fractale Team'
 extra_css:
   - stylesheets/extra.css
+  - stylesheets/f6-anim.css
+
+watch:
+  - scenes
+
+validation:
+  anchors: warn
 
 
 extra:
@@ -21,19 +29,40 @@ extra:
       name: Chat on matrix
 
 nav:
-  - Introduction: index.md
-  - Role & Circle: circle.md
-  - Tension: tension.md
-  - Quick Help: _shorts/help.md
-  - Developer FAQ: faq_dev.md
+  - Home: index.md
+  - Get started:
+    - How it works: start/how-it-works.md
+    - Quick start: start/quickstart.md
+    - "What can I do?": start/what-can-i-do.md
+  - Guides:
+    - guides/index.md
+    - Solo, ideas and projects: guides/solo.md
+    - Run a project with a board: guides/project-board.md
+    - Design your organisation layout: guides/organisation-layout.md
+    - Organisation types and hierarchies: guides/organisation-types.md
+  - Features:
+    - Tensions: tension.md
+    - Circles, roles and permissions: circle.md
+    - Projects and boards: projects.md
+    - Invitations and membership: invitations.md
+    - Notifications and email: notifications.md
+    - Quick help: _shorts/help.md
+    - Glossary: glossary.md
+  - Developers: faq_dev.md
 
 theme:
   name: material
   logo: assets/logo.png
   custom_dir: overrides
   features:
-    - toc.integrate
     - announce.dismiss
+    - navigation.tabs
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
   palette:
     - scheme: slate
       primary: teal
@@ -59,6 +88,28 @@ plugins:
         - locale: fr
           name: Français
           build: true
+          site_name: Documentation Fractale
+          site_description: Fractale est une plateforme d'auto-organisation open source pour cartographier cercles et rôles, discuter en tensions et piloter des projets en kanban.
+          nav_translations:
+            Home: Accueil
+            Get started: Démarrer
+            How it works: Comment ça marche
+            Quick start: Démarrage rapide
+            "What can I do?": "Que puis-je faire ?"
+            Guides: Guides
+            Solo, ideas and projects: Solo, idées et projets
+            Run a project with a board: Piloter un projet avec un tableau
+            Design your organisation layout: Concevoir la structure de votre organisation
+            Organisation types and hierarchies: Types d'organisation et hiérarchies
+            Features: Fonctionnalités
+            Tensions: Tensions
+            Circles, roles and permissions: Cercles, rôles et permissions
+            Projects and boards: Projets et tableaux
+            Invitations and membership: Invitations et adhésion
+            Notifications and email: Notifications et email
+            Quick help: Aide rapide
+            Glossary: Glossaire
+            Developers: Développeurs
 
 markdown_extensions:
   - tables
@@ -71,4 +122,17 @@ markdown_extensions:
         custom_icons:
           - overrides/.icons
   - toc:
-      baselevel: 1
+      permalink: true
+  - admonition
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.snippets:
+      base_path: [scenes]
+      check_paths: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format

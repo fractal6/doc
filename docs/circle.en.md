@@ -1,77 +1,123 @@
-## Circles
+---
+title: Circles, roles and permissions
+description: Circles, roles and permissions in Fractale. Who sees a circle, what Peers, Coordinators, Guests, Members and Owners can do, and how governance modes work.
+---
 
-A ***"Circle"*** is a space for organizing Roles, Policies and sub-Circles around a common purpose.
+# Circles, roles and permissions
 
-The visibility of a circle determine who have access to its content.
+Circles, roles and permissions decide who sees what and who can change what: a [circle](glossary.md#circle) groups roles around a purpose, and each [role](glossary.md#role) has an authority, Peer or Coordinator.
 
-* a **Public** circle means that the circle content is publicly accessible. 
-* a **Private** circle means that only members of an organisation has access to it.
-* a **Secret** circle means only roles inside that circle has access to it.
+```mermaid
+graph TD
+  root(("Organisation (root circle)")) --> ops(("Operations circle"))
+  root --> owner["Owner"]
+  ops --> coordo["Coordinator role"]
+  ops --> peer1["Peer role"]
+  ops --> peer2["Peer role"]
+  root --> guest["Guest, no role"]
+```
 
-## Roles
+## Circles { #circles }
 
-From the [Holacracy](https://github.com/holacracyone) definition, a  ***"Role"*** is an organisational construct that a person can fill and then energize on behalf of the Organisation. Whoever fills a Role is a ***"Role Lead"*** for that Role.
+A circle is a space that organises roles, policies and sub-circles around a common purpose.
 
-A Role definition consists of a descriptive name and one or more of the following:
+Its visibility sets who can access its content:
 
-1. a ***"Purpose"***, which is a capacity, potential, or goal that the Role will pursue or express.
-2. one or more ***"Domains"***, which are assets, processes, or other things the Role may exclusively control and regulate as its property, for its Purpose.
-3. one or more ***"Accountabilities"***, which are ongoing activities the Role will manage and enact in service of other Roles or to support its Purpose.
+* **Public**: anyone.
+* **Private**: members of the organisation only, [Guests](#guest) included.
+* **Secret**: only the people who hold a role in that circle.
 
-A Role may also hold ***"Policies"***, which are grants or constraints of authority, or special rules that apply within that Role.
+Changing the visibility of a circle also changes it for the roles directly inside it.
 
+## Roles { #roles }
+
+Following the [Holacracy](https://github.com/holacracyone){:target="_blank"} definition, a ***role*** is an organisational construct that a person can fill and then energise on behalf of the organisation. Whoever fills a role is its ***lead link***.
+
+A role definition, its [mandate](glossary.md#mandate), has a descriptive name and one or more of the following:
+
+1. a ***purpose***: a capacity, potential or goal that the role pursues or expresses.
+2. one or more ***domains***: assets, processes or other things the role may exclusively control and regulate as its property, for its purpose.
+3. one or more ***accountabilities***: ongoing activities the role manages and enacts in service of other roles or to support its purpose.
+
+A role may also hold ***policies***: grants or constraints of authority, or special rules that apply within that role.
 
 ## Membership
 
-In **Fractale**, you can be part of an organisation in different ways that characterized different type of membership. Your membership affects your rights and what resources you can access inside it.  
+Your membership in an organisation sets your access rights and the resources you can reach. It is one of the following.
 
-The membership of an user can be one of the following: 
+#### Guest { #guest }
 
-- **Guest**: When an user is invited to an organisation, and do not play any specific role, they will be set up as a **Guest**. **Guest** have limited access rights.
-- **Member**: If you play at least one role in an organisation, you will be automatically granted as **Member**. The rights of a Member are determined by the role they play.
-- **Owner**: When you create a new organisation, you are automatically set up as an **Owner** of this organisation. **Owners** have the maximal level authority .
+A person who joined the organisation, through an invitation or a join request, but holds no role. A Guest can read the public and private circles, comment on tensions and, if the organisation allows it, create tensions. See [Invitations and membership](invitations.md).
 
-## Authority
+#### Member { #member }
 
-In addition to membership, a user can have one or several **roles** in a organisation. Each role is defined with a level of authority that affect the rights and the resources accessible by the role leader.  
+A person who holds at least one role. Their rights come from the [authority](#authority) of the roles they hold. Leaving the last role turns a Member back into a Guest.
 
-The authority of a role can be one of the following: 
+#### Owner { #owner }
 
-#### Peer
+The person who created the organisation is its Owner. An Owner has Coordinator rights in every circle, whatever the roles they hold. An organisation can have several Owners, and it always keeps at least one.
 
-A Peer role has the following rights within its circle:
+## Authority { #authority }
 
-* creation of tensions and comments.
-* edit its own tensions.
-* close its own tensions.
-* propose draft for mandates edition.
+Besides membership, a person can hold one or several roles. Each role has an authority level that sets what its lead link can do in the circle where the role is defined.
 
-#### Coordinator
+#### Peer { #peer }
 
-A Coordinator role has the same rights of a Peer plus the following rights within its circle (the circle where the role is defined):
+A Peer role has the following rights in its circle:
 
-* invite members
-* change tension type.
-* edit tension labels.
-* edit tension assignees.
-* move tensions.
-* creation of roles and sub-circles.
-* edit circles and roles properties.
-* publish mandate modifications.
+* create tensions and comments.
+* edit, close and reopen its own tensions, or the ones it is assigned to.
+* propose changes to mandates.
 
+#### Coordinator { #coordinator }
+
+A Coordinator role has the rights of a Peer, plus the following rights in its circle:
+
+* invite people to the roles of the circle.
+* edit, label, close and reopen any tension sent to the circle.
+* assign people to tensions and move tensions.
+* create roles and sub-circles.
+* edit circle and role properties: mandate, authority, visibility and governance mode.
+* publish mandate changes.
+* create projects, labels and templates.
+
+Inviting someone into the organisation itself needs Coordinator rights on the root circle, or to be an Owner. See [Invitations and membership](invitations.md).
+
+### Rights matrix
+
+What each person can do in one circle, in the default **Coordinated** mode:
+
+| Action | Guest | Peer | Coordinator | Owner |
+|---|---|---|---|---|
+| Create a tension | If allowed[^guest] | Yes | Yes | Yes |
+| Comment on a tension | Yes | Yes | Yes | Yes |
+| Edit, close or reopen own or assigned tensions | Yes | Yes | Yes | Yes |
+| Edit, label, close or reopen any tension of the circle | No | No | Yes | Yes |
+| Assign people to a tension | No | No | Yes | Yes |
+| Send an **Alert** to the circle | No | No | Yes | Yes |
+| Create and edit roles and sub-circles | No | No | Yes | Yes |
+| Publish mandate changes | No | No | Yes | Yes |
+| Invite someone to a role | No | No | Yes | Yes |
+| Create projects, labels and templates | No | No | Yes | Yes |
+
+[^guest]: When the organisation setting **Guests can create tensions** is on, which is the default.
+
+See [What can I do?](start/what-can-i-do.md) for the same rights across the whole organisation.
 
 ## Scope of authority
 
-The authority given by a role (and so the rights that a given user has with this authority) exists in a scope delimited by circles, as follows:
+The authority given by a role applies within the circles, as follows:
 
-- If a circle has no Coordinator role, then all Coordinators in parent circles have authority on that circle (ie can edit it).
-- if a circle has one or more Coordo roles, only they (+ the Owner role) can edit that circle.
-## Governance
+- If a circle has one or more Coordinator roles, only their lead links, and the Owners, have Coordinator rights on that circle.
+- If a circle has no Coordinator role, the Coordinators of the closest parent circle that has one have authority on it.
 
-Circles are defined with a governance mode among:
-- **Coordinated**
-- **Agile**
+## Governance { #governance }
 
-The **Coordinated** mode is the one used by default when creating a circle, but this remains editable at creation or afterwards. It corresponds to the difference in authority between the **Peer** and **Coordinator** specified in the previous section.
+Each circle has a governance mode:
 
-The **Agile** model allows the creation of circles in which the Peer role has the same authority as the Coordinators within the circle. This is useful when you want to give extended rights to members in a circle without them being a coordinator within the organization.
+- **Coordinated**: Coordinator roles have the governance authority.
+- **Agile**: all roles have equal governance authority.
+
+**Coordinated** is the default when creating a circle; it can be changed at creation or later. It applies the difference between **Peer** and **Coordinator** described above.
+
+**Agile** gives every role of the circle the Coordinator rights in that circle. This is useful to give extended rights to the members of a circle without making them Coordinators of the organisation. Creating projects, labels and templates still needs a Coordinator role.

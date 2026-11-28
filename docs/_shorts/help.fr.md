@@ -1,4 +1,6 @@
-## Définitions
+## Organisation
+
+### Définitions
 
 **organisation** (fractale) : un groupe d'humains partageant une raison d'être commune (cercle racine ou ancre) composé de roles et de cercles.  
 
@@ -26,11 +28,11 @@ Chaque type de tension a une politique de notification et une politique d'accès
 Voir [la section tension](https://doc.fractale.co/tension) pour en apprendre plus.
 
 
-## Créer une organisation
+### Créer une organisation
 
 Cliquez sur le bouton + dans le coin supérieur droit de la page. Cliquez ensuite sur le bouton 'Créer une nouvelle organisation'.
 
-## Processus de gouvernance
+### Processus de gouvernance
 
 Le processus de gouvernance permet de définir la portée des droits associés au roles dans l'organisation. Il existe deux processus de gouvernance :
 
@@ -62,7 +64,7 @@ Dans le mode agile les rôles ont les droits suivant au sein de leurs cercles :
 Note: les droits d'un rôle associé à un cercle sont hérité dans les sous-cercles qui ne possède pas rôles
 
 
-## Navigation dans l'organisation
+### Navigation dans l'organisation
 
 Sur l'onglet de vue d'ensemble de l'organisation, vous pouvez naviguer dans votre organisation en cliquant sur un rôle ou un cercle. Le **focus** sera actualisé ainsi que :
 
@@ -71,14 +73,14 @@ Sur l'onglet de vue d'ensemble de l'organisation, vous pouvez naviguer dans votr
 * les activités récentes du cercle
 
 
-## Créer et éditer des labels
+### Créer et éditer des labels
 
 Dans le **panneau de paramètres**, le *menu labels* vous permet de créer, éditer et supprimer des labels.
 
 Notez que les labels sont définis au niveau du cercle. Les labels qui peuvent être attachés à une tension sont ceux qui appartiennent à son destinataire, plus tous les labels définis à un niveau supérieur. En d'autres termes, les cercles enfants héritent des labels de leurs parents.
 
 
-## Créer et éditer des rôles modèles
+### Créer et éditer des rôles modèles
 
 Dans le **panneau de paramètres**, le *menu rôles* vous permet de créer, éditer et supprimer des rôles.
 
@@ -89,11 +91,13 @@ Ceci est utile lorsque vous voulez créer plusieurs rôles identiques dans diff�
 Notez que les rôles modèles sont définis au niveau du cercle. Lorsque vous créez un rôle, vous pourrez utiliser les rôles modèles qui sont définis dans ce cercle ou dans n'importe quel cercle parent.
 
 
-## Inviter un membre
+### Inviter un membre
 
 De nouveaux membres peuvent être invités à rejoindre votre organisation. Vous pouvez inviter soit depuis l'onglet **membres**, en cliquant sur le bouton d'invitation, soit depuis le bouton d'invitation dans la carte d'organisation de l'onglet **vue d'ensemble**. Vous pouvez également inviter un nouveau membre à rejoindre un rôle que vous avez créé, bien que vous puissiez inviter des personnes qui sont déjà membres de votre organisation à rejoindre un rôle.
 
-## Créer une tension
+## Tensions
+
+### Créer une tension
 
 Cliquez sur le bouton plus situé dans le coin inférieur droit de l'écran.
 Ou dans le menu arborescent basculable, cliquez sur le bouton plus (+) qui apparaît lorsque vous survolez une ligne.
@@ -101,27 +105,29 @@ Ou dans le menu arborescent basculable, cliquez sur le bouton plus (+) qui appar
 Vous pouvez également créer une tension en cliquant sur l'info-bulle qui apparaît lorsque vous survolez un rôle/cercle dans la carte d'organisation.
 
 
-## Fermer/Rouvrir une tension
+### Fermer/Rouvrir une tension
 
 Une tension peut être fermée ou rouverte à tout moment par les membres ayant des **droits suffisants**, lorsqu'ils la considèrent comme résolue. Les tensions fermées ne sont pas affichées par défaut mais peuvent toujours être consultées en utilisant les bons filtres dans la page des tensions.
 
 
-## Ajouter un commentaire
+### Ajouter un commentaire
 
 Dans une page de tension, vous pouvez ajouter un commentaire à une tension dans le *sous-onglet conversation*.
 
-## Ajouter/supprimer des assignés
+### Ajouter/supprimer des assignés
 
 Dans une page de tension, vous pouvez ajouter/supprimer des assignés en cliquant sur le bouton des assignés dans le panneau de droite.
 
-## Ajouter/Supprimer des labels
+### Ajouter/Supprimer des labels
 
 Dans une page de tension, vous pouvez ajouter/supprimer des labels en cliquant sur le bouton des labels dans le panneau de droite.
 
 Vous pouvez également ajouter des labels lors de la création d'une tension avec le bouton des labels en bas de la page.
 
 
-## Créer un rôle
+## Rôles
+
+### Créer un rôle
 
 Dans le **panneau de vue d'ensemble**, cliquez sur le bouton plus (+) à droite de la barre de recherche. Dans la fenêtre qui s'ouvre, cliquez sur le bouton **Nouveau Rôle**. Vous pouvez entrer les informations du rôle dans le formulaire, puis cliquez sur "Créer le Rôle" pour ajouter le rôle.
 
@@ -130,7 +136,7 @@ Note2 : Pour chaque rôle créé, il y a une tension de gouvernance qui est co-c
 Note3 : Si vous cliquez sur **Soumettre la tension** au lieu de **Créer le Rôle**, seule une tension de gouvernance sera créée mais le rôle ne sera pas ajouté à votre organisation. Vous pouvez toujours l'éditer et l'ajouter plus tard.  
 
 
-## Éditer un rôle
+### Éditer un rôle
 
 Si vous avez des droits suffisants, vous pouvez éditer les propriétés suivantes d'un rôle :
 
@@ -142,7 +148,7 @@ Si vous avez des droits suffisants, vous pouvez éditer les propriétés suivant
 Pour éditer ces propriétés, ouvrez le panneau en cliquant soit sur l'info-bulle (les trois points à droite) qui apparaît au-dessus de chaque cercle dans la carte d'organisation (**onglet vue d'ensemble**), soit depuis le panneau latéral de la tension liée à ce rôle.
 
 
-## Archiver un rôle
+### Archiver un rôle
 
 Dans l'**onglet vue d'ensemble**, cliquez sur le bouton "trois points" (...) à droite de la barre de recherche. Dans le menu qui s'ouvre, cliquez sur l'entrée **archiver le rôle** pour archiver le rôle focalisé (visible uniquement si vous avez les **droits suffisants**).
 
@@ -151,7 +157,7 @@ Vous pouvez également archiver un rôle sur la page de tension du rôle, en cli
 Note : vous pouvez accéder à la page de tension d'un rôle en cliquant sur le bouton Éditer dans le bouton "trois points" (...).
 
 
-## Quitter un rôle
+### Quitter un rôle
 
 Dans l'**onglet vue d'ensemble**, cliquez sur le bouton "trois points" (...) à droite de la barre de recherche. Dans le menu qui s'ouvre, cliquez sur l'entrée **quitter le rôle** pour quitter le rôle focalisé (visible uniquement si vous êtes **lié à** ce rôle).
 
@@ -160,7 +166,9 @@ Vous pouvez également quitter un rôle sur la page de tension du rôle, en cliq
 Note : vous pouvez accéder à la page de tension d'un rôle en cliquant sur le bouton Éditer dans le bouton "trois points" (...).
 
 
-## Créer un cercle
+## Cercles
+
+### Créer un cercle
 
 Dans le panneau Vue d'ensemble, cliquez sur le bouton plus (+) à droite de la barre de recherche. Dans la fenêtre qui s'ouvre, cliquez sur le bouton **Nouveau Sous-Cercle**. Vous pouvez entrer les informations du cercle dans le formulaire, puis cliquez sur "Créer le Cercle" pour ajouter le cercle.
 
@@ -169,7 +177,7 @@ Note2 : Pour chaque cercle créé, il y a une tension de gouvernance qui est co-
 Note3 : Si vous cliquez sur **Soumettre la tension** au lieu de **Créer le Cercle**, seule une tension de gouvernance sera créée mais le cercle ne sera pas ajouté à votre organisation. Vous pouvez toujours l'éditer et l'ajouter plus tard.  
 
 
-## Éditer un cercle
+### Éditer un cercle
 
 Si vous avez des droits suffisants, vous pouvez éditer les propriétés suivantes d'un cercle :
 
@@ -181,7 +189,7 @@ Si vous avez des droits suffisants, vous pouvez éditer les propriétés suivant
 Pour éditer ces propriétés, ouvrez le panneau en cliquant soit dans l'info-bulle (les trois points à droite) qui apparaît au-dessus de chaque cercle, soit depuis le panneau latéral de la tension liée à ce cercle.
 
 
-## Archiver un cercle
+### Archiver un cercle
 
 Dans le panneau Vue d'ensemble, cliquez sur le bouton "trois points" (...) à droite de la barre de recherche. Dans le menu qui s'ouvre, cliquez sur l'entrée **archiver le cercle** pour archiver le cercle focalisé (visible uniquement si vous avez les **droits suffisants**).
 

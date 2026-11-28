@@ -7,7 +7,10 @@ dev:
 install:
 	apt install jq
 	snap install yq
-	pip install -r requirements.txt	
+	uv sync
+
+build:
+	mkdocs build --strict --site-dir public
 
 quickdoc: $(LANGS)
 
@@ -20,7 +23,5 @@ $(LANGS):
 		jq -s > _data/quickdoc.$@.json
 
 	# json doc to markdown
-	# @debug: main level are removed because only one main title "#" per document, 
 	cat _data/quickdoc.$@.json | \
-		jq -r '.[] | (.tasks | map("## " + .header + "\n\n" + .content + "\n" )) | .[]' > docs/_shorts/help.$@.md
-		#jq -r '.[] | ["# " + .name + "\n\n"] +  (.tasks | map("## " + .header + "\n\n" + .content + "\n" )) | .[]' > docs/_shorts/help.$@.md
+		jq -r '.[] | "## " + .name + "\n\n" + (.tasks | map("### " + .header + "\n\n" + .content + "\n") | join("\n"))' > docs/_shorts/help.$@.md

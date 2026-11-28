@@ -1,3 +1,8 @@
+---
+title: "Tensions : suivi des tickets et discussions d'équipe"
+description: Les tensions assurent le suivi des tickets et les discussions d'équipe dans Fractale. Les cinq types, étiquettes, assignés, fermeture et notifications.
+---
+
 <style>
 g { color: #1ca64c }
 b { color: #209cee }
@@ -6,34 +11,34 @@ r { color: #ff5338 }
 pr { color: #375a7f }
 </style>
 
-# Tensions
+# Tensions : suivi des tickets et discussions d'équipe
+
+Les tensions assurent le suivi des tickets et les discussions d'équipe dans Fractale : une [tension](glossary.md#tension) est un fil de discussion adressé à un cercle ou à un rôle pour partager, suivre et garder une trace d'une tâche, d'un problème, d'une idée ou d'une question.
+
+--8<-- "tension-life.html"
+La vie d'une tension : un rôle l'adresse à un cercle, des personnes la commentent, puis elle est fermée.
 
 ## Définition
 
-Twitter utilise des tweets, Gmail utilise des e-mails, Fractale utilise des tensions. Une tension est un objet de communication général qui s'apparente à un email et peut être envoyé à n'importe quel cercle dans Fractale. Elle sont particulièrement adaptées pour partager, suivre et garder une trace des tâches, problèmes, idées ou questions.
-Philosophiquement, une tension est définie comme la distance entre l'endroit où vous êtes et celui où vous voulez être.
-Une tension appartient à un certain type en fonction du problème à traiter. Il existe cinq types différents :
+Twitter a ses tweets, Gmail ses emails, Fractale ses tensions. Une tension est un objet de communication général, proche d'un email, qui peut être adressé à n'importe quel cercle ou rôle.
+Philosophiquement, une tension est l'écart entre là où vous êtes et là où vous voulez être.
 
-* **<g>Opérationnel</g>** : Une catégorie générale de tension pour les activités quotidiennes. Cela peut être une tâche, un problème ou tout ce qui doit être partagé dans une organisation.
-* **<b>Gouvernance</b>** : Pour les sujets relatifs à la gouvernance, la structure de l'organisation, les mandats, etc.
-* **<o>Help</o>** : Pour les demandes d'aide, les questions ou les clarifications.
-* **<r>Alert</r>** : Pour les alertes, communication interne.
-* **<pr>Annonce</pr>** : Pour les annonces, communication externe.
+Une tension a un type, selon le sujet qu'elle traite. Il y en a cinq :
 
-Chaque type de tension a une politique de notification et une politique d'accès limitant respectivement  qui sera notifié lors de la création de la tension et qui peut le faire.
+* **<g>Opérationnel</g>** : le type général pour les activités quotidiennes : une tâche, un problème ou tout ce qui doit être partagé dans l'organisation.
+* **<b>Gouvernance</b>** : pour les sujets de gouvernance, la structure de l'organisation, les mandats, etc.
+* **<o>Question / Aide</o>** : pour les demandes d'aide, les questions ou les clarifications.
+* **<r>Alerte</r>** : pour les alertes et la communication interne. En envoyer une demande les droits de [coordinateur](circle.md#coordinator) sur le cercle destinataire.
+* **<pr>Annonce</pr>** : pour les annonces et la communication externe. Elle est adressée au cercle racine uniquement, par un coordinateur.
 
-En outre, les tensions peuvent être fermées lorsqu'elles sont résolues, ou rouvertes si nécessaire. Les tensions fermées ne sont pas visibles dans la vue par défaut, mais elles peuvent être recherchées et affichées.
+Chaque type a une politique de notification et une politique d'accès, qui fixent qui est notifié à la création de la tension et qui peut la créer.
 
-Des étiquettes définies par l'utilisateur peuvent y être attachées, ce qui donne des indications visuelles et des capacités de filtrage.
+Une tension est fermée quand elle est résolue, et peut être rouverte si besoin. Les tensions fermées sont masquées dans la vue par défaut, mais on peut toujours les rechercher et les afficher.
 
-Les utilisateurs peuvent être affectés à des tensions s'ils en ont la charge.
+On peut attacher des étiquettes à une tension, comme repères visuels et pour filtrer. Les personnes en charge d'une tension peuvent y être assignées.
 
 ## Notifications
 
-Lorsqu'une tension est créée, les notifications seront envoyées à un ensemble d'utilisateurs qui dépend du type de tension créé :
-
-- Pour les tensions **Opérationnel**, **Gouvernance** et **Aide**, les notifications seront envoyées aux utilisateurs qui ont un rôle (lien principal) dans le cercle ciblé.
-- Pour les tensions **Alerte**, les notifications seront envoyées à tous les membres en dessous du cercle ciblé (y compris tous les sous-cercles de manière récursive). Si le destinataire est le cercle racine, tous les membres, y compris [Guest](circle.md#guest), seront notifiés. Sinon, cela inclura les liens principaux des rôles.
-- Pour les tensions **Annonce**, les notifications seront envoyées à tous les utilisateurs qui suivent l'organisation.
-
-Une fois qu'une tension est créée, elle dispose d'un fil de discussion avec une liste d'utilisateurs abonnés. Les utilisateurs peuvent s'abonner ou se désabonner à une tension s'ils ont un accès en lecture à celle-ci. Les utilisateurs abonnés seront informés des nouveaux commentaires ou des changements de statut. Lors de la création d'une tension, seul son auteur est abonné par défaut.
+À la création, une tension **Opérationnel**, **Gouvernance** ou **Question / Aide** notifie les personnes concernées du cercle destinataire, une **Alerte** notifie tous les membres sous ce cercle, et une **Annonce** notifie toutes les personnes qui suivent l'organisation.
+Ensuite, les abonnés de la tension sont notifiés des nouveaux commentaires et des changements de statut. Vous êtes abonné quand vous créez, commentez, fermez ou rouvrez une tension, et vous pouvez cliquer sur **S’abonner** ou **Se désabonner** à tout moment.
+Voir [Notifications et email](notifications.md) pour savoir qui reçoit quoi, et comment recevoir moins de notifications.
