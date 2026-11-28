@@ -30,10 +30,26 @@ Les utilisateurs peuvent être affectés à des tensions s'ils en ont la charge.
 
 ## Notifications
 
-Lorsqu'une tension est créée, les notifications seront envoyées à un ensemble d'utilisateurs qui dépend du type de tension créé :
+Vous êtes notifié dans l'application (la cloche en haut de l'écran) et par email. Les emails sont activés par défaut ; pour les couper, décochez **Activer les notifications par e-mail.** dans **Paramètres > Notifications**.
 
-- Pour les tensions **Opérationnel**, **Gouvernance** et **Aide**, les notifications seront envoyées aux utilisateurs qui ont un rôle (lien principal) dans le cercle ciblé.
-- Pour les tensions **Alerte**, les notifications seront envoyées à tous les membres en dessous du cercle ciblé (y compris tous les sous-cercles de manière récursive). Si le destinataire est le cercle racine, tous les membres, y compris [Guest](circle.md#guest), seront notifiés. Sinon, cela inclura les liens principaux des rôles.
-- Pour les tensions **Annonce**, les notifications seront envoyées à tous les utilisateurs qui suivent l'organisation.
+| Vous êtes | Notification + email | Notification seule |
+|---|---|---|
+| **Titulaire du rôle** (vous jouez le rôle dont parle la tension) ou **assigné** | Création, commentaire, fermeture, réouverture, mandat modifié, quelqu'un prend ou quitte un rôle | Tout le reste (déplacement, titre, étiquettes, assignés, mandat archivé...) |
+| **Abonné** : vous avez créé, commenté, fermé ou rouvert la tension, ou cliqué sur **S’abonner** | Création, commentaire, fermeture, réouverture, mandat modifié, quelqu'un prend ou quitte un rôle | Mandat archivé ou désarchivé |
+| **Coordinateur** du cercle qui reçoit la tension (s'il n'en a pas : du cercle parent le plus proche qui en a un) | Création, fermeture, mandat modifié, quelqu'un prend ou quitte un rôle | Mandat archivé ou désarchivé, déplacement vers un autre cercle |
+| **Owner** de l'organisation | Comme un coordinateur, pour les tensions envoyées au cercle racine, ou à un cercle sans coordinateur jusqu'à la racine | Comme un coordinateur |
+| **Pair** du cercle qui reçoit la tension | Création, mandat modifié | - |
+| **Mentionné** avec `@pseudo` | Le message qui vous mentionne | - |
+| Membre du cercle visé par une **<r>Alert</r>**, ou d'un de ses sous-cercles (Guests compris si c'est le cercle racine) | Création de l'alerte | - |
+| Vous **suivez** l'organisation (**Suivre**) | Création d'une **<pr>Annonce</pr>** | - |
+| **Auteur** de l'action | Jamais | Jamais |
 
-Une fois qu'une tension est créée, elle dispose d'un fil de discussion avec une liste d'utilisateurs abonnés. Les utilisateurs peuvent s'abonner ou se désabonner à une tension s'ils ont un accès en lecture à celle-ci. Les utilisateurs abonnés seront informés des nouveaux commentaires ou des changements de statut. Lors de la création d'une tension, seul son auteur est abonné par défaut.
+Ce qui n'est pas listé ne donne pas de notification. Par exemple, les coordinateurs ne sont pas notifiés des commentaires.
+
+Pour en recevoir moins :
+
+- **Se désabonner** d'une tension.
+- **Ne plus suivre** l'organisation pour ne plus recevoir ses annonces.
+- Couper les emails dans **Paramètres > Notifications**.
+
+Vous pouvez répondre à un email de notification : votre réponse est publiée en commentaire.

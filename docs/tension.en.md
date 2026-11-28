@@ -30,11 +30,26 @@ Users can be assigned to tensions if they are in charge of them.
 
 ## Notifications
 
-When a tension is created, notifications will be sent to a set of user which depends on the type of tension created:
+You are notified in the app (the bell in the top bar) and by email. Emails are on by default; turn them off with **Enable email notifications.** in **Settings > Notifications**.
 
-- For **Operational**, **Governance** and **Help** tensions, notifications will be sent to users who have a role (lead link) in the targeted circle.
-- For **Alert** tensions, notifications will be sent to all members below the targeted circle (including all sub-circles recursively). If the recipient is the root circle, all member including [Guest](circle.md#guest) will be notified. Otherwise, this will include the roles lead links.
-- For **Announcement** tensions, notifications will be sent to all users that watch the organisation.
+| You are | Notification + email | Notification only |
+|---|---|---|
+| **Role lead** (you play the role the tension is about) or **assignee** | Created, comment, closed, reopened, mandate updated, someone takes or leaves a role | Everything else (moved, title, labels, assignees, mandate archived...) |
+| **Subscriber**: you created, commented, closed or reopened the tension, or clicked **Subscribe** | Created, comment, closed, reopened, mandate updated, someone takes or leaves a role | Mandate archived or unarchived |
+| **Coordinator** of the circle that receives the tension (if it has none: of the closest parent circle that has one) | Created, closed, mandate updated, someone takes or leaves a role | Mandate archived or unarchived, moved to another circle |
+| **Owner** of the organisation | Same as a Coordinator, for tensions sent to the root circle, or to a circle with no Coordinator up to the root | Same as a Coordinator |
+| **Peer** of the circle that receives the tension | Created, mandate updated | - |
+| **Mentioned** with `@username` | The message that mentions you | - |
+| Member of the circle targeted by an **<r>Alert</r>**, or of one of its sub-circles (Guests included if it is the root circle) | Creation of the alert | - |
+| **Watching** the organisation (**Watch**) | Creation of an **<pr>Announcement</pr>** | - |
+| **Author** of the action | Never | Never |
 
+Anything not listed: no notification. For example, Coordinators are not notified of comments.
 
-Once a tension is created, it has a discussion thread with a list of subscribed users. Users can subscribe or unsubscribe to a tension if they have read access to it. A subscribed users will be notify of new comments or status changes. At tension creation only its author is subscribed by default.
+To receive less:
+
+- **Unsubscribe** from a tension.
+- **Unwatch** the organisation to stop announcements.
+- Turn off emails in **Settings > Notifications**.
+
+You can reply to a notification email: your reply is posted as a comment.
