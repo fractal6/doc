@@ -12,6 +12,7 @@ install:
 quickdoc: $(LANGS)
 
 $(LANGS):
+	mkdir -p _data
 	# requirements:
 	# Make json doc for fractale.co help
 	yq -o json  '.' shorts/doc.$@.toml | \
