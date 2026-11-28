@@ -1,12 +1,12 @@
-image: python:latest
+image: ghcr.io/astral-sh/uv:python3.13-bookworm-slim
 pages:
   stage: deploy
   only:
     - master
     - main
   script:
-    - pip install -r requirements.txt
-    - mkdocs build --site-dir public
+    - uv sync --frozen
+    - uv run mkdocs build --site-dir public
   artifacts:
     paths:
       - public
