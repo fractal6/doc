@@ -1,69 +1,64 @@
 <figure class="f6a" tabindex="0">
 <svg viewBox="0 0 640 360" aria-hidden="true">
+  <!-- The author closes the tension (slot 1) -->
   <g class="f6a-in-0">
-    <rect class="f6a-card" x="40" y="140" width="170" height="56"/>
-    <circle class="f6a-badge" cx="56" cy="158" r="5" style="--c:var(--f6a-success)"/>
-    <text class="f6a-label" x="118" y="163">Tension</text>
-    <circle class="f6a-badge f6a-out-1" cx="56" cy="180" r="4" style="--c:var(--f6a-success)"/>
-    <line class="f6a-edge f6a-out-1" x1="70" y1="180" x2="150" y2="180"/>
+    <rect class="f6a-card" x="30" y="150" width="160" height="58"/>
+    <circle class="f6a-badge" cx="47" cy="169" r="5" style="--c:var(--f6a-success)"/>
+    <text class="f6a-label" x="94" y="174">Tension</text>
+    <g class="f6a-out-1">
+      <rect class="f6a-badge" x="40" y="182" width="62" height="18" style="--c:var(--f6a-success)"/>
+      <text class="f6a-tag" x="71" y="195"><tspan data-l="en">Open</tspan><tspan data-l="fr">Ouvert</tspan></text>
+    </g>
   </g>
   <g class="f6a-in-1">
-    <circle class="f6a-badge" cx="56" cy="180" r="4" style="--c:var(--f6a-danger)"/>
-    <text class="f6a-label" x="106" y="185"><tspan data-l="en">Closed</tspan><tspan data-l="fr">Fermé</tspan></text>
+    <rect class="f6a-badge" x="40" y="182" width="62" height="18" style="--c:var(--f6a-danger)"/>
+    <text class="f6a-tag" x="71" y="195"><tspan data-l="en">Closed</tspan><tspan data-l="fr">Fermé</tspan></text>
   </g>
   <g class="f6a-in-0">
-    <circle class="f6a-avatar" cx="80" cy="255" r="12" style="--c:#4fb39a"/>
-    <g transform="translate(120 255)"><path class="f6a-bell f6a-off" d="M-9 6 V-2 A9 9 0 0 1 9 -2 V6 L11 9 H-11 Z M-3 11 A3 3 0 0 0 3 11 Z"/></g>
-    <g transform="translate(158 255)"><path class="f6a-mail f6a-off" d="M-11 -8 H11 V8 H-11 Z M-11 -8 L0 1 L11 -8"/></g>
-    <text class="f6a-label" x="118" y="292"><tspan data-l="en">Author</tspan><tspan data-l="fr">Auteur</tspan></text>
+    <g class="f6a-user" transform="translate(60 265)" style="--c:#4fb39a"><circle r="10"/><path d="M-3.4-2.8a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0ZM-6 7Q-6 1.6 0 1.6T6 7Z"/></g>
+    <path class="f6a-bell f6a-off" transform="translate(105 265)" d="M-9 6 V-2 A9 9 0 0 1 9 -2 V6 L11 9 H-11 Z M-3 11 A3 3 0 0 0 3 11 Z"/>
+    <path class="f6a-mail f6a-off" transform="translate(145 265)" d="M-11 -8 H11 V8 H-11 Z M-11 -8 L0 1 L11 -8"/>
+    <text class="f6a-label" x="100" y="300"><tspan data-l="en">Author</tspan><tspan data-l="fr">Auteur</tspan></text>
   </g>
+  <!-- Notifications travel to each recipient (slot 3) -->
   <g class="f6a-in-2">
-    <path class="f6a-edge f6a-flow" d="M212 168 C 300 168 310 75 390 75"/>
-    <path class="f6a-edge f6a-flow" d="M212 168 C 300 168 310 185 386 185"/>
-    <path class="f6a-edge f6a-flow" d="M212 168 C 300 168 310 295 390 295"/>
+    <line class="f6a-edge" x1="192" y1="179" x2="378" y2="75"/>
+    <line class="f6a-edge" x1="192" y1="179" x2="376" y2="180"/>
+    <line class="f6a-edge" x1="192" y1="179" x2="378" y2="285"/>
   </g>
   <g class="f6a-in-2">
     <g class="f6a-out-4">
-      <circle class="f6a-badge f6a-move-3" cx="212" cy="168" r="5" style="--c:var(--f6a-link);--dx:178px;--dy:-93px"/>
-      <circle class="f6a-badge f6a-move-3" cx="212" cy="168" r="5" style="--c:var(--f6a-link);--dx:174px;--dy:17px"/>
-      <circle class="f6a-badge f6a-move-3" cx="212" cy="168" r="5" style="--c:var(--f6a-link);--dx:178px;--dy:127px"/>
+      <circle class="f6a-badge f6a-move-3" cx="192" cy="179" r="5" style="--c:var(--f6a-link);--dx:186px;--dy:-104px"/>
+      <circle class="f6a-badge f6a-move-3" cx="192" cy="179" r="5" style="--c:var(--f6a-link);--dx:184px;--dy:1px"/>
+      <circle class="f6a-badge f6a-move-3" cx="192" cy="179" r="5" style="--c:var(--f6a-link);--dx:186px;--dy:106px"/>
     </g>
   </g>
+  <!-- Recipients: in the app (slot 4) and by email (slot 5) -->
   <g class="f6a-in-0">
-    <circle class="f6a-avatar" cx="420" cy="75" r="12" style="--c:#5b8ff9"/>
-    <text class="f6a-label" x="463" y="108"><tspan data-l="en">Assignee</tspan><tspan data-l="fr">Assigné</tspan></text>
-    <circle class="f6a-avatar" cx="412" cy="185" r="11" style="--c:#e86f68"/>
-    <circle class="f6a-avatar" cx="428" cy="185" r="11" style="--c:#b06ad9"/>
-    <text class="f6a-label" x="463" y="218"><tspan data-l="en">Subscribers</tspan><tspan data-l="fr">Abonnés</tspan></text>
-    <circle class="f6a-role f6a-coordinator" cx="420" cy="295" r="16"/>
-    <circle class="f6a-avatar" cx="420" cy="295" r="9" style="--c:#3aa6c4"/>
-    <text class="f6a-label" x="463" y="328"><tspan data-l="en">Coordinators</tspan><tspan data-l="fr">Coordinateurs</tspan></text>
+    <g class="f6a-user" transform="translate(400 75)" style="--c:#5b8ff9"><circle r="10"/><path d="M-3.4-2.8a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0ZM-6 7Q-6 1.6 0 1.6T6 7Z"/></g>
+    <text class="f6a-label" x="450" y="110"><tspan data-l="en">Assignee</tspan><tspan data-l="fr">Assigné</tspan></text>
+    <g class="f6a-user" transform="translate(394 180)" style="--c:#e86f68"><circle r="10"/><path d="M-3.4-2.8a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0ZM-6 7Q-6 1.6 0 1.6T6 7Z"/></g>
+    <g class="f6a-user" transform="translate(410 180)" style="--c:#b06ad9"><circle r="10"/><path d="M-3.4-2.8a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0ZM-6 7Q-6 1.6 0 1.6T6 7Z"/></g>
+    <text class="f6a-label" x="450" y="215"><tspan data-l="en">Subscribers</tspan><tspan data-l="fr">Abonnés</tspan></text>
+    <g class="f6a-user" transform="translate(400 285)" style="--c:var(--f6a-coordinator)"><circle r="10"/><path d="M-3.4-2.8a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0ZM-6 7Q-6 1.6 0 1.6T6 7Z"/></g>
+    <text class="f6a-label" x="450" y="320"><tspan data-l="en">Coordinators</tspan><tspan data-l="fr">Coordinateurs</tspan></text>
   </g>
-  <g transform="translate(465 75)">
+  <g transform="translate(450 75)">
     <path class="f6a-bell f6a-off f6a-in-0" d="M-9 6 V-2 A9 9 0 0 1 9 -2 V6 L11 9 H-11 Z M-3 11 A3 3 0 0 0 3 11 Z"/>
     <path class="f6a-mail f6a-off f6a-in-0" d="M29 -8 H51 V8 H29 Z M29 -8 L40 1 L51 -8"/>
-    <g class="f6a-in-4">
-      <path class="f6a-bell" d="M-9 6 V-2 A9 9 0 0 1 9 -2 V6 L11 9 H-11 Z M-3 11 A3 3 0 0 0 3 11 Z"/>
-      <circle class="f6a-badge" cx="9" cy="-8" r="4" style="--c:var(--f6a-link)"/>
-    </g>
+    <path class="f6a-bell f6a-in-4" d="M-9 6 V-2 A9 9 0 0 1 9 -2 V6 L11 9 H-11 Z M-3 11 A3 3 0 0 0 3 11 Z"/>
     <path class="f6a-mail f6a-in-5" d="M29 -8 H51 V8 H29 Z M29 -8 L40 1 L51 -8"/>
   </g>
-  <g transform="translate(465 185)">
+  <g transform="translate(450 180)">
     <path class="f6a-bell f6a-off f6a-in-0" d="M-9 6 V-2 A9 9 0 0 1 9 -2 V6 L11 9 H-11 Z M-3 11 A3 3 0 0 0 3 11 Z"/>
     <path class="f6a-mail f6a-off f6a-in-0" d="M29 -8 H51 V8 H29 Z M29 -8 L40 1 L51 -8"/>
-    <g class="f6a-in-4">
-      <path class="f6a-bell" d="M-9 6 V-2 A9 9 0 0 1 9 -2 V6 L11 9 H-11 Z M-3 11 A3 3 0 0 0 3 11 Z"/>
-      <circle class="f6a-badge" cx="9" cy="-8" r="4" style="--c:var(--f6a-link)"/>
-    </g>
+    <path class="f6a-bell f6a-in-4" d="M-9 6 V-2 A9 9 0 0 1 9 -2 V6 L11 9 H-11 Z M-3 11 A3 3 0 0 0 3 11 Z"/>
     <path class="f6a-mail f6a-in-5" d="M29 -8 H51 V8 H29 Z M29 -8 L40 1 L51 -8"/>
   </g>
-  <g transform="translate(465 295)">
+  <g transform="translate(450 285)">
     <path class="f6a-bell f6a-off f6a-in-0" d="M-9 6 V-2 A9 9 0 0 1 9 -2 V6 L11 9 H-11 Z M-3 11 A3 3 0 0 0 3 11 Z"/>
     <path class="f6a-mail f6a-off f6a-in-0" d="M29 -8 H51 V8 H29 Z M29 -8 L40 1 L51 -8"/>
-    <g class="f6a-in-4">
-      <path class="f6a-bell" d="M-9 6 V-2 A9 9 0 0 1 9 -2 V6 L11 9 H-11 Z M-3 11 A3 3 0 0 0 3 11 Z"/>
-      <circle class="f6a-badge" cx="9" cy="-8" r="4" style="--c:var(--f6a-link)"/>
-    </g>
+    <path class="f6a-bell f6a-in-4" d="M-9 6 V-2 A9 9 0 0 1 9 -2 V6 L11 9 H-11 Z M-3 11 A3 3 0 0 0 3 11 Z"/>
     <path class="f6a-mail f6a-in-5" d="M29 -8 H51 V8 H29 Z M29 -8 L40 1 L51 -8"/>
   </g>
 </svg>

@@ -1,38 +1,35 @@
 <figure class="f6a" tabindex="0">
 <svg viewBox="0 0 640 360" aria-hidden="true">
   <g class="f6a-in-0">
-    <circle class="f6a-circle f6a-lvl-0" cx="225" cy="185" r="160"/>
-    <circle class="f6a-circle f6a-lvl-1" cx="195" cy="150" r="90"/>
-    <circle class="f6a-role f6a-coordinator" cx="150" cy="150" r="24"/>
-    <circle class="f6a-avatar" cx="150" cy="150" r="9" style="--c:#d6a23b"/>
-    <text class="f6a-label" x="150" y="198"><tspan data-l="en">Coordinator</tspan><tspan data-l="fr">Coordinateur</tspan></text>
-    <circle class="f6a-role" cx="245" cy="110" r="22"/>
+    <circle class="f6a-circle f6a-lvl-0" cx="220" cy="180" r="155"/>
+    <text class="f6a-label" x="220" y="52">Organisation</text>
+    <circle class="f6a-role f6a-coordinator" cx="150" cy="140" r="26"/>
+    <text class="f6a-label" x="150" y="188"><tspan data-l="en">Coordinator</tspan><tspan data-l="fr">Coordinateur</tspan></text>
+    <circle class="f6a-role" cx="290" cy="140" r="26"/>
   </g>
-  <g class="f6a-in-4">
-    <g class="f6a-out-6">
-      <circle class="f6a-role f6a-guest" cx="260" cy="290" r="18"/>
-      <text class="f6a-label" x="260" y="328"><tspan data-l="en">Guest</tspan><tspan data-l="fr">Invité</tspan></text>
-    </g>
-  </g>
-  <text class="f6a-label f6a-in-6" x="245" y="152"><tspan data-l="en">Member</tspan><tspan data-l="fr">Membre</tspan></text>
+  <!-- Invitation: from the Coordinator to the person (slot 2), accepted (slot 3) -->
   <g class="f6a-in-1">
     <g class="f6a-out-4">
-      <g class="f6a-move-2" style="--dx:410px;--dy:33px">
-        <path class="f6a-mail" d="M133 95 h34 v24 h-34 z M133 95 l17 12 l17 -12"/>
-        <text class="f6a-label" x="150" y="87">Invitation</text>
+      <g class="f6a-move-2" style="--dx:395px;--dy:55px">
+        <path class="f6a-mail" d="M128 70 h44 v30 h-44 z M128 70 l22 15 l22 -15"/>
       </g>
     </g>
   </g>
   <g class="f6a-in-3">
     <g class="f6a-out-4">
-      <rect class="f6a-badge" x="510" y="205" width="100" height="30" style="--c:var(--f6a-success)"/>
-      <text class="f6a-label" x="560" y="225" style="fill:#fff"><tspan data-l="en">Accept</tspan><tspan data-l="fr">Accepter</tspan></text>
+      <rect class="f6a-badge" x="505" y="212" width="80" height="24" style="--c:var(--f6a-success)"/>
+      <text class="f6a-tag" x="545" y="228"><tspan data-l="en">Accept</tspan><tspan data-l="fr">Accepter</tspan></text>
     </g>
   </g>
-  <g class="f6a-in-0">
-    <g class="f6a-move-4" style="--dx:-300px;--dy:110px">
-      <circle class="f6a-avatar f6a-move-6" cx="560" cy="180" r="12" style="--c:#5b8ff9;--dx:-15px;--dy:-180px"/>
-    </g>
+  <!-- The person joins as a Guest (slot 4), then takes the role and becomes a Member (slot 6) -->
+  <g transform="translate(545 180)">
+    <g class="f6a-in-0"><g class="f6a-move-4" style="--dx:-325px;--dy:82px">
+      <g class="f6a-move-6" style="--dx:70px;--dy:-122px">
+        <g class="f6a-user" style="--c:#5b8ff9"><circle r="10"/><path d="M-3.4-2.8a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0ZM-6 7Q-6 1.6 0 1.6T6 7Z"/></g>
+        <g class="f6a-in-4"><text class="f6a-label f6a-out-6" y="34"><tspan data-l="en">Guest</tspan><tspan data-l="fr">Invité</tspan></text></g>
+        <text class="f6a-label f6a-in-6" y="48"><tspan data-l="en">Member</tspan><tspan data-l="fr">Membre</tspan></text>
+      </g>
+    </g></g>
   </g>
 </svg>
 </figure>
