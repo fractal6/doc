@@ -5,10 +5,30 @@ description: Construisez un organigramme vivant en cercles et rôles avec Fracta
 
 # Organigramme en cercles et rôles
 
+<div class="f6n-hero f6n-violet">
+--8<-- "g-layout.html"
+</div>
+
 Une organisation Fractale est un organigramme en cercles et rôles qui reste vivant : les équipes sont des [cercles](../glossary.md#circle), les responsabilités sont des [rôles](../glossary.md#role), et les deux évoluent à mesure que l'organisation apprend.
 
 --8<-- "org-tree.html"
-Une carte d'organisation : le cercle racine apparaît, puis ses sous-cercles, puis les rôles, et les membres viennent se placer sur leurs rôles.
+« Nous partons d'un seul cercle pour toute l'organisation. Nous ajoutons un cercle par équipe, puis les rôles à l'intérieur, et chacun prend un rôle. »
+{ .f6a-story }
+
+## Avez-vous déjà besoin de cercles ? { #when-to-add-circles }
+
+Une organisation fonctionne dès le premier jour avec un seul cercle, la racine : elle a déjà des tensions, des tableaux, des étiquettes et des membres. Les cercles ajoutent de la hiérarchie, et la hiérarchie ajoute de la complexité : chaque tension doit être adressée au bon cercle, les droits se donnent cercle par cercle, et chacun doit se repérer sur la carte. C'est vrai pour une équipe autant que pour une personne seule.
+
+Ajoutez un cercle quand l'un de ces signes apparaît :
+
+| Signe | Que faire |
+|---|---|
+| La liste des tensions mélange des sujets sans rapport | Essayez d'abord les étiquettes et la vue **Par étiquettes** ; un cercle si cela ne suffit pas |
+| Un domaine d'activité a ses propres responsables | Un cercle avec son propre [coordinateur](../glossary.md#coordinator) |
+| Certaines discussions ne concernent pas tout le monde | Un cercle **Private** ou **Secret** ; voir [Qui voit quoi](#who-sees-what) |
+| Un travail a une fin | Un tableau, pas un cercle ; voir [Piloter un projet avec un tableau](project-board.md) |
+
+Rien n'est figé : une tension, un projet, un rôle ou un cercle peut changer de cercle plus tard avec **Déplacer**.
 
 ## Le scénario
 
@@ -36,9 +56,9 @@ graph TD
 - **Un rôle est une responsabilité tenue par une personne.** Il répond à la question « qui fait quoi ». Une personne peut tenir plusieurs rôles, dans plusieurs cercles.
 - **Un mandat est la fiche du manuel de l'équipe.** Chaque cercle et chaque rôle a un [mandat](../glossary.md#mandate) avec une **Raison d’être**, des **Responsabilités**, des **Domaines** et des **Politiques**. Écrivez ce qu'un nouveau venu doit savoir.
 - **Un projet limité dans le temps est un tableau, pas un cercle.** Un lancement ou une refonte va sur un tableau de projet, dans le cercle qui en a la charge. Voir [Piloter un projet avec un tableau](project-board.md).
-- **Commencez petit.** La racine et deux à quatre cercles suffisent le premier jour. Ajoutez des sous-cercles quand un cercle devient trop chargé.
+- **Commencez petit.** Une petite équipe peut démarrer avec la racine seule ; une plus grande avec deux à quatre cercles. Ajoutez des sous-cercles quand un cercle devient trop chargé.
 
-## Qui voit quoi
+## Qui voit quoi { #who-sees-what }
 
 Chaque cercle a une visibilité :
 
@@ -82,7 +102,7 @@ Un cercle sans rôle de coordinateur est géré par les coordinateurs de ses cer
 - **Des cercles pour les projets.** Un projet qui se termine laisse un cercle vide derrière lui. Utilisez un tableau.
 - **Des mandats vides.** Un rôle sans raison d'être n'apprend à personne ce qu'il peut en attendre. Une phrase suffit.
 
-## Première semaine
+## Premiers pas
 
 1. Jour 1 : créez l'organisation et rédigez sa **Raison d’être**. Voir [Créer une organisation](../_shorts/help.md#creer-une-organisation).
 2. Jour 1 : ajoutez les deux à quatre premiers cercles. Voir [Créer un cercle](../_shorts/help.md#creer-un-cercle).

@@ -5,10 +5,15 @@ description: Run team projects on a kanban board in Fractale. Create a project i
 
 # Kanban board for team projects
 
+<div class="f6n-hero f6n-cyan">
+--8<-- "g-project.html"
+</div>
+
 A project in Fractale is a kanban board for team projects: columns of cards, where each card is a discussion thread, called a [tension](../glossary.md#tension), or a quick draft.
 
 --8<-- "board.html"
-A board: cards move from Todo to In Progress to Done, and a draft card turns into a tension.
+“I take a card from Todo, drag it to In Progress, then to Done. The quick note I left as a draft becomes a tension the day it needs a discussion.”
+{ .f6a-story }
 
 ## The scenario
 
@@ -60,7 +65,7 @@ Both boxes are off by default. Change them in the project form, or in **Project 
 !!! tip "A roadmap board"
     Columns are free text, so a second board with one column per quarter makes a simple roadmap. Save the layout in **Settings**, **Project templates** to reuse it in the sub-circles.
 
-## First week
+## First steps
 
 1. Day 1: Sam creates the project and the **Review** column, adds Jo as a collaborator and ticks **Allow peers to edit**.
 2. Day 1: Sam creates the labels. See [Create and edit labels](../_shorts/help.md#create-and-edit-labels).

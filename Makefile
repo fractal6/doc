@@ -12,6 +12,9 @@ install:
 build:
 	mkdocs build --strict --site-dir public
 
+check:
+	uv run python scripts/check_docs.py
+
 quickdoc: $(LANGS)
 
 $(LANGS):

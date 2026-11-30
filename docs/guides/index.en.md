@@ -1,45 +1,49 @@
 ---
 title: "Guides: real-world examples for Fractale"
-description: Real-world Fractale guides with layouts and settings recipes, from a solo mind map and a project board to org charts for companies and associations.
+description: Real-world Fractale guides with layouts and settings recipes, from a solo kanban and a project board to org charts for companies and associations.
 ---
 
 # Guides
 
-Each guide follows a fictional team, shows its layout and gives the settings to copy.
+Each guide follows a fictional team, shows its layout and gives the settings to copy. They go from the simplest setup to the most structured: pick the first one that fits.
 
-<div class="grid cards" markdown>
+<div class="grid cards f6q" markdown>
 
--   __Solo, ideas and projects__
+-   __[Solo, ideas and projects](solo.md)__
 
-    ---
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "g-solo.html"
+    ///
 
-    A private mind map, idea inbox and personal kanban, for freelancers and solo work.
+    For freelancers and solo work: a private board and idea inbox, then a mind map when it grows.
 
-    [:octicons-arrow-right-24: A mind map for your ideas and projects](solo.md)
+-   __[Run a project with a board](project-board.md)__
 
--   __Run a project with a board__
-
-    ---
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "g-project.html"
+    ///
 
     For a team that ships a project: columns, cards, drafts and a weekly review.
 
-    [:octicons-arrow-right-24: Kanban board for team projects](project-board.md)
+-   __[Design your organisation layout](organisation-layout.md)__
 
--   __Design your organisation layout__
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "g-layout.html"
+    ///
 
-    ---
+    For whoever maps several teams: when to add a circle, a role or a project, and who sees what.
 
-    For whoever maps the organisation: when to make a circle, a role or a project, and who sees what.
+-   __[Organisation types and hierarchies](organisation-types.md)__
 
-    [:octicons-arrow-right-24: Org chart with circles and roles](organisation-layout.md)
-
--   __Organisation types and hierarchies__
-
-    ---
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "g-types.html"
+    ///
 
     For companies, startups, associations, cooperatives and open-source communities: one layout and recipe each.
-
-    [:octicons-arrow-right-24: Organisation types](organisation-types.md)
 
 </div>
 

@@ -1,18 +1,42 @@
 ---
-title: Carte mentale et kanban personnel pour idées et projets
-description: "Utilisez Fractale seul comme carte mentale et kanban personnel pour vos idées et projets : branches en cercles, notes dans les mandats, boîte à idées."
+title: Kanban personnel et carte mentale pour idées et projets
+description: "Utilisez Fractale seul comme kanban personnel et carte mentale : un tableau, des drafts comme boîte à idées, puis des branches en cercles quand ça grandit."
 ---
 
-# Une carte mentale et un kanban personnel pour vos idées et projets
+# Un kanban personnel et une carte mentale pour vos idées et projets
 
-Fractale fonctionne aussi en solo, comme carte mentale et kanban personnel pour vos idées et projets : une organisation privée devient votre carte, et un tableau votre liste de choses à faire.
+<div class="f6n-hero f6n-pink">
+--8<-- "g-solo.html"
+</div>
+
+Fractale fonctionne aussi en solo, comme kanban personnel et carte mentale pour vos idées et projets : une organisation privée avec un tableau comme liste de choses à faire et, quand elle grandit, des branches comme carte.
 
 --8<-- "mindmap.html"
-Des idées se ramifient depuis un centre en cercles imbriqués, et l'une d'elles devient une carte sur un tableau.
+« Je commence avec un seul tableau et je le remplis de cartes. Quand il déborde, j'ajoute des branches sous forme de cercles, et chaque sujet rejoint sa branche. »
+{ .f6a-story }
 
 ## Le scénario
 
-Léa est designer indépendante. Elle jongle entre ses clients, des idées de projets perso et la paperasse. Elle crée une organisation privée, **Lea Studio**, et s'en sert comme second cerveau.
+Léa est designer indépendante. Elle jongle entre ses clients, des idées de projets perso et la paperasse. Elle crée une organisation privée, **Lea Studio**, et commence avec un seul tableau. Les branches viennent plus tard, quand le tableau devient trop chargé.
+
+```mermaid
+graph LR
+  inbox["À trier"] --> exploring["En exploration"]
+  exploring --> doing["En cours"]
+  doing --> done["Terminé"]
+```
+
+## Le kanban personnel
+
+Un tableau, appelé projet, contient des cartes rangées en colonnes. Le tableau de Léa, **Kanban personnel**, a quatre colonnes : **À trier**, **En exploration**, **En cours** et **Terminé**. Les cartes arrivent dans **À trier** et avancent vers la droite à mesure que le travail progresse. Voir [Projets et tableaux](../projects.md).
+
+## La boîte à idées
+
+Une pensée arrive d'abord sur le tableau, sous forme de draft d'une ligne. Quand une idée mérite d'être suivie, Léa convertit le draft en fil de discussion, appelé [tension](../glossary.md#tension), et lui ajoute une étiquette : `idée` pour ce qu'elle veut essayer, `plus-tard` pour ce qu'elle veut garder. Elle y consigne ses notes en commentaires et la ferme quand c'est terminé.
+
+## Quand ça grandit : la carte mentale { #mind-map }
+
+Au bout de quelques mois, un seul tableau mélange clients, idées et paperasse. Léa ajoute des branches, chacune étant un espace appelé [cercle](../glossary.md#circle) : **Clients**, **Idées** et **Admin**. Puis des sous-branches, qui sont des sous-cercles : un par client, un par type d'idée. La carte de l'organisation devient sa carte mentale.
 
 ```mermaid
 graph TD
@@ -26,12 +50,13 @@ graph TD
   root -.-> board["Tableau : Kanban personnel"]
 ```
 
-## La carte mentale
-
-La carte de l'organisation est la carte mentale. Chaque branche est un espace d'équipe, appelé [cercle](../glossary.md#circle) : **Clients**, **Idées** et **Admin**. Chaque sous-branche est un sous-cercle : un par client, un par type d'idée.
+Elle ouvre les nouvelles tensions dans la bonne branche, et y envoie les anciennes avec **Déplacer**, sur la page de la tension. Une branche peut aussi avoir son propre tableau.
 
 !!! note "Note"
     La carte dessine des cercles les uns dans les autres, pas des nœuds reliés par des traits. On ajoute les branches avec des formulaires, pas en dessinant.
+
+!!! tip "Pas trop tôt"
+    Chaque branche est un endroit de plus à surveiller, et les étiquettes suffisent souvent au début. Voir [Avez-vous déjà besoin de cercles ?](organisation-layout.md#when-to-add-circles)
 
 ## Le second cerveau
 
@@ -39,32 +64,23 @@ Chaque cercle a un [mandat](../glossary.md#mandate), un court document avec une 
 
 Chaque mandat garde ses **Révisions**, et le panneau **Activité** de l'onglet **Vue d’ensemble** montre ce qui a changé récemment.
 
-## La boîte à idées
-
-Une pensée arrive d'abord sur le tableau, sous forme de draft d'une ligne. Quand une idée mérite d'être suivie, Léa convertit le draft en fil de discussion, appelé [tension](../glossary.md#tension), et lui ajoute une étiquette : `idée` pour ce qu'elle veut essayer, `plus-tard` pour ce qu'elle veut garder.
-
-## Le kanban personnel
-
-Un tableau, appelé projet, contient des cartes rangées en colonnes. Le tableau de Léa, **Kanban personnel**, a quatre colonnes : **À trier**, **En exploration**, **En cours** et **Terminé**. Les drafts arrivent dans **À trier** et avancent vers la droite à mesure que le travail progresse. Voir [Projets et tableaux](../projects.md).
-
 ## Recette de réglages
 
 | Réglage | Où | Valeur |
 |---|---|---|
 | Visibilité de l'organisation | Formulaire **Nouvelle Organisation** | **Private** |
-| Branches | Onglet **Vue d’ensemble**, bouton **+**, onglet **Cercle** | Clients, Idées, Admin, puis les sous-cercles |
-| Étiquettes | Onglet **Paramètres**, **Etiquettes**, **+ Etiquette** | `idée`, `plus-tard` |
 | Colonnes du tableau | Onglet **Projets**, **Nouveau projet**, **Colonnes** | Partir de **Kanban simple**, renommer et **Ajouter une colone** |
+| Étiquettes | Onglet **Paramètres**, **Etiquettes**, **+ Etiquette** | `idée`, `plus-tard` |
+| Branches, plus tard | Onglet **Vue d’ensemble**, bouton **+**, onglet **Cercle** | Clients, Idées, Admin, puis les sous-cercles |
 
-## Première semaine
+## Premiers pas
 
 1. Jour 1 : inscrivez-vous, puis créez **Lea Studio** comme organisation **Private** depuis **Nouvelle Organisation**, dans le menu sous votre nom d'utilisateur. Voir le [Démarrage rapide](../start/quickstart.md).
-2. Jour 1 : ajoutez les trois cercles, puis un sous-cercle par client actif. Voir [Créer un cercle](../_shorts/help.md#creer-un-cercle).
-3. Jour 2 : rédigez la **Raison d’être** de chaque cercle ; une ligne suffit.
-4. Jour 2 : dans **Paramètres**, **Etiquettes**, créez `idée` et `plus-tard`. Voir [Créer et éditer des labels](../_shorts/help.md#creer-et-editer-des-labels).
-5. Jour 3 : dans l'onglet **Projets** du cercle racine, cliquez sur **Nouveau projet** et nommez-le **Kanban personnel**. Gardez les colonnes **Kanban simple**, renommez **À faire** en **À trier**, ajoutez **En exploration** après **À trier** avec **Ajouter une colone**, puis cliquez sur **Créer**.
-6. Toute la semaine : notez chaque idée comme draft avec le bouton **+** de la colonne **À trier** ; tapez un titre et appuyez sur **Entrée**.
-7. En fin de semaine : ouvrez le menu (**...**) de chaque draft et choisissez **Convertir le draft en tension** ou **Supprimer le draft**. Faites glisser le reste d'une colonne à l'autre.
+2. Jour 1 : dans l'onglet **Projets**, cliquez sur **Nouveau projet** et nommez-le **Kanban personnel**. Gardez les colonnes **Kanban simple**, renommez **À faire** en **À trier**, ajoutez **En exploration** après **À trier** avec **Ajouter une colone**, puis cliquez sur **Créer**.
+3. Jour 2 : dans **Paramètres**, **Etiquettes**, créez `idée` et `plus-tard`. Voir [Créer et éditer des labels](../_shorts/help.md#creer-et-editer-des-labels).
+4. Toute la semaine : notez chaque idée comme draft avec le bouton **+** de la colonne **À trier** ; tapez un titre et appuyez sur **Entrée**.
+5. En fin de semaine : ouvrez le menu (**...**) de chaque draft et choisissez **Convertir le draft en tension** ou **Supprimer le draft**. Faites glisser le reste d'une colonne à l'autre.
+6. Plus tard, quand le tableau devient trop chargé : ajoutez les trois cercles, puis un sous-cercle par client actif, et rédigez la **Raison d’être** de chacun ; une ligne suffit. Voir [Créer un cercle](../_shorts/help.md#creer-un-cercle).
 
 ## Plus tard : inviter un collaborateur
 

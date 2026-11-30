@@ -5,6 +5,10 @@ description: Structures et réglages en holacratie, sociocratie, coopérative, a
 
 # Structures en holacratie, sociocratie, coopérative, association
 
+<div class="f6n-hero f6n-green">
+--8<-- "g-types.html"
+</div>
+
 Cette page propose une structure prête à l'emploi en holacratie, sociocratie, coopérative, association, ainsi que pour l'entreprise classique, la startup à plat et la communauté open source.
 
 Chaque section donne un arbre de [cercles](../glossary.md#circle) et de [rôles](../glossary.md#role) et les réglages à reprendre. [Concevoir la structure de votre organisation](organisation-layout.md) explique ces réglages.
@@ -147,7 +151,7 @@ graph TD
 | Paramètres de l'organisation | **Les utilisateurs peuvent rejoindre cette organisation** et **Les invités peuvent créer des tensions** activés |
 | Modèles | **Modèles de Tensions** pour les rapports de bug et les demandes de fonctionnalité ; **N'autoriser que les tensions basées sur des modèles** si vous voulez que chaque signalement les suive |
 
-## Première semaine, quel que soit le type
+## Premiers pas, quel que soit le type
 
 1. Jour 1 : choisissez la structure la plus proche ci-dessus et créez la racine et ses premiers cercles. Voir le [Démarrage rapide](../start/quickstart.md).
 2. Jour 2 : réglez le mode de gouvernance et la visibilité de chaque cercle.

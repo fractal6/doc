@@ -8,7 +8,8 @@ description: Invite members to your organisation by username or email. Who can i
 Invite members to your organisation by username or email address: the person accepts, joins as a [Guest](glossary.md#guest), and becomes a [Member](glossary.md#member) once they hold a role.
 
 --8<-- "invite.html"
-An invitation: a coordinator sends it, the person accepts and joins as a Guest, then takes a role and becomes a Member.
+“As a coordinator, I invite Sam by email. He accepts and joins as a Guest. The day he takes his first role, he becomes a Member.”
+{ .f6a-story }
 
 ## Who can invite
 

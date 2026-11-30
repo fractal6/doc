@@ -5,6 +5,10 @@ description: Layouts and settings for holacracy, sociocracy, cooperative and non
 
 # Holacracy, sociocracy, cooperative and non-profit structures
 
+<div class="f6n-hero f6n-green">
+--8<-- "g-types.html"
+</div>
+
 This page gives a ready-made layout for holacracy, sociocracy, cooperative and non-profit structures, as well as classic companies, flat startups and open-source communities.
 
 Each section gives a tree of [circles](../glossary.md#circle) and [roles](../glossary.md#role) and the settings to copy. [Design your organisation layout](organisation-layout.md) explains the settings.
@@ -147,7 +151,7 @@ graph TD
 | Organisation settings | **Users can join this organisation** and **Guests can create tensions** on |
 | Templates | **Tension templates** for bug reports and feature requests; **Only allow template-based tensions** if you want every report to follow them |
 
-## First week, whatever the type
+## First steps, whatever the type
 
 1. Day 1: pick the closest layout above and create the root and its first circles. See the [Quick start](../start/quickstart.md).
 2. Day 2: set the governance mode and visibility of each circle.

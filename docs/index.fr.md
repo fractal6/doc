@@ -1,66 +1,114 @@
 ---
-title: Plateforme d'auto-organisation open source pour les équipes
-description: "Fractale est une plateforme d'auto-organisation open source : vos équipes en cercles et rôles, des discussions en tensions, vos projets en kanban."
+title: Plateforme d'auto-organisation pour les équipes
+description: "Fractale est une plateforme d'auto-organisation : des discussions en tensions, vos projets en kanban, vos équipes en cercles et rôles."
+hide:
+  - navigation
 ---
 
-# Fractale, la plateforme d'auto-organisation open source
+# Fractale, une plateforme d'auto-organisation
 
-**Fractale** ([fractale.co](https://fractale.co){:target="_blank"}) est une plateforme d'auto-organisation open source : votre organisation devient une carte vivante d'équipes, appelées [cercles](glossary.md#circle), où chacun tient des [rôles](glossary.md#role).
-Tout le monde voit qui fait quoi, et chaque tâche, question ou proposition devient un fil de discussion, appelé [tension](glossary.md#tension), adressé au bon cercle ou au bon rôle.
+**Fractale** ([fractale.co](https://fractale.co){:target="_blank"}) est une plateforme d'auto-organisation : discutez en [tensions](glossary.md#tension), menez le travail sur des [tableaux](projects.md) et cartographiez vos équipes en [cercles](glossary.md#circle). Nouveau ici ? Lisez [Comment ça marche](start/how-it-works.md), ou choisissez une question ci-dessous.
 
---8<-- "org-tree.html"
-Une carte d'organisation : le cercle racine apparaît, puis ses sous-cercles, puis les rôles, et les membres viennent se placer sur leurs rôles.
+## Que cherchez-vous ? { #start }
+
+<div class="grid cards f6q" markdown>
+
+-   __[Comment suivre une tâche ou un problème ?](tension.md)__
+
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "q-tension.html"
+    ///
+
+    Ouvrez une tension : un fil pour en discuter, l'assigner et la fermer.
+
+-   __[Comment gérer un projet ?](guides/project-board.md)__
+
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "q-project.html"
+    ///
+
+    Posez le travail sur un tableau et déplacez les cartes à mesure qu'il avance.
+
+-   __[Comment organiser mes propres idées ?](guides/solo.md)__
+
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "q-solo.html"
+    ///
+
+    Un espace privé avec un tableau et une boîte à idées.
+
+-   __[Quelle structure pour mon organisation ?](guides/organisation-layout.md)__
+
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "q-structure.html"
+    ///
+
+    Quand ajouter un cercle, un rôle ou un tableau, et qui voit quoi.
+
+-   __[Entreprise, association, coopérative : quelle structure ?](guides/organisation-types.md)__
+
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "q-types.html"
+    ///
+
+    Une structure prête à l'emploi et ses réglages pour chaque type d'organisation.
+
+-   __[J'ai été invité : que puis-je faire ?](start/what-can-i-do.md)__
+
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "q-invited.html"
+    ///
+
+    Ce que vous pouvez voir et faire comme invité, membre ou coordinateur.
+
+</div>
+
+## Apprendre les bases { #basics }
 
 <div class="grid cards" markdown>
 
--   __Comment ça marche__
+-   __[Comment ça marche](start/how-it-works.md)__
 
     ---
 
-    Cercles, rôles et tensions en termes simples, et un tour de l'application.
+    Par quoi commencer, pas à pas : tensions, tableaux, puis cercles et rôles, et un tour de l'application.
 
-    [:octicons-arrow-right-24: Comment ça marche](start/how-it-works.md)
-
--   __Démarrage rapide__
+-   __[Démarrage rapide](start/quickstart.md)__
 
     ---
 
-    Créez votre organisation et invitez quelqu'un en cinq minutes.
+    Ouvrez votre première tension et placez-la sur un tableau en cinq minutes.
 
-    [:octicons-arrow-right-24: Démarrage rapide](start/quickstart.md)
-
--   __Que puis-je faire ?__
+-   __[Glossaire](glossary.md)__
 
     ---
 
-    Par où commencer selon votre objectif, et ce que permet chaque statut.
+    Les mots de Fractale en langage simple : tension, cercle, rôle, mandat, invité, membre.
 
-    [:octicons-arrow-right-24: Que puis-je faire ?](start/what-can-i-do.md)
-
--   __Guides__
-
-    ---
-
-    Des exemples concrets : usage solo, tableaux de projet, organigrammes, entreprises, associations et coopératives.
-
-    [:octicons-arrow-right-24: Guides](guides/index.md)
-
--   __Invitations__
+-   __[Invitations et adhésion](invitations.md)__
 
     ---
 
     Inviter des personnes par nom d'utilisateur ou par email ; statuts d'invité et de membre.
 
-    [:octicons-arrow-right-24: Invitations et adhésion](invitations.md)
-
--   __Notifications et email__
+-   __[Notifications et email](notifications.md)__
 
     ---
 
     Qui est notifié, comment fonctionnent les emails, et comment en recevoir moins.
 
-    [:octicons-arrow-right-24: Notifications et email](notifications.md)
+-   __[Aide rapide](_shorts/help.md)__
+
+    ---
+
+    De courts pas-à-pas pour les actions courantes : ouvrir une tension, inviter quelqu'un, ajouter un rôle ou un cercle.
 
 </div>
 
-Fractale est un logiciel libre sous licence AGPLv3. Le code est sur [GitHub](https://github.com/fractal6){:target="_blank"} et ouvert aux contributions. Pour de l'aide ou un retour, rejoignez le [chat Matrix](https://matrix.to/#/#fractal6:matrix.org){:target="_blank"}.
+Le code de Fractale est sur [GitHub](https://github.com/fractal6){:target="_blank"} et ouvert aux contributions. Pour de l'aide ou un retour, rejoignez le [chat Matrix](https://matrix.to/#/#fractal6:matrix.org){:target="_blank"}.

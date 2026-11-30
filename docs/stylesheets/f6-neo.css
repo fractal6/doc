@@ -1,0 +1,89 @@
+/*
+ * f6-neo: small soft-neobrutalist illustrations (sharp flat colours on a light tint, thin ink outline,
+ * rounded corners, short hard shadow). Pure CSS over plain SVG shapes, no text inside so one file
+ * serves every language. Ink, paper and shadow follow the light or dark theme.
+ *
+ * Markup, one line, no blank line (it is included inside a Markdown card):
+ *   <svg class="f6n" viewBox="0 0 240 110" aria-hidden="true">...</svg>
+ *
+ * Looks:
+ *   f6n-bg      full-size background rect, takes a colour class (shown as a tint of the card)
+ *   f6n-s       inked shape, paper-coloured unless it takes a colour class; round rects with rx
+ *   f6n-drop    on an f6n-s: hard drop shadow shifted by --f6n-off (main shapes; details sitting on them stay flat)
+ *   f6n-line    ink stroke without fill (details, connectors) + f6n-dash: dashed
+ *   colours     f6n-yellow | f6n-pink | f6n-cyan | f6n-violet | f6n-green | f6n-orange
+ *
+ * Guide banner: --8<-- "g-name.html" right below the H1, wrapped in <div class="f6n-hero f6n-<colour>"> ... </div>,
+ *   colour = the one of the svg's f6n-bg rect (the banner paints that tint, the svg is centred in it).
+ * Cards: <div class="grid cards f6q" markdown>, each item is the title as a bold link (__[Title](page.md)__,
+ *   the whole card is clickable, see extra.css), then the image, indented:
+ *   /// html | div.f6n-img
+ *       markdown: html
+ *   --8<-- "name.html"
+ *   ///
+ * (a raw <div> is not parsed inside a list item, hence the pymdownx.blocks.html block; CSS moves the image to the top of the card).
+ */
+
+.f6n, .f6n-hero {
+    --f6n-ink: #1d1b33;
+    --f6n-paper: #fff;
+    --f6n-shadow: #1d1b33;
+    --f6n-tint: 0.16;
+    --f6n-off: 2px; /* the shadow includes the 2px stroke, so it shows 3px past the fill */
+    --f6n-yellow: #ffc61a;
+    --f6n-pink: #ff4f8b;
+    --f6n-cyan: #19c3e6;
+    --f6n-violet: #7c5cfc;
+    --f6n-green: #20d07a;
+    --f6n-orange: #ff8a26;
+}
+
+[data-md-color-scheme="slate"] .f6n,
+[data-md-color-scheme="slate"] .f6n-hero {
+    --f6n-ink: #ecebf5;
+    --f6n-paper: #2c2e3e;
+    --f6n-shadow: #0b0b12;
+    --f6n-tint: 0.2;
+}
+
+svg.f6n { display: block; width: 100%; height: auto; }
+
+.f6n-bg { fill: var(--f6n-c, transparent); fill-opacity: var(--f6n-tint); }
+.f6n-s { fill: var(--f6n-c, var(--f6n-paper)); stroke: var(--f6n-ink); stroke-width: 2; stroke-linejoin: round; }
+.f6n-drop { filter: drop-shadow(var(--f6n-off) var(--f6n-off) 0 var(--f6n-shadow)); }
+.f6n-line { fill: none; stroke: var(--f6n-ink); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.f6n-dash { stroke-dasharray: 4 5; }
+
+.f6n-yellow { --f6n-c: var(--f6n-yellow); }
+.f6n-pink { --f6n-c: var(--f6n-pink); }
+.f6n-cyan { --f6n-c: var(--f6n-cyan); }
+.f6n-violet { --f6n-c: var(--f6n-violet); }
+.f6n-green { --f6n-c: var(--f6n-green); }
+.f6n-orange { --f6n-c: var(--f6n-orange); }
+
+/* Illustrated cards: the image becomes the top banner of the card */
+.md-typeset .grid.cards.f6q > ul > li { display: flex; flex-direction: column; overflow: hidden; border-radius: 0.4rem; }
+.md-typeset .grid.cards.f6q > ul > li > p { margin: 0.3em 0; }
+.md-typeset .grid.cards.f6q > ul > li > .f6n-img {
+    order: -1;
+    margin: -0.8rem -0.8rem 0.6rem;
+    border-bottom: 0.05rem solid var(--md-default-fg-color--lightest);
+}
+
+/* Guide banner: the guide's card image at the top of its page, right below the H1. The banner paints the
+   tint and the svg (own bg hidden, so no seam) fits its height, centred by preserveAspectRatio. */
+.md-typeset .f6n-hero {
+    height: 160px;
+    margin: 0 0 2rem; /* the page gap goes below the banner */
+    overflow: hidden;
+    background: color-mix(in srgb, var(--f6n-c) calc(var(--f6n-tint) * 100%), transparent);
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: 0.4rem;
+}
+/* Pull the banner up against the title: Material puts a 1.25em gap under every H1 */
+.md-typeset h1 + .f6n-hero { margin-top: -1.4rem; }
+.md-typeset .f6n-hero svg.f6n { width: 100%; height: 100%; max-width: none; --f6n-c: initial; } /* uncoloured shapes stay paper */
+.md-typeset .f6n-hero .f6n-bg { fill-opacity: 0; }
+@media screen and (max-width: 44.984375em) {
+    .md-typeset .f6n-hero { height: 110px; }
+}

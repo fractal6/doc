@@ -8,7 +8,8 @@ description: "Projets et tableaux kanban dans Fractale : colonnes, cartes faites
 Les projets et les tableaux kanban permettent à un cercle de suivre son travail : un projet est un tableau de colonnes dont les cartes sont des [tensions](glossary.md#tension) ou des drafts.
 
 --8<-- "board.html"
-Un tableau : les cartes passent de À faire à En cours puis à Terminé, et un draft devient une tension.
+« Je prends une carte dans À faire, je la glisse dans En cours, puis dans Terminé. La note rapide que j'avais laissée en draft devient une tension le jour où elle demande une discussion. »
+{ .f6a-story }
 
 Pour un exemple pas à pas, voir [Piloter un projet avec un tableau](guides/project-board.md).
 

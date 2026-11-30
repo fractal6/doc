@@ -11,14 +11,14 @@ It depends on your goal and on your status in the organisation.
 
 | I want to… | Where and how | Read more |
 |---|---|---|
-| Map my teams and who does what | **Overview** tab, **+** button | [Design your organisation layout](../guides/organisation-layout.md) |
 | Track a task, an issue or a question | **+** button: open a [tension](../glossary.md#tension) | [Tensions](../tension.md) |
 | Run a project on a kanban board | **Projects** tab | [Run a project with a board](../guides/project-board.md) |
+| Organise my own ideas and projects | A private organisation | [Solo, ideas and projects](../guides/solo.md) |
 | Bring people in | **Members** tab, **Invite people** | [Invitations and membership](../invitations.md) |
+| Get fewer notifications | Unsubscribe from a tension, unwatch an organisation | [Notifications and email](../notifications.md) |
+| Map my teams and who does what | **Overview** tab, **+** button | [Design your organisation layout](../guides/organisation-layout.md) |
 | Decide who sees a circle | Circle visibility | [Circles, roles and permissions](../circle.md) |
 | Decide who can change a circle | Role authority and circle governance mode | [Authority](../circle.md#authority) |
-| Get fewer notifications | Unsubscribe from a tension, unwatch an organisation | [Notifications and email](../notifications.md) |
-| Organise my own ideas and projects | A private organisation | [Solo, ideas and projects](../guides/solo.md) |
 
 ## By status
 

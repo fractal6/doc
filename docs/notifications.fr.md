@@ -8,7 +8,8 @@ description: Qui est notifié dans Fractale, dans l'application et par email. Ce
 Fractale vous notifie, dans l'application et par email, de ce qui se passe sur les [tensions](glossary.md#tension) qui vous concernent et dans les cercles où vous tenez un rôle ; jamais de vos propres actions.
 
 --8<-- "notify.html"
-Fermer une tension notifie la personne assignée, les abonnés et les coordinateurs du cercle, dans l'application et par email ; la personne qui la ferme ne reçoit rien.
+« Je ferme une tension. La personne assignée, les abonnés et les coordinateurs du cercle sont prévenus, dans l'application et par email. Je ne reçois rien : je le sais déjà. »
+{ .f6a-story }
 
 Cliquez sur la cloche en haut de la page pour voir vos notifications : **Inbox** les liste, avec **Tout marquer comme lu** en haut ; **Assignés** liste les tensions qui vous sont assignées.
 

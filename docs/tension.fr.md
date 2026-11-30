@@ -16,7 +16,8 @@ pr { color: #375a7f }
 Les tensions assurent le suivi des tickets et les discussions d'équipe dans Fractale : une [tension](glossary.md#tension) est un fil de discussion adressé à un cercle ou à un rôle pour partager, suivre et garder une trace d'une tâche, d'un problème, d'une idée ou d'une question.
 
 --8<-- "tension-life.html"
-La vie d'une tension : un rôle l'adresse à un cercle, des personnes la commentent, puis elle est fermée.
+« Quelque chose me bloque : j'ouvre une tension et je l'adresse au cercle concerné. Deux collègues répondent, nous trouvons une solution, et la tension est fermée. »
+{ .f6a-story }
 
 ## Définition
 

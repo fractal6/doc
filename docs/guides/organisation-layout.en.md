@@ -5,10 +5,30 @@ description: Build a living org chart with circles and roles in Fractale. When t
 
 # Org chart with circles and roles
 
+<div class="f6n-hero f6n-violet">
+--8<-- "g-layout.html"
+</div>
+
 A Fractale organisation is an org chart with circles and roles that stays alive: teams are [circles](../glossary.md#circle), responsibilities are [roles](../glossary.md#role), and both change as the organisation learns.
 
 --8<-- "org-tree.html"
-An organisation map: the root circle appears, then its sub-circles, then roles, and members land on their roles.
+“We start with one circle for the whole organisation. We add a circle for each team, then the roles inside, and each of us takes a role.”
+{ .f6a-story }
+
+## Do you need circles yet? { #when-to-add-circles }
+
+An organisation works from day one with a single circle, the root: it already has tensions, boards, labels and members. Circles add hierarchy, and hierarchy adds complexity: each tension has to be sent to the right circle, rights are given circle by circle, and people have to find their way on the map. This holds for a team as much as for someone working alone.
+
+Add a circle when one of these signs shows up:
+
+| Sign | What to do |
+|---|---|
+| The tension list mixes unrelated subjects | Try labels and the **By labels** view first; a circle if that is not enough |
+| An area of work has its own people in charge | A circle with its own [Coordinator](../glossary.md#coordinator) |
+| Some discussions are not for everyone | A **Private** or **Secret** circle; see [Who sees what](#who-sees-what) |
+| A piece of work has an end | A board, not a circle; see [Run a project with a board](project-board.md) |
+
+Nothing is locked in: a tension, a project, a role or a circle can go to another circle later with **Move**.
 
 ## The scenario
 
@@ -36,9 +56,9 @@ graph TD
 - **A role is a responsibility one person holds.** It answers "who does what". One person can hold several roles, in several circles.
 - **A mandate is the team handbook entry.** Each circle and role has a [mandate](../glossary.md#mandate) with a **Purpose**, **Accountabilities**, **Domains** and **Policies**. Write what someone new needs to know.
 - **A time-boxed project is a board, not a circle.** A launch or a redesign goes on a project board inside the circle that owns it. See [Run a project with a board](project-board.md).
-- **Start small.** The root and two to four circles are enough on day one. Add sub-circles when a circle gets too busy.
+- **Start small.** A small team can begin with the root alone; a larger one with two to four circles. Add sub-circles when a circle gets too busy.
 
-## Who sees what
+## Who sees what { #who-sees-what }
 
 Each circle has a visibility:
 
@@ -82,7 +102,7 @@ A circle with no Coordinator role is handled by the Coordinators of its parent c
 - **Circles for projects.** A project that ends leaves an empty circle behind. Use a board.
 - **Empty mandates.** A role with no purpose tells nobody what to expect. One sentence is enough.
 
-## First week
+## First steps
 
 1. Day 1: create the organisation and write its **Purpose**. See [Create organisation](../_shorts/help.md#create-organisation).
 2. Day 1: add the first two to four circles. See [Create circle](../_shorts/help.md#create-circle).

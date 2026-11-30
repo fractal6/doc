@@ -16,7 +16,8 @@ pr { color: #375a7f }
 Tensions handle issue tracking and team discussions in Fractale: a [tension](glossary.md#tension) is a discussion thread sent to a circle or a role to share, track and keep a record of a task, an issue, an idea or a question.
 
 --8<-- "tension-life.html"
-The life of a tension: a role sends it to a circle, people comment on it, then it is closed.
+“Something is blocking me, so I open a tension and send it to the circle in charge. Two colleagues reply, we agree on a fix, and the tension is closed.”
+{ .f6a-story }
 
 ## Definition
 

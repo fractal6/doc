@@ -1,16 +1,31 @@
 ---
-title: Circles, roles and tensions explained
-description: Circles, roles and tensions explained in plain words. How a Fractale organisation is mapped, how people communicate, and a short tour of the app.
+title: Tensions, boards and circles explained
+description: "Tensions, boards and circles explained in plain words: what to use first, how a Fractale organisation is mapped, and a short tour of the app."
 ---
 
-# Circles, roles and tensions explained
+# Tensions, boards and circles explained
 
-An organisation is a tree of teams, called [circles](../glossary.md#circle), where people hold [roles](../glossary.md#role) and talk through discussion threads, called [tensions](../glossary.md#tension).
+Fractale has three building blocks: discussion threads, called [tensions](../glossary.md#tension), kanban boards, called [projects](../projects.md), and a map of teams, called [circles](../glossary.md#circle), where people hold [roles](../glossary.md#role). Start with the first two, and add circles when the work needs more structure.
 
---8<-- "org-tree.html"
-An organisation map: the root circle appears, then its sub-circles, then roles, and members land on their roles.
+## Step by step { #steps }
+
+--8<-- "home.html"
+“I note a task as a tension and we discuss it. It becomes a card on our board. Later, when the team grows, we add circles and roles.”
+{ .f6a-story }
+
+| Step | What you get | When |
+|---|---|---|
+| 1. [Tensions](../tension.md) | One thread per task, idea or question, with comments, labels and assignees | From day one |
+| 2. [A board](../projects.md) | What is to do, in progress and done, at a glance | From day one |
+| 3. [Circles and roles](../circle.md) | Separate spaces, each with its own tensions, boards, visibility and people in charge | When one space is no longer enough |
+
+Circles add hierarchy, and hierarchy adds complexity, for a team as much as for one person. See [Do you need circles yet?](../guides/organisation-layout.md#when-to-add-circles)
 
 ## The map
+
+--8<-- "org-tree.html"
+“We start with one circle for the whole organisation. We add a circle for each team, then the roles inside, and each of us takes a role.”
+{ .f6a-story }
 
 The organisation is the root circle. It holds sub-circles and roles, and each sub-circle can hold its own. Each circle and role has a [mandate](../glossary.md#mandate): its purpose, its accountabilities and what it controls.
 
@@ -31,7 +46,8 @@ Coming from other tools:
 A tension is the gap between where you are and where you want to be. In practice, it is a thread sent to a circle or a role about a task, an issue, an idea or a question. It has a type (Operational, Governance, Help, Alert or Announcement), comments, labels and assignees. It is closed once solved.
 
 --8<-- "tension-life.html"
-The life of a tension: a role sends it to a circle, people comment on it, then it is closed.
+“Something is blocking me, so I open a tension and send it to the circle in charge. Two colleagues reply, we agree on a fix, and the tension is closed.”
+{ .f6a-story }
 
 See [Tensions](../tension.md).
 
@@ -64,4 +80,4 @@ Fractale draws on:
 - Real-life experience
 
 !!! tip "You don't need to know Holacracy"
-    These are inspirations, not rules Fractale follows. Start with one circle, a few roles and your first tension; the [Quick start](quickstart.md) takes five minutes.
+    These are inspirations, not rules Fractale follows. Start with a first tension and a board; the [Quick start](quickstart.md) takes five minutes.

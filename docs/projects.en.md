@@ -8,7 +8,8 @@ description: "Projects and kanban boards in Fractale: columns, cards made of ten
 Projects and kanban boards let a circle follow its work: a project is a board of columns whose cards are [tensions](glossary.md#tension) or drafts.
 
 --8<-- "board.html"
-A board: cards move from Todo to In Progress to Done, and a draft card turns into a tension.
+“I take a card from Todo, drag it to In Progress, then to Done. The quick note I left as a draft becomes a tension the day it needs a discussion.”
+{ .f6a-story }
 
 For a step-by-step example, see [Run a project with a board](guides/project-board.md).
 

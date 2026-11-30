@@ -5,10 +5,15 @@ description: "Pilotez vos projets d'équipe sur un tableau kanban avec Fractale 
 
 # Tableau kanban pour projets d'équipe
 
+<div class="f6n-hero f6n-cyan">
+--8<-- "g-project.html"
+</div>
+
 Dans Fractale, un projet est un tableau kanban pour projets d'équipe : des colonnes de cartes, où chaque carte est un fil de discussion, appelé [tension](../glossary.md#tension), ou un draft rapide.
 
 --8<-- "board.html"
-Un tableau : les cartes passent de À faire à En cours puis à Terminé, et un draft devient une tension.
+« Je prends une carte dans À faire, je la glisse dans En cours, puis dans Terminé. La note rapide que j'avais laissée en draft devient une tension le jour où elle demande une discussion. »
+{ .f6a-story }
 
 ## Le scénario
 
@@ -60,7 +65,7 @@ Les deux cases sont décochées par défaut. Modifiez-les dans le formulaire du 
 !!! tip "Un tableau en feuille de route"
     Les colonnes sont du texte libre : un second tableau avec une colonne par trimestre fait une feuille de route simple. Enregistrez ces colonnes dans **Paramètres**, **Modèles de Projets** pour les réutiliser dans les sous-cercles.
 
-## Première semaine
+## Premiers pas
 
 1. Jour 1 : Sam crée le projet et la colonne **Relecture**, ajoute Jo comme collaboratrice et coche **Autoriser les pairs à modifier**.
 2. Jour 1 : Sam crée les étiquettes. Voir [Créer et éditer des labels](../_shorts/help.md#creer-et-editer-des-labels).

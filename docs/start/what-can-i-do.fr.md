@@ -11,14 +11,14 @@ Cela dépend de votre objectif et de votre statut dans l'organisation.
 
 | Je veux… | Où et comment | En savoir plus |
 |---|---|---|
-| Cartographier mes équipes et qui fait quoi | Onglet **Vue d’ensemble**, bouton **+** | [Concevoir la structure de votre organisation](../guides/organisation-layout.md) |
 | Suivre une tâche, un problème ou une question | Bouton **+** : ouvrez une [tension](../glossary.md#tension) | [Tensions](../tension.md) |
 | Piloter un projet sur un tableau kanban | Onglet **Projets** | [Piloter un projet avec un tableau](../guides/project-board.md) |
+| Organiser mes propres idées et projets | Une organisation privée | [Solo, idées et projets](../guides/solo.md) |
 | Faire entrer des personnes | Onglet **Membres**, **Inviter des personnes** | [Invitations et adhésion](../invitations.md) |
+| Recevoir moins de notifications | Se désabonner d'une tension, ne plus suivre une organisation | [Notifications et email](../notifications.md) |
+| Cartographier mes équipes et qui fait quoi | Onglet **Vue d’ensemble**, bouton **+** | [Concevoir la structure de votre organisation](../guides/organisation-layout.md) |
 | Décider qui voit un cercle | Visibilité du cercle | [Cercles, rôles et permissions](../circle.md) |
 | Décider qui peut modifier un cercle | Autorité du rôle et mode de gouvernance du cercle | [Autorité](../circle.md#authority) |
-| Recevoir moins de notifications | Se désabonner d'une tension, ne plus suivre une organisation | [Notifications et email](../notifications.md) |
-| Organiser mes propres idées et projets | Une organisation privée | [Solo, idées et projets](../guides/solo.md) |
 
 ## Par statut
 

@@ -1,45 +1,49 @@
 ---
 title: "Guides : exemples concrets pour Fractale"
-description: "Guides Fractale tirés de cas concrets, avec structures et réglages : carte mentale en solo, tableau de projet, organigrammes d'entreprise et d'association."
+description: "Guides Fractale tirés de cas concrets, avec structures et réglages : kanban en solo, tableau de projet, organigrammes d'entreprise et d'association."
 ---
 
 # Guides
 
-Chaque guide suit une équipe fictive, montre sa structure et donne les réglages à reprendre.
+Chaque guide suit une équipe fictive, montre sa structure et donne les réglages à reprendre. Ils vont de la configuration la plus simple à la plus structurée : prenez le premier qui vous correspond.
 
-<div class="grid cards" markdown>
+<div class="grid cards f6q" markdown>
 
--   __Solo, idées et projets__
+-   __[Solo, idées et projets](solo.md)__
 
-    ---
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "g-solo.html"
+    ///
 
-    Une carte mentale, une boîte à idées et un kanban personnel privés, pour les indépendants et le travail en solo.
+    Pour les indépendants et le travail en solo : un tableau et une boîte à idées privés, puis une carte mentale quand ça grandit.
 
-    [:octicons-arrow-right-24: Une carte mentale pour vos idées et projets](solo.md)
+-   __[Piloter un projet avec un tableau](project-board.md)__
 
--   __Piloter un projet avec un tableau__
-
-    ---
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "g-project.html"
+    ///
 
     Pour une équipe qui mène un projet : colonnes, cartes, drafts et revue hebdomadaire.
 
-    [:octicons-arrow-right-24: Tableau kanban pour projets d'équipe](project-board.md)
+-   __[Concevoir la structure de votre organisation](organisation-layout.md)__
 
--   __Concevoir la structure de votre organisation__
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "g-layout.html"
+    ///
 
-    ---
+    Pour qui cartographie plusieurs équipes : quand ajouter un cercle, un rôle ou un projet, et qui voit quoi.
 
-    Pour qui cartographie l'organisation : quand créer un cercle, un rôle ou un projet, et qui voit quoi.
+-   __[Types d'organisation et hiérarchies](organisation-types.md)__
 
-    [:octicons-arrow-right-24: Organigramme en cercles et rôles](organisation-layout.md)
-
--   __Types d'organisation et hiérarchies__
-
-    ---
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "g-types.html"
+    ///
 
     Pour les entreprises, startups, associations, coopératives et communautés open source : une structure et une recette pour chacune.
-
-    [:octicons-arrow-right-24: Types d'organisation](organisation-types.md)
 
 </div>
 

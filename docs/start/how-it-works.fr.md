@@ -1,16 +1,31 @@
 ---
-title: Cercles, rôles et tensions expliqués
-description: Cercles, rôles et tensions expliqués simplement. Comment une organisation Fractale est cartographiée, comment on y communique, et un tour de l'application.
+title: Tensions, tableaux et cercles expliqués
+description: "Tensions, tableaux et cercles expliqués simplement : par quoi commencer, comment une organisation Fractale est cartographiée, et un tour de l'application."
 ---
 
-# Cercles, rôles et tensions expliqués
+# Tensions, tableaux et cercles expliqués
 
-Une organisation est un arbre d'équipes, appelées [cercles](../glossary.md#circle), où chacun tient des [rôles](../glossary.md#role) et échange par des fils de discussion, appelés [tensions](../glossary.md#tension).
+Fractale a trois briques : des fils de discussion, appelés [tensions](../glossary.md#tension), des tableaux kanban, appelés [projets](../projects.md), et une carte d'équipes, appelées [cercles](../glossary.md#circle), où chacun tient des [rôles](../glossary.md#role). Commencez avec les deux premières, et ajoutez des cercles quand le travail demande plus de structure.
 
---8<-- "org-tree.html"
-Une carte d'organisation : le cercle racine apparaît, puis ses sous-cercles, puis les rôles, et les membres viennent se placer sur leurs rôles.
+## Pas à pas { #steps }
+
+--8<-- "home.html"
+« Je note une tâche dans une tension et nous en discutons. Elle devient une carte sur notre tableau. Plus tard, quand l'équipe grandit, nous ajoutons des cercles et des rôles. »
+{ .f6a-story }
+
+| Étape | Ce que vous obtenez | Quand |
+|---|---|---|
+| 1. [Des tensions](../tension.md) | Un fil par tâche, idée ou question, avec commentaires, étiquettes et assignés | Dès le premier jour |
+| 2. [Un tableau](../projects.md) | Ce qui est à faire, en cours et terminé, d'un coup d'œil | Dès le premier jour |
+| 3. [Des cercles et des rôles](../circle.md) | Des espaces séparés, chacun avec ses tensions, ses tableaux, sa visibilité et ses responsables | Quand un seul espace ne suffit plus |
+
+Les cercles ajoutent de la hiérarchie, et la hiérarchie ajoute de la complexité, pour une équipe autant que pour une personne seule. Voir [Avez-vous déjà besoin de cercles ?](../guides/organisation-layout.md#when-to-add-circles)
 
 ## La carte
+
+--8<-- "org-tree.html"
+« Nous partons d'un seul cercle pour toute l'organisation. Nous ajoutons un cercle par équipe, puis les rôles à l'intérieur, et chacun prend un rôle. »
+{ .f6a-story }
 
 L'organisation est le cercle racine. Elle contient des sous-cercles et des rôles, et chaque sous-cercle peut avoir les siens. Chaque cercle et chaque rôle a un [mandat](../glossary.md#mandate) : sa raison d'être, ses responsabilités et ce qu'il contrôle.
 
@@ -31,7 +46,8 @@ Si vous venez d'autres outils :
 Une tension, c'est l'écart entre là où vous êtes et là où vous voulez être. En pratique, c'est un fil adressé à un cercle ou à un rôle au sujet d'une tâche, d'un problème, d'une idée ou d'une question. Elle a un type (**Opérationnel**, **Gouvernance**, **Question / Aide**, **Alerte** ou **Annonce**), des commentaires, des étiquettes et des assignés. Elle est fermée une fois résolue.
 
 --8<-- "tension-life.html"
-La vie d'une tension : un rôle l'adresse à un cercle, des personnes la commentent, puis elle est fermée.
+« Quelque chose me bloque : j'ouvre une tension et je l'adresse au cercle concerné. Deux collègues répondent, nous trouvons une solution, et la tension est fermée. »
+{ .f6a-story }
 
 Voir [Tensions](../tension.md).
 
@@ -64,4 +80,4 @@ Fractale s'inspire de :
 - L'expérience de la vie réelle
 
 !!! tip "Pas besoin de connaître l'holacratie"
-    Ce sont des inspirations, pas des règles que Fractale suit. Commencez avec un cercle, quelques rôles et votre première tension ; le [Démarrage rapide](quickstart.md) prend cinq minutes.
+    Ce sont des inspirations, pas des règles que Fractale suit. Commencez avec une première tension et un tableau ; le [Démarrage rapide](quickstart.md) prend cinq minutes.

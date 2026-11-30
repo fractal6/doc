@@ -32,3 +32,43 @@
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 100' preserveAspectRatio='none'%3E%3Cpath d='M1 1Q5 1 5 8V42Q5 50 9 50Q5 50 5 58V92Q5 99 1 99' fill='none' stroke='black' stroke-width='1.5' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 100' preserveAspectRatio='none'%3E%3Cpath d='M1 1Q5 1 5 8V42Q5 50 9 50Q5 50 5 58V92Q5 99 1 99' fill='none' stroke='black' stroke-width='1.5' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
 }
+
+/* User story under a scene: quoted, centered */
+.md-typeset .f6a-story {
+    max-width: 34em;
+    margin: -0.5em auto 2em;
+    text-align: center;
+    font-style: italic;
+    color: var(--md-default-fg-color--light);
+}
+
+/* Clickable cards: the bold title is the card's only link, stretched over the whole card.
+   Markup: -   __[Title](page.md)__ in a <div class="grid cards" markdown>. */
+.md-typeset .grid.cards > ul > li {
+    position: relative;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.md-typeset .grid.cards > ul > li > p:first-child a {
+    color: var(--md-default-fg-color);
+}
+.md-typeset .grid.cards > ul > li > p:first-child a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+}
+.md-typeset .grid.cards > ul > li:hover {
+    transform: translateY(-2px);
+    border-color: var(--md-accent-fg-color);
+}
+.md-typeset .grid.cards > ul > li:hover > p:first-child a {
+    color: var(--md-accent-fg-color);
+}
+.md-typeset .grid.cards > ul > li:has(> p:first-child a:focus-visible) {
+    outline: 2px solid var(--md-accent-fg-color);
+    outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+    .md-typeset .grid.cards > ul > li { transition: none; }
+    .md-typeset .grid.cards > ul > li:hover { transform: none; }
+}

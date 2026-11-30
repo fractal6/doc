@@ -1,12 +1,13 @@
 site_name: Fractale documentation
-site_description: Fractale is an open-source self-organisation platform to map circles and roles, discuss in tensions and run projects on kanban boards.
+site_description: Fractale is a self-organisation platform to map circles and roles, discuss in tensions and run projects on kanban boards.
 site_url: https://doc.fractale.co/
 repo_url: https://github.com/fractal6/doc
 repo_name: 'Source' # works with repo_url
-copyright: 'Copyright &copy; 2024 The Fractale Team'
+copyright: 'Copyright &copy; 2026 The Fractale Team'
 extra_css:
   - stylesheets/extra.css
   - stylesheets/f6-anim.css
+  - stylesheets/f6-neo.css
 
 watch:
   - scenes
@@ -42,8 +43,8 @@ nav:
     - Organisation types and hierarchies: guides/organisation-types.md
   - Features:
     - Tensions: tension.md
-    - Circles, roles and permissions: circle.md
     - Projects and boards: projects.md
+    - Circles, roles and permissions: circle.md
     - Invitations and membership: invitations.md
     - Notifications and email: notifications.md
     - Quick help: _shorts/help.md
@@ -64,13 +65,15 @@ theme:
     - search.highlight
     - content.code.copy
   palette:
-    - scheme: slate
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
       primary: teal
       accent: green
       toggle:
         icon: material/weather-sunny
         name: Switch to light mode
-    - scheme: indigo
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
       primary: indigo
       toggle:
         icon: material/weather-night
@@ -89,7 +92,7 @@ plugins:
           name: Français
           build: true
           site_name: Documentation Fractale
-          site_description: Fractale est une plateforme d'auto-organisation open source pour cartographier cercles et rôles, discuter en tensions et piloter des projets en kanban.
+          site_description: Fractale est une plateforme d'auto-organisation pour cartographier cercles et rôles, discuter en tensions et piloter des projets en kanban.
           nav_translations:
             Home: Accueil
             Get started: Démarrer
@@ -128,6 +131,7 @@ markdown_extensions:
   - pymdownx.details
   - pymdownx.tabbed:
       alternate_style: true
+  - pymdownx.blocks.html
   - pymdownx.snippets:
       base_path: [scenes]
       check_paths: true
