@@ -16,15 +16,15 @@ For a step-by-step example, see [Run a project with a board](guides/project-boar
 
 A project belongs to the circle where it was created and is listed in that circle's **Projects** tab, under **Open** or **Closed**. The tab also lists the **Sub-circle projects**.
 
-A project has a **Name** (100 characters at most), an optional **Description** (280 characters at most), a column layout, **Collaborators** and **Permissions**. Anyone who can see the circle can see its projects; collaborators can always see them.
+A project has a **Name**, an optional **Description**, a column layout, **Collaborators** and **Permissions**. Anyone who can see the circle can see its projects; collaborators can always see them.
 
 Creating a project needs Coordinator rights on the circle, or to be an [Owner](circle.md#owner): in the **Projects** tab, click **New project**. From the project menu (**...**) in the list, the same people can **Edit** it, **Move** it to another circle, and **Close** or **Reopen** it.
 
 ## Columns
 
-Columns are free text: each has a name, a description and a colour. On the board, the **Add column** box after the last column adds one, and the column menu (**...**) has **Edit**, **Add tensions here**, **Select all cards**, **Delete column** and **Remove items from this column**. Drag a column header to reorder the columns.
+Each column has a name, a description and a colour. On the board, the **Add column** box after the last column adds one, and the column menu (**...**) has **Edit**, **Add tensions here**, **Select all cards**, **Delete column** and **Remove items from this column**. Drag a column header to reorder the columns.
 
-Tensions added with **Add tensions to project** land in a **Triage** column at the start of the board. This column has no menu, cannot be moved, and is hidden while it is empty.
+Tensions added with **Add tensions to project** land in a **Triage** column at the start of the board, hidden while it is empty.
 
 ## Cards
 
@@ -39,20 +39,20 @@ Drag a card to move it. Click a card to select it, **Ctrl**+click (**Cmd**+click
 
 ## Templates
 
-A new project starts with the **Simple Kanban** layout: **Todo**, **In Progress** and **Done**. The same menu lists the project templates available in the circle and **Create a new project template**.
+In the project form, the **Column layout** menu starts on **Simple Kanban**: **Todo**, **In Progress** and **Done**. It also lists the project templates available in the circle and **Create a new project template**.
 
 Project templates are managed in the **Settings** tab, under **Project templates**. A template defined in a circle with the recursive option on is also available in its sub-circles. Creating and editing templates needs Coordinator rights on that circle.
 
 ## Who can edit a board
 
-Editing the board means adding, moving and removing columns, cards and drafts. These people can do it:
+Editing a board means adding, moving and removing its columns and cards. These people can do it:
 
 | Who | When |
 |---|---|
 | Coordinators of the project's circle, and the Owners | Always |
 | **Collaborators** | Always; add them in the project form or in **Project settings** |
 | Members who hold a role | **Allow peers to edit** is on |
-| [Guests](circle.md#guest) | **Allow guests to edit** is on; ticking it also ticks **Allow peers to edit** |
+| [Guests](circle.md#guest) | **Allow guests to edit** is on |
 
 Both options are off by default. Change them in the project form, or in the **Permissions** section of **Project settings**, opened from the board toolbar.
 

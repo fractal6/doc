@@ -48,21 +48,21 @@ Each circle has a visibility:
 | **Private** | Only members of the organisation. |
 | **Secret** | Only roles inside this circle. |
 
-You choose it when you create a circle. To change it later, right-click the circle on the map, or use the menu button of its tooltip, and choose **Visibility**. The change applies to the circle and its roles, not to its sub-circles. The root circle cannot be **Secret**.
+You choose it when you create a circle. To change it later, right-click the circle on the map and choose **Visibility**; its sub-circles keep their own.
 
 Brightside keeps the organisation **Private** and makes **HR** **Secret**, so salary discussions stay with the people who hold a role in it.
 
 ## Who can change what
 
-Each circle has a [governance](../glossary.md#governance) mode, chosen in the circle form under **Governance** and changed later with **Governance** in the same menu:
+Each circle has a [governance](../glossary.md#governance) mode, set in the circle form and changed later with **Governance** in the same menu:
 
-- **Coordinated**, the default: only roles with Coordinator authority have editing rights in their circle.
-- **Agile**: all roles in the circle have editing rights, without distinction.
+- **Coordinated**, the default: only Coordinator roles can edit the circle.
+- **Agile**: every role in the circle can edit it.
 
-A circle with no Coordinator role is covered by the Coordinators of its parent circles. See [Circles, roles and permissions](../circle.md#authority) for the full rules.
+A circle with no Coordinator role is handled by the Coordinators of its parent circles. See [Circles, roles and permissions](../circle.md#authority) for the full rules.
 
 !!! tip "Repeated roles"
-    If several circles need the same role, such as a facilitator, define it once in **Settings**, **Role templates**. Sub-circles can use the templates of their parent circles. See [Create and edit template roles](../_shorts/help.md#create-and-edit-template-roles).
+    If several circles need the same role, such as a facilitator, define it once in **Settings**, **Role templates**; sub-circles can use it too. See [Create and edit template roles](../_shorts/help.md#create-and-edit-template-roles).
 
 ## Settings recipe
 
@@ -77,7 +77,7 @@ A circle with no Coordinator role is covered by the Coordinators of its parent c
 
 ## Anti-patterns
 
-- **One circle per person.** A circle is a team area. A person is someone holding roles; give them roles, not a circle.
+- **One circle per person.** A circle is a team area; give people roles, not a circle.
 - **Deep nesting.** Past three levels, people get lost on the map. Prefer more circles side by side.
 - **Circles for projects.** A project that ends leaves an empty circle behind. Use a board.
 - **Empty mandates.** A role with no purpose tells nobody what to expect. One sentence is enough.

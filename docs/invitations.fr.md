@@ -13,7 +13,7 @@ Une invitation : un coordinateur l'envoie, la personne accepte et arrive comme i
 ## Qui peut inviter
 
 - **Dans l'organisation** : les coordinateurs du cercle racine et les [propriétaires](circle.md#owner). Si le cercle racine est en mode **Agile**, chaque personne qui tient un rôle dans le cercle racine peut aussi inviter.
-- **Sur un rôle** : les coordinateurs du cercle qui contient le rôle, avec les mêmes [règles de portée](circle.md#authority) que pour tout autre droit de coordinateur.
+- **Sur un rôle** : les coordinateurs du cercle qui contient le rôle (voir [portée de l'autorité](circle.md#authority)).
 
 ## Inviter quelqu'un dans l'organisation
 
@@ -22,7 +22,7 @@ Une invitation : un coordinateur l'envoie, la personne accepte et arrive comme i
 3. Écrivez si vous le souhaitez un message d'invitation.
 4. Cliquez sur **Inviter**.
 
-La personne est notifiée dans l'application et, si ses notifications par email sont activées, par email, avec un lien pour accepter ou décliner. Une personne invitée par email qui n'a pas de compte s'inscrit depuis ce lien, avec cette adresse email, puis trouve l'invitation qui l'attend.
+La personne est notifiée, et reçoit un email si ses emails sont activés, avec un lien pour accepter ou décliner. Une personne sans compte s'inscrit depuis ce lien avec cette adresse email, et trouve l'invitation qui l'attend.
 
 Voir aussi [Inviter un membre](_shorts/help.md#inviter-un-membre) dans l'Aide rapide.
 
@@ -31,16 +31,14 @@ Voir aussi [Inviter un membre](_shorts/help.md#inviter-un-membre) dans l'Aide ra
 - **En créant un rôle** : dans le formulaire du rôle, cliquez sur **+ Inviter une personne sur ce rôle**.
 - **Sur un rôle existant sans référent** : ouvrez le menu du rôle (**...**), cliquez sur **Référent**, remplissez **Invitez une personne à jouer ce rôle (ou reliez-vous vous-même)**, puis cliquez sur **Inviter**. Si vous vous choisissez vous-même, le bouton devient **Lier** et vous prenez le rôle aussitôt.
 
-La personne peut être un nom d'utilisateur ou une adresse email, dans l'organisation ou non. Une fois qu'elle accepte, elle tient le rôle et devient membre de l'organisation.
+La personne peut être un nom d'utilisateur ou une adresse email, dans l'organisation ou non.
 
 ## Invitations en attente
 
 Une invitation reste en attente jusqu'à ce qu'on y réponde :
 
 - **La personne invitée** l'ouvre depuis la notification, l'email, ou le bouton **Invitation en attente** dans l'en-tête de l'organisation, puis clique sur **Accepter** ou **Décliner**.
-- **L'expéditeur et les coordinateurs** trouvent les personnes en attente dans la section **En attente** de l'onglet **Membres**, avec **Voir le contrat**. Sur la page de l'invitation, **Annuler l’invitation** la retire ; son auteur ou un coordinateur peut aussi la supprimer avec **Supprimer ce contrat**.
-
-Une invitation déclinée ou annulée notifie les personnes qui ont voté dessus.
+- **L'expéditeur et les coordinateurs** trouvent les personnes en attente dans la section **En attente** de l'onglet **Membres**, avec **Voir le contrat**. Sur la page de l'invitation, **Annuler l’invitation** la retire.
 
 ## Invité ou membre
 
@@ -50,13 +48,13 @@ Une invitation déclinée ou annulée notifie les personnes qui ont voté dessus
 | A accepté une invitation sur un rôle | Membre |
 | Demande d'adhésion validée par un coordinateur | Invité |
 
-Un invité qui prend un rôle devient membre, et un membre qui quitte son dernier rôle redevient invité. Une personne qui arrive comme invitée commence à suivre l'organisation, et reçoit donc ses annonces. Voir [Adhésion](circle.md#guest) pour les droits de chaque statut.
+Un invité qui prend un rôle devient membre, et un membre qui quitte son dernier rôle redevient invité. En arrivant comme invité, vous suivez aussi l'organisation, et recevez donc ses annonces. Voir [Adhésion](circle.md#guest) pour les droits de chaque statut.
 
 ## Paramètres de l'organisation
 
-Deux paramètres de l'onglet **Paramètres**, section **Organisation**, contrôlent qui entre et ce que peuvent faire les invités. Ils peuvent être modifiés par un coordinateur du cercle racine ou un propriétaire.
+Deux paramètres de l'onglet **Paramètres**, section **Organisation**, contrôlent qui entre et ce que peuvent faire les invités. Un coordinateur du cercle racine ou un propriétaire peut les modifier.
 
-- **Les utilisateurs peuvent rejoindre cette organisation** : les visiteurs connectés voient un bouton **Rejoindre cette organisation** dans l'en-tête de l'organisation. Ils expliquent leur motivation et cliquent sur **Rejoindre** ; une fois la demande acceptée par un coordinateur, ils arrivent comme invités. Ce paramètre est fait pour les organisations publiques : l'activer rend le cercle racine **Public**, après confirmation, et passer le cercle racine en **Private** ou **Secret** le désactive. Il est activé par défaut pour les organisations créées publiques.
+- **Les utilisateurs peuvent rejoindre cette organisation** : les visiteurs connectés voient un bouton **Rejoindre cette organisation** dans l'en-tête de l'organisation. Ils expliquent leur motivation et cliquent sur **Rejoindre** ; une fois la demande acceptée par un coordinateur, ils arrivent comme invités. Il est fait pour les organisations publiques : l'activer rend le cercle racine **Public**, et passer le cercle racine en **Private** ou **Secret** le désactive. Il est activé par défaut pour les organisations créées publiques.
 - **Les invités peuvent créer des tensions** : quand il est désactivé, les invités peuvent toujours lire et commenter, mais pas ouvrir de tensions. Il est activé par défaut.
 
 ## Quitter un rôle ou l'organisation

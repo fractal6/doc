@@ -25,28 +25,26 @@ graph LR
 
 ## Run the project
 
-1. **Create it in a circle.** Click the **Web** circle on the map, open the **Projects** tab and click **New project**. Creating a project needs Coordinator rights on that circle, or to be the Owner. Give it a **Name** and a **Description**.
-2. **Pick the columns.** Under **Column layout**, the default is **Simple Kanban** (**Todo**, **In Progress**, **Done**). The same menu lists the project templates of the circle and of its parent circles, and **Create a new project template**. Rename, reorder or remove columns, add **Review** with **Add a column**, then click **Create**.
-3. **Add tensions as cards.** On the board, click **Add tensions to project**, or use **Add tensions here** in a column menu, and pick existing tensions.
-4. **Capture drafts.** Click **+** in a column header and type: the first line is the title, **Shift+Enter** starts the message, **Enter** saves. A draft is a card without a thread. When it needs one, open its menu (**...**) and choose **Convert draft to tension**.
-5. **Assign and label.** Click a card title to open it in a side panel, then set its **Assignees** and **Labels**, comment or **Subscribe**. To find cards, use the **Type to filter** bar and its label and assignee filters.
-6. **Select several cards and drag.** Click a card to select it, **Ctrl**+click (**Cmd**+click on macOS) to add more, or use **Select all cards** in a column menu. Dragging one selected card moves the whole selection. Columns can be dragged too.
-7. **Close the project.** In the **Projects** tab, open the project menu (**...**) and click **Close**. Closed projects are listed under **Closed**, where **Reopen** brings them back.
+1. **Create it in a circle.** Click the **Web** circle on the map, open the **Projects** tab and click **New project** (you must be a Coordinator of that circle, or the Owner). Give it a **Name** and a **Description**.
+2. **Pick the columns.** Under **Column layout**, the default is **Simple Kanban** (**Todo**, **In Progress**, **Done**); the same menu lists your project templates. Rename, reorder or remove columns, add **Review** with **Add a column**, then click **Create**.
+3. **Add tensions as cards.** On the board, click **Add tensions to project**, or **Add tensions here** in a column menu, and pick existing tensions.
+4. **Capture drafts.** Click **+** in a column header, type a title and press **Enter**. A draft is a card without a thread; when it needs one, open its menu (**...**) and choose **Convert draft to tension**.
+5. **Assign and label.** Click a card title to open it in a side panel, then set its **Assignees** and **Labels**, comment or **Subscribe**. To find cards, use the **Type to filter** bar.
+6. **Move cards.** Drag a card to another column. To move several, select them with **Ctrl**+click (**Cmd**+click on macOS) or **Select all cards** in a column menu, then drag one of them. Columns can be dragged too.
+7. **Close the project.** In the **Projects** tab, open the project menu (**...**) and click **Close**. **Reopen** it from the **Closed** list.
 
 Details on columns, cards and templates are in [Projects and boards](../projects.md).
 
 ## Who can edit the board
-
-These people can change the board:
 
 | Who | How they get access |
 |---|---|
 | Coordinators of the linked circles, and the [Owner](../glossary.md#owner) | Always |
 | **Collaborators** | Added by name in the project form or the **Project settings** |
 | Members who hold a role | **Allow peers to edit** is ticked |
-| [Guests](../glossary.md#guest) | **Allow guests to edit** is ticked; this also ticks **Allow peers to edit** |
+| [Guests](../glossary.md#guest) | **Allow guests to edit** is ticked |
 
-Both boxes are off by default. Change them in the project form, or in **Project settings** from the menu icon of the board toolbar.
+Both boxes are off by default. Change them in the project form, or in **Project settings** from the board toolbar menu.
 
 ## Settings recipe
 

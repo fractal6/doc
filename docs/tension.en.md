@@ -20,25 +20,23 @@ The life of a tension: a role sends it to a circle, people comment on it, then i
 
 ## Definition
 
-Twitter uses tweets, Gmail uses emails, Fractale uses tensions. A tension is a general communication object, akin to an email, that can be sent to any circle or role.
-Philosophically, a tension is the distance between where you are and where you want to be.
+Twitter has tweets, Gmail has emails, Fractale has tensions: messages sent to a circle or a role.
+The word means the gap between where you are and where you want to be.
 
-A tension has a type, according to the problem it deals with. There are five types:
+A tension has one of five types:
 
 * **<g>Operational</g>**: the general type for everyday activities: a task, an issue or anything that needs to be shared in the organisation.
 * **<b>Governance</b>**: for topics about governance, the organisational structure, mandates, etc.
 * **<o>Help</o>**: for help requests, questions or clarifications.
-* **<r>Alert</r>**: for alerts and internal communication. Sending one needs [Coordinator](circle.md#coordinator) rights on the receiving circle.
-* **<pr>Announcement</pr>**: for announcements and external communication. It is sent to the root circle only, by a Coordinator.
+* **<r>Alert</r>**: for alerts and internal communication. It notifies every member of the receiving circle and its sub-circles. Sending one needs [Coordinator](circle.md#coordinator) rights on that circle.
+* **<pr>Announcement</pr>**: for announcements and external communication. A Coordinator sends it to the root circle, and it notifies everyone who watches the organisation.
 
-Each type has a notification policy and an access policy, which set who is notified when the tension is created and who can create it.
+Close a tension when it is solved; you can reopen it if needed. Closed tensions are hidden by default, but you can still search and display them.
 
-Tensions are closed when they are solved, and can be reopened if needed. Closed tensions are hidden in the default view, but they can still be searched and displayed.
-
-Labels can be attached to a tension, for visual hints and filtering. People in charge of a tension can be assigned to it.
+Add labels to a tension to spot and filter it. Assign it to the people in charge.
 
 ## Notifications
 
-At creation, an **Operational**, **Governance** or **Help** tension notifies the people involved in the receiving circle, an **Alert** notifies every member under that circle, and an **Announcement** notifies everyone who watches the organisation.
-After that, the tension's subscribers are notified of new comments and status changes. You are subscribed when you create, comment on, close or reopen a tension, and you can **Subscribe** or **Unsubscribe** at any time.
-See [Notifications and email](notifications.md) for who gets what, and how to receive fewer notifications.
+The lead link, assignees and subscribers of a tension are notified of its comments and status changes. The Coordinators of the receiving circle are notified when it is created or closed, and its Peers when it is created.
+You are subscribed when you create, comment on, close or reopen a tension; click **Subscribe** or **Unsubscribe** at any time.
+See [Notifications and email](notifications.md) for who gets what, and how to get fewer.

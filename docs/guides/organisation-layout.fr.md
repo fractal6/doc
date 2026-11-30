@@ -48,21 +48,21 @@ Chaque cercle a une visibilité :
 | **Private** | Uniquement les membres de l'organisation. |
 | **Secret** | Uniquement les rôles à l'intérieur de ce cercle. |
 
-Vous la choisissez à la création du cercle. Pour la changer ensuite, faites un clic droit sur le cercle dans la carte, ou utilisez le bouton de menu de son info-bulle, et choisissez **Visibilité**. Le changement s'applique au cercle et à ses rôles, pas à ses sous-cercles. Le cercle racine ne peut pas être **Secret**.
+Vous la choisissez à la création du cercle. Pour la changer ensuite, faites un clic droit sur le cercle dans la carte et choisissez **Visibilité** ; ses sous-cercles gardent la leur.
 
 Brightside garde l'organisation **Private** et rend **RH** **Secret** : les discussions sur les salaires restent entre les personnes qui y tiennent un rôle.
 
 ## Qui peut modifier quoi
 
-Chaque cercle a un mode de [gouvernance](../glossary.md#governance), choisi dans le formulaire du cercle sous **Gouvernance** et modifiable ensuite avec **Gouvernance** dans le même menu :
+Chaque cercle a un mode de [gouvernance](../glossary.md#governance), choisi dans le formulaire du cercle et modifiable ensuite avec **Gouvernance** dans le même menu :
 
-- **Coordinated**, par défaut : seuls les rôles d'autorité coordinateur ont les droits de modification dans leur cercle.
-- **Agile** : tous les rôles du cercle ont les droits de modification, sans distinction.
+- **Coordinated**, par défaut : seuls les rôles de coordinateur peuvent modifier le cercle.
+- **Agile** : tous les rôles du cercle peuvent le modifier.
 
-Un cercle sans rôle de coordinateur est couvert par les coordinateurs de ses cercles parents. Voir [Cercles, rôles et permissions](../circle.md#authority) pour les règles complètes.
+Un cercle sans rôle de coordinateur est géré par les coordinateurs de ses cercles parents. Voir [Cercles, rôles et permissions](../circle.md#authority) pour les règles complètes.
 
 !!! tip "Rôles répétés"
-    Si plusieurs cercles ont besoin du même rôle, par exemple un facilitateur, définissez-le une fois dans **Paramètres**, **Modèles de Rôles**. Les sous-cercles peuvent utiliser les modèles de leurs cercles parents. Voir [Créer et éditer des rôles modèles](../_shorts/help.md#creer-et-editer-des-roles-modeles).
+    Si plusieurs cercles ont besoin du même rôle, par exemple un facilitateur, définissez-le une fois dans **Paramètres**, **Modèles de Rôles** ; les sous-cercles peuvent aussi l'utiliser. Voir [Créer et éditer des rôles modèles](../_shorts/help.md#creer-et-editer-des-roles-modeles).
 
 ## Recette de réglages
 
@@ -77,7 +77,7 @@ Un cercle sans rôle de coordinateur est couvert par les coordinateurs de ses ce
 
 ## Erreurs à éviter
 
-- **Un cercle par personne.** Un cercle est un domaine d'équipe. Une personne tient des rôles ; donnez-lui des rôles, pas un cercle.
+- **Un cercle par personne.** Un cercle est un domaine d'équipe ; donnez aux personnes des rôles, pas un cercle.
 - **Une imbrication trop profonde.** Au-delà de trois niveaux, on se perd dans la carte. Préférez plus de cercles côte à côte.
 - **Des cercles pour les projets.** Un projet qui se termine laisse un cercle vide derrière lui. Utilisez un tableau.
 - **Des mandats vides.** Un rôle sans raison d'être n'apprend à personne ce qu'il peut en attendre. Une phrase suffit.

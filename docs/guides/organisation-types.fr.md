@@ -7,10 +7,10 @@ description: Structures et réglages en holacratie, sociocratie, coopérative, a
 
 Cette page propose une structure prête à l'emploi en holacratie, sociocratie, coopérative, association, ainsi que pour l'entreprise classique, la startup à plat et la communauté open source.
 
-Chaque section donne un arbre de [cercles](../glossary.md#circle) et de [rôles](../glossary.md#role) et une recette : le mode de gouvernance, la visibilité, qui coordonne et quels types de tension utiliser. Les réglages eux-mêmes sont expliqués dans [Concevoir la structure de votre organisation](organisation-layout.md).
+Chaque section donne un arbre de [cercles](../glossary.md#circle) et de [rôles](../glossary.md#role) et les réglages à reprendre. [Concevoir la structure de votre organisation](organisation-layout.md) explique ces réglages.
 
 !!! note "Types de tension utilisés ci-dessous"
-    **Opérationnel** pour le travail courant, **Question / Aide** pour les questions, **Gouvernance** pour la structure et les [mandats](../glossary.md#mandate). **Alerte** notifie tous les membres sous le cercle ciblé et demande les droits de coordinateur sur ce cercle. **Annonce** ne s'envoie que depuis le cercle racine, par un coordinateur, à toutes les personnes qui suivent l'organisation. Voir [Tensions](../tension.md).
+    **Opérationnel** pour le travail courant, **Question / Aide** pour les questions, **Gouvernance** pour la structure et les [mandats](../glossary.md#mandate). **Alerte** notifie tous les membres du cercle ciblé et de ses sous-cercles. **Annonce**, envoyée depuis le cercle racine, notifie toutes les personnes qui suivent l'organisation. Les deux sont envoyées par un coordinateur. Voir [Tensions](../tension.md).
 
 ## Entreprise hiérarchique classique
 
@@ -39,7 +39,7 @@ graph TD
 
 ## Startup à plat
 
-Pixel Forge, ce sont huit personnes qui construisent toutes le produit. Les fondateurs gardent le cercle racine ; les cercles de travail sont ouverts à tous ceux qui y tiennent un rôle.
+Pixel Forge, ce sont huit personnes qui construisent toutes le produit.
 
 ```mermaid
 graph TD
@@ -55,7 +55,7 @@ graph TD
 | Réglage | Valeur |
 |---|---|
 | Gouvernance | **Agile** dans **Produit** et **Croissance**, pour que chaque titulaire de rôle puisse les modifier |
-| Visibilité | Organisation **Private** ; tous les cercles **Private** |
+| Visibilité | Organisation et tous les cercles **Private** |
 | Qui coordonne | Les fondateurs, dans le cercle racine ; ils couvrent les sous-cercles, qui n'ont pas de rôle de coordinateur |
 | Types de tension | **Opérationnel** pour presque tout, **Gouvernance** pour remodeler cercles et rôles |
 

@@ -20,25 +20,23 @@ La vie d'une tension : un rôle l'adresse à un cercle, des personnes la comment
 
 ## Définition
 
-Twitter a ses tweets, Gmail ses emails, Fractale ses tensions. Une tension est un objet de communication général, proche d'un email, qui peut être adressé à n'importe quel cercle ou rôle.
-Philosophiquement, une tension est l'écart entre là où vous êtes et là où vous voulez être.
+Twitter a ses tweets, Gmail ses emails, Fractale ses tensions : des messages adressés à un cercle ou à un rôle.
+Le mot désigne l'écart entre là où vous êtes et là où vous voulez être.
 
-Une tension a un type, selon le sujet qu'elle traite. Il y en a cinq :
+Une tension a l'un de ces cinq types :
 
 * **<g>Opérationnel</g>** : le type général pour les activités quotidiennes : une tâche, un problème ou tout ce qui doit être partagé dans l'organisation.
 * **<b>Gouvernance</b>** : pour les sujets de gouvernance, la structure de l'organisation, les mandats, etc.
 * **<o>Question / Aide</o>** : pour les demandes d'aide, les questions ou les clarifications.
-* **<r>Alerte</r>** : pour les alertes et la communication interne. En envoyer une demande les droits de [coordinateur](circle.md#coordinator) sur le cercle destinataire.
-* **<pr>Annonce</pr>** : pour les annonces et la communication externe. Elle est adressée au cercle racine uniquement, par un coordinateur.
+* **<r>Alerte</r>** : pour les alertes et la communication interne. Elle notifie tous les membres du cercle destinataire et de ses sous-cercles. En envoyer une demande les droits de [coordinateur](circle.md#coordinator) sur ce cercle.
+* **<pr>Annonce</pr>** : pour les annonces et la communication externe. Un coordinateur l'adresse au cercle racine, et elle notifie toutes les personnes qui suivent l'organisation.
 
-Chaque type a une politique de notification et une politique d'accès, qui fixent qui est notifié à la création de la tension et qui peut la créer.
+Fermez une tension quand elle est résolue ; vous pouvez la rouvrir si besoin. Les tensions fermées sont masquées par défaut, mais vous pouvez toujours les rechercher et les afficher.
 
-Une tension est fermée quand elle est résolue, et peut être rouverte si besoin. Les tensions fermées sont masquées dans la vue par défaut, mais on peut toujours les rechercher et les afficher.
-
-On peut attacher des étiquettes à une tension, comme repères visuels et pour filtrer. Les personnes en charge d'une tension peuvent y être assignées.
+Ajoutez des étiquettes à une tension pour la repérer et la filtrer. Assignez-la aux personnes qui en sont en charge.
 
 ## Notifications
 
-À la création, une tension **Opérationnel**, **Gouvernance** ou **Question / Aide** notifie les personnes concernées du cercle destinataire, une **Alerte** notifie tous les membres sous ce cercle, et une **Annonce** notifie toutes les personnes qui suivent l'organisation.
-Ensuite, les abonnés de la tension sont notifiés des nouveaux commentaires et des changements de statut. Vous êtes abonné quand vous créez, commentez, fermez ou rouvrez une tension, et vous pouvez cliquer sur **S’abonner** ou **Se désabonner** à tout moment.
-Voir [Notifications et email](notifications.md) pour savoir qui reçoit quoi, et comment recevoir moins de notifications.
+Le référent, les assignés et les abonnés d'une tension sont notifiés de ses commentaires et de ses changements de statut. Les coordinateurs du cercle destinataire sont notifiés à sa création et à sa fermeture, et ses pairs à sa création.
+Vous êtes abonné quand vous créez, commentez, fermez ou rouvrez une tension ; cliquez sur **S’abonner** ou **Se désabonner** à tout moment.
+Voir [Notifications et email](notifications.md) pour savoir qui reçoit quoi, et comment en recevoir moins.

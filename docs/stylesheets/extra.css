@@ -7,3 +7,28 @@
 .md-header__source {
   display: none;
 }
+
+/* Notifications table: group label spanning its rows, with a curly brace pointing at them */
+.md-typeset table:not([class]) tbody + tbody > tr:first-child > * {
+  border-top: 2px solid var(--md-default-fg-color--lighter);
+}
+
+.md-typeset table:not([class]) th.notif-group {
+  position: relative;
+  min-width: 8rem;
+  padding-right: 1.6em;
+  vertical-align: middle;
+  color: var(--md-accent-fg-color);
+}
+
+.md-typeset table:not([class]) th.notif-group::after {
+  content: "";
+  position: absolute;
+  top: 0.5em;
+  bottom: 0.5em;
+  right: 0.4em;
+  width: 0.7em;
+  background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 100' preserveAspectRatio='none'%3E%3Cpath d='M1 1Q5 1 5 8V42Q5 50 9 50Q5 50 5 58V92Q5 99 1 99' fill='none' stroke='black' stroke-width='1.5' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 100' preserveAspectRatio='none'%3E%3Cpath d='M1 1Q5 1 5 8V42Q5 50 9 50Q5 50 5 58V92Q5 99 1 99' fill='none' stroke='black' stroke-width='1.5' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}

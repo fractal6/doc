@@ -17,7 +17,7 @@ Une carte d'organisation : le cercle racine apparaît, puis ses sous-cercles, pu
 
     ---
 
-    Cercles, rôles, mandats et tensions en termes simples, et un tour de l'application.
+    Cercles, rôles et tensions en termes simples, et un tour de l'application.
 
     [:octicons-arrow-right-24: Comment ça marche](start/how-it-works.md)
 
@@ -25,7 +25,7 @@ Une carte d'organisation : le cercle racine apparaît, puis ses sous-cercles, pu
 
     ---
 
-    Créez une organisation, ajoutez un cercle et un rôle, ouvrez une tension et invitez quelqu'un, en cinq minutes.
+    Créez votre organisation et invitez quelqu'un en cinq minutes.
 
     [:octicons-arrow-right-24: Démarrage rapide](start/quickstart.md)
 
@@ -33,7 +33,7 @@ Une carte d'organisation : le cercle racine apparaît, puis ses sous-cercles, pu
 
     ---
 
-    Ce que vous pouvez faire dans une organisation, par objectif et par statut : visiteur, invité, membre, coordinateur ou propriétaire.
+    Par où commencer selon votre objectif, et ce que permet chaque statut.
 
     [:octicons-arrow-right-24: Que puis-je faire ?](start/what-can-i-do.md)
 
@@ -41,7 +41,7 @@ Une carte d'organisation : le cercle racine apparaît, puis ses sous-cercles, pu
 
     ---
 
-    Des exemples concrets : une carte mentale en solo, un tableau de projet, un organigramme, et des structures pour entreprises, associations et coopératives.
+    Des exemples concrets : usage solo, tableaux de projet, organigrammes, entreprises, associations et coopératives.
 
     [:octicons-arrow-right-24: Guides](guides/index.md)
 
@@ -49,7 +49,7 @@ Une carte d'organisation : le cercle racine apparaît, puis ses sous-cercles, pu
 
     ---
 
-    Invitez des personnes par nom d'utilisateur ou par email, et comprenez les statuts d'invité et de membre.
+    Inviter des personnes par nom d'utilisateur ou par email ; statuts d'invité et de membre.
 
     [:octicons-arrow-right-24: Invitations et adhésion](invitations.md)
 
@@ -57,7 +57,7 @@ Une carte d'organisation : le cercle racine apparaît, puis ses sous-cercles, pu
 
     ---
 
-    Pourquoi vous avez reçu une notification, comment fonctionnent les emails, et comment en recevoir moins.
+    Qui est notifié, comment fonctionnent les emails, et comment en recevoir moins.
 
     [:octicons-arrow-right-24: Notifications et email](notifications.md)
 

@@ -16,15 +16,15 @@ Pour un exemple pas à pas, voir [Piloter un projet avec un tableau](guides/proj
 
 Un projet appartient au cercle où il a été créé et apparaît dans l'onglet **Projets** de ce cercle, sous **Ouvert** ou **Fermé**. L'onglet liste aussi les **Projets des sous-cercles**.
 
-Un projet a un **Nom** (100 caractères au plus), une **Description** facultative (280 caractères au plus), une disposition de colonnes, des **Collaborateurs** et des **Permissions**. Toute personne qui voit le cercle voit ses projets ; les collaborateurs les voient toujours.
+Un projet a un **Nom**, une **Description** facultative, une disposition de colonnes, des **Collaborateurs** et des **Permissions**. Toute personne qui voit le cercle voit ses projets ; les collaborateurs les voient toujours.
 
 Créer un projet demande les droits de coordinateur sur le cercle, ou d'être [propriétaire](circle.md#owner) : dans l'onglet **Projets**, cliquez sur **Nouveau projet**. Depuis le menu du projet (**...**) dans la liste, les mêmes personnes peuvent l'**Editer**, le **Déplacer** vers un autre cercle, le **Fermer** ou le **Réouvrir**.
 
 ## Colonnes
 
-Les colonnes sont du texte libre : chacune a un nom, une description et une couleur. Sur le tableau, la case **Add column** (libellé en anglais), après la dernière colonne, en ajoute une, et le menu de la colonne (**...**) propose **Editer**, **Ajouter des tensions ici**, **Sélectionner toutes les cartes**, **Supprimer la colonne** et **Retirer les éléments de cette colonne**. Faites glisser l'en-tête d'une colonne pour réordonner les colonnes.
+Chaque colonne a un nom, une description et une couleur. Sur le tableau, la case **Add column** (libellé en anglais), après la dernière colonne, en ajoute une, et le menu de la colonne (**...**) propose **Editer**, **Ajouter des tensions ici**, **Sélectionner toutes les cartes**, **Supprimer la colonne** et **Retirer les éléments de cette colonne**. Faites glisser l'en-tête d'une colonne pour réordonner les colonnes.
 
-Les tensions ajoutées avec **Ajouter des tensions au projet** arrivent dans une colonne **Triage** au début du tableau. Cette colonne n'a pas de menu, ne peut pas être déplacée, et reste masquée tant qu'elle est vide.
+Les tensions ajoutées avec **Ajouter des tensions au projet** arrivent dans une colonne **Triage** au début du tableau, masquée tant qu'elle est vide.
 
 ## Cartes
 
@@ -39,20 +39,20 @@ Faites glisser une carte pour la déplacer. Cliquez sur une carte pour la sélec
 
 ## Modèles
 
-Un nouveau projet démarre avec la disposition **Kanban simple** : **À faire**, **En cours** et **Terminé**. Le même menu liste les modèles de projet disponibles dans le cercle et **Créer un nouveau modèle de projet**.
+Dans le formulaire du projet, le menu **Colonnes** propose par défaut **Kanban simple** : **À faire**, **En cours** et **Terminé**. Il liste aussi les modèles de projet disponibles dans le cercle et **Créer un nouveau modèle de projet**.
 
 Les modèles de projet se gèrent dans l'onglet **Paramètres**, sous **Modèles de Projets**. Un modèle défini dans un cercle avec l'option **Récursif** activée est aussi disponible dans ses sous-cercles. Créer et modifier des modèles demande les droits de coordinateur sur ce cercle.
 
 ## Qui peut modifier un tableau
 
-Modifier le tableau, c'est ajouter, déplacer et retirer des colonnes, des cartes et des drafts. Ces personnes peuvent le faire :
+Modifier un tableau, c'est ajouter, déplacer et retirer ses colonnes et ses cartes. Ces personnes peuvent le faire :
 
 | Qui | Quand |
 |---|---|
 | Les coordinateurs du cercle du projet, et les propriétaires | Toujours |
 | Les **Collaborateurs** | Toujours ; ajoutez-les dans le formulaire du projet ou dans **Paramètres du projet** |
 | Les membres qui tiennent un rôle | **Autoriser les pairs à modifier** est coché |
-| Les [invités](circle.md#guest) | **Autoriser les invités à modifier** est coché ; le cocher coche aussi **Autoriser les pairs à modifier** |
+| Les [invités](circle.md#guest) | **Autoriser les invités à modifier** est coché |
 
 Les deux options sont décochées par défaut. Modifiez-les dans le formulaire du projet, ou dans la section **Permissions** des **Paramètres du projet**, ouverts depuis la barre d'outils du tableau.
 

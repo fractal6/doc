@@ -5,30 +5,28 @@ description: What can I do in a Fractale organisation? Find where to start for e
 
 # What can I do?
 
-What can I do in an organisation? It depends on your goal and on your status; the two tables below answer both.
+It depends on your goal and on your status in the organisation.
 
 ## By goal
 
 | I want to… | Where and how | Read more |
 |---|---|---|
-| Map my teams and who does what | **Overview** tab, **+** button: add circles and roles | [Design your organisation layout](../guides/organisation-layout.md) |
+| Map my teams and who does what | **Overview** tab, **+** button | [Design your organisation layout](../guides/organisation-layout.md) |
 | Track a task, an issue or a question | **+** button: open a [tension](../glossary.md#tension) | [Tensions](../tension.md) |
 | Run a project on a kanban board | **Projects** tab | [Run a project with a board](../guides/project-board.md) |
 | Bring people in | **Members** tab, **Invite people** | [Invitations and membership](../invitations.md) |
-| Decide who sees a circle | Circle visibility: Public, Private or Secret | [Circles, roles and permissions](../circle.md) |
-| Decide who can change a circle | Role authority (Peer or Coordinator) and circle governance mode | [Authority](../circle.md#authority) |
+| Decide who sees a circle | Circle visibility | [Circles, roles and permissions](../circle.md) |
+| Decide who can change a circle | Role authority and circle governance mode | [Authority](../circle.md#authority) |
 | Get fewer notifications | Unsubscribe from a tension, unwatch an organisation | [Notifications and email](../notifications.md) |
-| Organise my own ideas and projects | A private organisation of your own | [Solo, ideas and projects](../guides/solo.md) |
+| Organise my own ideas and projects | A private organisation | [Solo, ideas and projects](../guides/solo.md) |
 
 ## By status
-
-Your status in an organisation is one of these; see the [glossary](../glossary.md) for each term.
 
 - **Visitor**: not part of the organisation.
 - **[Guest](../glossary.md#guest)**: invited, with no role.
 - **[Member](../glossary.md#member)**: holds at least one role; the table assumes a [Peer](../glossary.md#peer) role.
 - **[Coordinator](../glossary.md#coordinator)**: holds a Coordinator role in a circle.
-- **[Owner](../glossary.md#owner)**: created the organisation or was made owner.
+- **[Owner](../glossary.md#owner)**: created the organisation or was made Owner.
 
 | Action | Visitor | Guest | Member | Coordinator | Owner |
 |---|---|---|---|---|---|
@@ -45,12 +43,12 @@ Your status in an organisation is one of these; see the [glossary](../glossary.m
 | Edit a project board | No | If allowed[^project] | If allowed[^project] | In linked circles | Yes |
 | Ask to join | If allowed[^join] | - | - | - | - |
 
-[^guest]: When the organisation setting **Guests can create tensions** is on, which is the default.
-[^project]: Project collaborators can always edit it. Otherwise the project settings decide whether members, and then guests, can edit it.
-[^join]: Only in public organisations with **Users can join this organisation** on; a coordinator validates the request. See [Invitations and membership](../invitations.md).
+[^guest]: If the organisation setting **Guests can create tensions** is on (the default).
+[^project]: Project collaborators always can; otherwise the project settings decide.
+[^join]: In public organisations with **Users can join this organisation** on; a coordinator approves the request. See [Invitations and membership](../invitations.md).
 
 !!! note "Scope of a Coordinator"
     "In their circle" also covers sub-circles that have no Coordinator role of their own. A secret circle is visible only to people who hold a role in it.
 
 !!! tip "Agile circles"
-    In a circle whose governance mode is **Agile**, every role holder of that circle has the Coordinator rights there, except for projects, labels and templates. See [Circles, roles and permissions](../circle.md).
+    In an **Agile** circle, every role holder there has Coordinator rights, except for projects, labels and templates. See [Circles, roles and permissions](../circle.md).

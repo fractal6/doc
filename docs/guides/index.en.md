@@ -5,7 +5,7 @@ description: Real-world Fractale guides with layouts and settings recipes, from 
 
 # Guides
 
-These guides are real-world examples: each one follows a fictional team, shows its layout and gives the settings to copy.
+Each guide follows a fictional team, shows its layout and gives the settings to copy.
 
 <div class="grid cards" markdown>
 
@@ -13,7 +13,7 @@ These guides are real-world examples: each one follows a fictional team, shows i
 
     ---
 
-    For freelancers and anyone who wants a mind map, an idea inbox and a personal kanban in one private space.
+    A private mind map, idea inbox and personal kanban, for freelancers and solo work.
 
     [:octicons-arrow-right-24: A mind map for your ideas and projects](solo.md)
 
@@ -21,7 +21,7 @@ These guides are real-world examples: each one follows a fictional team, shows i
 
     ---
 
-    For a team that ships a project: columns, cards, drafts, assignees and a weekly review.
+    For a team that ships a project: columns, cards, drafts and a weekly review.
 
     [:octicons-arrow-right-24: Kanban board for team projects](project-board.md)
 

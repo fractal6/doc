@@ -27,59 +27,52 @@ Sa visibilité détermine qui peut accéder à son contenu :
 * **Private** : les membres de l'organisation seulement, [invités](#guest) compris.
 * **Secret** : seulement les personnes qui tiennent un rôle dans ce cercle.
 
-Changer la visibilité d'un cercle la change aussi pour les rôles qui sont directement dedans.
+La visibilité d'un cercle s'applique aussi aux rôles qui sont directement dedans.
 
 ## Rôles { #roles }
 
-Selon la définition d'[Holacracy](https://github.com/holacracyone){:target="_blank"}, un ***rôle*** est une construction organisationnelle qu'une personne peut tenir et animer au nom de l'organisation. La personne qui tient un rôle en est le ***référent***.
+Un ***rôle*** est une responsabilité qu'une personne tient au nom de l'organisation, selon la définition d'[Holacracy](https://github.com/holacracyone){:target="_blank"}. La personne qui tient un rôle en est le ***référent***.
 
-La définition d'un rôle, son [mandat](glossary.md#mandate), comporte un nom descriptif et un ou plusieurs des éléments suivants :
+Un rôle est décrit par son [mandat](glossary.md#mandate) : un nom et un ou plusieurs des éléments suivants :
 
-1. une ***raison d'être*** : une capacité, un potentiel ou un but que le rôle poursuit ou exprime.
-2. un ou plusieurs ***domaines*** : des ressources, des processus ou d'autres éléments que le rôle peut contrôler et réguler en exclusivité, comme sa propriété, au service de sa raison d'être.
-3. une ou plusieurs ***responsabilités*** : des activités continues que le rôle gère et accomplit au service d'autres rôles ou de sa raison d'être.
+1. une ***raison d'être*** : ce à quoi sert le rôle.
+2. des ***domaines*** : ce que le rôle est seul à contrôler, comme des ressources ou des processus.
+3. des ***responsabilités*** : des activités continues dont le rôle s'occupe, pour d'autres rôles ou pour sa raison d'être.
 
-Un rôle peut aussi porter des ***politiques*** : des délégations ou des limites d'autorité, ou des règles particulières qui s'appliquent à ce rôle.
+Un rôle peut aussi porter des ***politiques*** : des règles, ou des délégations et des limites d'autorité, qui s'appliquent à ce rôle.
 
 ## Adhésion
 
-Votre adhésion à une organisation détermine vos droits d'accès et les ressources que vous pouvez atteindre. Elle prend l'une des formes suivantes.
+Votre adhésion détermine ce à quoi vous avez accès dans une organisation. Elle prend l'une des formes suivantes.
 
 #### Invité { #guest }
 
-Une personne qui a rejoint l'organisation, par une invitation ou une demande d'adhésion, mais qui ne tient aucun rôle. Un invité peut lire les cercles publics et privés, commenter les tensions et, si l'organisation le permet, créer des tensions. Voir [Invitations et adhésion](invitations.md).
+Une personne qui a rejoint l'organisation mais qui ne tient aucun rôle. Un invité peut lire les cercles publics et privés, commenter les tensions et, si l'organisation le permet, créer des tensions. Voir [Invitations et adhésion](invitations.md).
 
 #### Membre { #member }
 
-Une personne qui tient au moins un rôle. Ses droits viennent de l'[autorité](#authority) des rôles qu'elle tient. Quitter son dernier rôle fait redevenir un membre invité.
+Une personne qui tient au moins un rôle. Ses droits viennent de l'[autorité](#authority) des rôles qu'elle tient. Un membre qui quitte son dernier rôle redevient invité.
 
 #### Propriétaire { #owner }
 
-La personne qui a créé l'organisation en est le propriétaire. Un propriétaire a les droits de coordinateur dans tous les cercles, quels que soient les rôles qu'il tient. Une organisation peut avoir plusieurs propriétaires, et elle en garde toujours au moins un.
+La personne qui a créé l'organisation en est le propriétaire. Un propriétaire a les droits de coordinateur dans tous les cercles, quels que soient les rôles qu'il tient, mais n'est [notifié](notifications.md) que comme un coordinateur du cercle racine. Une organisation peut avoir plusieurs propriétaires, et elle en garde toujours au moins un.
 
 ## Autorité { #authority }
 
-En plus de son adhésion, une personne peut tenir un ou plusieurs rôles. Chaque rôle a un niveau d'autorité qui fixe ce que son référent peut faire dans le cercle où le rôle est défini.
+Chaque rôle a une autorité, **Peer** ou **Coordinator**, qui fixe ce que son référent peut faire dans le cercle du rôle.
 
 #### Pair { #peer }
 
-Un rôle **Peer** a les droits suivants dans son cercle :
-
-* créer des tensions et des commentaires.
-* modifier, fermer et rouvrir ses propres tensions, ou celles qui lui sont assignées.
-* proposer des modifications de mandat.
+Un rôle **Peer** peut créer des tensions et des commentaires, modifier, fermer et rouvrir ses propres tensions ou celles qui lui sont assignées, et proposer des modifications de mandat.
 
 #### Coordinateur { #coordinator }
 
-Un rôle **Coordinator** a les droits d'un pair, plus les droits suivants dans son cercle :
+Un rôle **Coordinator** a les droits d'un pair et gère son cercle :
 
-* inviter des personnes sur les rôles du cercle.
-* modifier, étiqueter, fermer et rouvrir toute tension adressée au cercle.
-* assigner des personnes aux tensions et déplacer les tensions.
-* créer des rôles et des sous-cercles.
-* modifier les propriétés des cercles et des rôles : mandat, autorité, visibilité et mode de gouvernance.
-* publier les modifications de mandat.
-* créer des projets, des étiquettes et des modèles.
+* toute tension adressée au cercle : la modifier, l'étiqueter, l'assigner, la déplacer, la fermer et la rouvrir.
+* les rôles et les sous-cercles : les créer, modifier leur mandat, leur autorité, leur visibilité et leur mode de gouvernance, et publier les modifications de mandat.
+* les invitations sur les rôles du cercle.
+* les projets, les étiquettes et les modèles.
 
 Inviter quelqu'un dans l'organisation elle-même demande les droits de coordinateur sur le cercle racine, ou d'être propriétaire. Voir [Invitations et adhésion](invitations.md).
 
@@ -106,18 +99,12 @@ Voir [Que puis-je faire ?](start/what-can-i-do.md) pour les mêmes droits à l'�
 
 ## Portée de l'autorité
 
-L'autorité donnée par un rôle s'applique dans les cercles comme suit :
-
-- Si un cercle a un ou plusieurs rôles coordinateur, seuls leurs référents, et les propriétaires, ont les droits de coordinateur sur ce cercle.
-- Si un cercle n'a pas de rôle coordinateur, ce sont les coordinateurs du cercle parent le plus proche qui en a un qui ont autorité sur lui.
+- Si un cercle a des rôles coordinateur, seuls leurs référents et les propriétaires ont les droits de coordinateur sur lui.
+- S'il n'en a aucun, ce sont les coordinateurs du cercle parent le plus proche qui en a un.
 
 ## Gouvernance { #governance }
 
-Chaque cercle a un mode de gouvernance :
+Chaque cercle a un mode de gouvernance, choisi à la création et modifiable ensuite :
 
-- **Coordinated** : les rôles coordinateur détiennent l'autorité de gouvernance.
-- **Agile** : tous les rôles ont la même autorité de gouvernance.
-
-**Coordinated** est le mode par défaut à la création d'un cercle ; il peut être changé à la création ou plus tard. Il applique la différence entre pair et coordinateur décrite plus haut.
-
-**Agile** donne à chaque rôle du cercle les droits de coordinateur dans ce cercle. C'est utile pour donner des droits étendus aux membres d'un cercle sans en faire des coordinateurs de l'organisation. Créer des projets, des étiquettes et des modèles demande toujours un rôle coordinateur.
+- **Coordinated**, par défaut : les rôles pair et coordinateur ont les droits décrits plus haut.
+- **Agile** : chaque rôle du cercle a les droits de coordinateur dans ce cercle, sauf pour créer des projets, des étiquettes et des modèles. Utilisez-le pour donner plus de droits à une équipe sans faire de ses membres des coordinateurs.

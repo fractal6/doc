@@ -7,10 +7,10 @@ description: Layouts and settings for holacracy, sociocracy, cooperative and non
 
 This page gives a ready-made layout for holacracy, sociocracy, cooperative and non-profit structures, as well as classic companies, flat startups and open-source communities.
 
-Each section has a tree of [circles](../glossary.md#circle) and [roles](../glossary.md#role) and a recipe: the governance mode, the visibility, who coordinates and which tension types to use. The settings themselves are explained in [Design your organisation layout](organisation-layout.md).
+Each section gives a tree of [circles](../glossary.md#circle) and [roles](../glossary.md#role) and the settings to copy. [Design your organisation layout](organisation-layout.md) explains the settings.
 
 !!! note "Tension types used below"
-    **Operational** for everyday work, **Help** for questions, **Governance** for structure and [mandates](../glossary.md#mandate). **Alert** notifies every member under the target circle and needs Coordinator rights on it. **Announcement** is sent from the root circle only, by a Coordinator, to everyone watching the organisation. See [Tensions](../tension.md).
+    **Operational** for everyday work, **Help** for questions, **Governance** for structure and [mandates](../glossary.md#mandate). **Alert** notifies every member of the target circle and its sub-circles. **Announcement**, sent from the root circle, notifies everyone watching the organisation. Both are sent by a Coordinator. See [Tensions](../tension.md).
 
 ## Classic hierarchical company
 
@@ -39,7 +39,7 @@ graph TD
 
 ## Flat startup
 
-Pixel Forge is eight people who all build the product. The founders keep the root circle; the work circles are open to everyone in them.
+Pixel Forge is eight people who all build the product.
 
 ```mermaid
 graph TD
@@ -55,7 +55,7 @@ graph TD
 | Setting | Value |
 |---|---|
 | Governance | **Agile** in **Build** and **Grow**, so every role holder can edit them |
-| Visibility | Organisation **Private**; every circle **Private** |
+| Visibility | Organisation and every circle **Private** |
 | Who coordinates | The founders, in the root circle; they cover the sub-circles, which have no Coordinator role |
 | Tension types | **Operational** for most things, **Governance** to reshape circles and roles |
 

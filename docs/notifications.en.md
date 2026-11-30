@@ -1,83 +1,89 @@
 ---
 title: Email notification settings and in-app notifications
-description: Email notification settings in Fractale. Why you got a notification, which events send an email, replying by email, and how to get fewer notifications.
+description: Who gets notified in Fractale, in the app and by email. What you receive, who your action notifies, replying by email, getting fewer notifications.
 ---
 
 # Email notification settings and in-app notifications
 
-Email notification settings decide whether the in-app notifications you get, in the bell at the top of the page, also reach your inbox; who is notified depends on how you relate to each [tension](glossary.md#tension).
+Fractale notifies you, in the app and by email, of what happens on the [tensions](glossary.md#tension) you are involved in and in the circles where you hold a role; never of your own actions.
 
 --8<-- "notify.html"
-An event on a tension reaches its assignee, its subscribers and the circle's coordinators, in the app and by email; the author of the event gets nothing.
+Closing a tension notifies its assignee, its subscribers and the circle's Coordinators, in the app and by email; the person who closed it gets nothing.
 
-## Why did I get this?
+Click the bell at the top of the page to see your notifications: **Inbox** lists them, with **Mark all as read** at the top; **Assigned** lists the tensions assigned to you.
 
-Each change on a tension, such as a new comment or a close, is an event. You are notified of it for the first reason in this table that applies to you:
+Emails are on by default and go to the address of your account. To turn them off, open your username menu at the top right, click **Settings**, open **Notifications** and turn off **Enable email notifications.**
 
-| You are | You are notified of |
-|---|---|
-| Mentioned with `@username` in the tension or a comment | The event that mentions you |
-| The holder of the role the tension describes | Every event |
-| Assigned to the tension | Every event |
-| Subscribed to the tension | Creation, comments, close, reopen, mandate changes, archiving, and people joining, leaving or taking a role |
-| A [Coordinator](circle.md#coordinator) of the receiving circle[^coordo] | Creation, close, mandate changes, archiving, people joining, leaving or taking a role, and moves to another circle. Not comments or reopens |
-| A [Peer](circle.md#peer) of the receiving circle | Creation and mandate changes only |
-| The person who made the change | Nothing |
+## Who gets notified
 
-[^coordo]: If the circle has no Coordinator, the Coordinators of the closest parent circle that has one. See [Scope of authority](circle.md#authority).
+=== "What you receive"
 
-Two tension types reach more people, at creation only; after that, the table above applies:
+    <table>
+    <thead>
+    <tr><th colspan="2">You are</th><th>Notification + email</th><th>Notification only</th></tr>
+    </thead>
+    <tbody>
+    <tr><th class="notif-group" rowspan="3" scope="rowgroup">Involved in the tension</th><td><strong>Lead link</strong> of the role the tension is about, or <strong>assignee</strong></td><td>Created, comment, closed, reopened, mandate updated, someone takes or leaves a role</td><td>Everything else (moved, title, labels, assignees, mandate archived...)</td></tr>
+    <tr><td><strong>Subscriber</strong>: you created, commented, closed or reopened the tension, or clicked <strong>Subscribe</strong></td><td>Created, comment, closed, reopened, mandate updated, someone takes or leaves a role</td><td>Mandate archived or unarchived</td></tr>
+    <tr><td><strong>Mentioned</strong> with <code>@username</code></td><td>The message that mentions you</td><td>-</td></tr>
+    </tbody>
+    <tbody>
+    <tr><th class="notif-group" rowspan="3" scope="rowgroup">Role in the receiving circle</th><td>[**Coordinator**](circle.md#coordinator) of the circle that receives the tension (if it has none: of the closest parent circle that has one)</td><td>Created, closed, mandate updated, someone takes or leaves a role</td><td>Mandate archived or unarchived, moved to another circle</td></tr>
+    <tr><td>[**Owner**](circle.md#owner) of the organisation</td><td>Same as a Coordinator, for tensions sent to the root circle, or to a circle with no Coordinator up to the root</td><td>Same as a Coordinator</td></tr>
+    <tr><td>[**Peer**](circle.md#peer) of the circle that receives the tension</td><td>Created, mandate updated</td><td>-</td></tr>
+    </tbody>
+    <tbody>
+    <tr><th class="notif-group" rowspan="2" scope="rowgroup">Organisation-wide messages</th><td>Member of the circle targeted by an **Alert**, or of one of its sub-circles ([Guests](circle.md#guest) included if it is the root circle)</td><td>Creation of the Alert</td><td>-</td></tr>
+    <tr><td><strong>Watching</strong> the organisation: you joined it or clicked <strong>Watch</strong></td><td>Creation of an <strong>Announcement</strong></td><td>-</td></tr>
+    </tbody>
+    <tbody>
+    <tr><th class="notif-group" scope="rowgroup">Your own actions</th><td><strong>Author</strong> of the action</td><td>Never</td><td>Never</td></tr>
+    </tbody>
+    </table>
 
-- **Alert**: everyone who holds a role in the receiving circle or its sub-circles. An Alert sent to the root circle reaches every member of the organisation, [Guests](glossary.md#guest) included.
-- **Announcement**: everyone who watches the organisation. You start watching an organisation when you join it.
+=== "Who your action notifies"
 
-You are subscribed to a tension when you create it, comment on it, close it or reopen it. A mention only counts for members of the organisation.
+    | You... | Notification + email | Notification only |
+    |---|---|---|
+    | **Create a tension** | Lead link, assignees, subscribers, Coordinators, Peers | - |
+    | **Comment** | Lead link, assignees, subscribers | - |
+    | **Close** the tension | Lead link, assignees, subscribers, Coordinators | - |
+    | **Reopen** the tension | Lead link, assignees, subscribers | - |
+    | **Update a mandate** | Lead link, assignees, subscribers, Coordinators, Peers | - |
+    | **Archive or unarchive a mandate** | - | Lead link, assignees, subscribers, Coordinators |
+    | **Take or leave a role** | Lead link, assignees, subscribers, Coordinators | - |
+    | **Move** the tension to another circle | - | Lead link, assignees, Coordinators |
+    | **Make other changes** (title, labels, assignees, type...) | - | Lead link, assignees |
+    | **Mention** `@username` | The mentioned member, for that message | - |
+    | **Create an Alert** | Everyone with a role in the target circle or its sub-circles (Guests included if it is the root circle), instead of the usual recipients | - |
+    | **Create an Announcement** | Everyone watching the organisation, instead of the usual recipients | - |
 
-## Email
+    You are never notified of your own action.
 
-Email is off or on for your whole account:
+Anything not listed: no notification. For example, a Coordinator gets comments only if they are also subscribed, assigned, lead link or mentioned; click **Subscribe** to get them.
 
-1. Open your username menu at the top right and click **Settings**.
-2. Open **Notifications**.
-3. Turn **Enable email notifications.** on or off. It is on by default.
+## Notification emails
 
-Emails go to the address of your account, which you confirmed when you signed up.
+Reply to a notification email and your reply is posted as a comment on the tension, under your name. Send it from the address of your account; attachments are added to the comment.
 
-When email is on, you get an email for an in-app notification about one of these events: creation, comment, close, reopen, mandate change, and people joining, leaving or taking a role. Changes to labels, assignees or the title, archiving, and moves never send an email. Two exceptions narrow it down:
+Each email ends with links:
 
-- As a Peer of the circle, you get an email only for creation and mandate changes.
-- As a Coordinator of the circle, you get no email for a comment alone.
-
-### Reply by email
-
-Reply to a notification email and your reply is posted as a comment on the tension, under your name. It must come from the address of your account, and you need the right to comment on that tension. The quoted original message is removed, and attachments are added to the comment.
-
-### The email footer
-
-Each email ends with the reason you got it and a **View it on Fractale** link, which also marks the notification as read. Depending on the reason, it adds:
-
-| Reason | Link in the footer |
-|---|---|
-| You are subscribed to the tension | **unsubscribe** from this tension |
-| You are watching the organisation (Announcement) | **unsubscribe** from all announcements of the organisation |
-| You are a member under the circle (Alert) | **leave this organisation** to stop receiving its alerts |
+- **View it on Fractale** opens the tension and marks the notification as read.
+- **unsubscribe** stops notifications for this tension, or for all announcements of the organisation if it is an Announcement.
+- **leave this organisation**, on an Alert, is the way to stop receiving its alerts.
 
 ## Get fewer notifications
 
-- **On a tension**: in the **Notifications** box of the tension, click **Unsubscribe**. Click **Subscribe** to follow it again.
-- **On an organisation**: click **Unwatch** in the organisation header to stop receiving its announcements, or **Watch** to receive them.
-- **By email**: turn off **Enable email notifications.**; in-app notifications keep working.
-- **In the app**: click the bell to open your notifications. **Inbox** lists them, with **Mark all as read** at the top; **Assigned** lists the tensions assigned to you.
+- **On a tension**: click **Unsubscribe** in the **Notifications** box of the tension. Click **Subscribe** to follow it again.
+- **On an organisation**: click **Unwatch** in the organisation header to stop its announcements.
+- **By email**: turn off **Enable email notifications.**; notifications stay in the app.
 
-Assignment, role holding and Coordinator rights cannot be muted on their own: ask to be unassigned, or [leave the role](_shorts/help.md#leave-role).
+As a lead link, assignee or Coordinator, you are notified as long as you hold that place: ask to be unassigned, or [leave the role](_shorts/help.md#leave-role).
 
 ## Invitations and votes
 
-Some changes wait for an answer before they apply: an invitation to the organisation, an invitation to a role, a request to join, or a tension moved between two circles that both Coordinators must approve. Each one is a contract, with its own notifications:
+An invitation to the organisation or to a role, a request to join, and a tension moved between two circles (both Coordinators must approve) wait for an answer before they apply. Each one is a contract, shown under a second badge on the bell: **You have pending contracts**.
 
-- **When it opens**, the invited person and the Coordinators of the circle are notified, with a link to accept or decline. The bell shows a second badge for it, titled **You have pending contracts**. Someone invited by email who has no account gets an email with a link to sign up. See [Invitations and membership](invitations.md).
-- **On a comment**, the same people are notified. Replying to the email posts a comment on the contract.
-- **When it is accepted**, the change is recorded on the tension and notified like any other event.
+- **When it opens and on each comment**, the invited person and the Coordinators of the circle are notified, with a link to accept or decline. Someone invited by email who has no account gets an email with a link to sign up. See [Invitations and membership](invitations.md).
+- **When it is accepted**, the change is notified like any other event.
 - **When it is declined**, the people who voted on it are notified in the app.
-
-Invitation and vote emails also depend on **Enable email notifications.**, and their footer links to your email settings.

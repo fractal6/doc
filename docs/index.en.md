@@ -17,7 +17,7 @@ An organisation map: the root circle appears, then its sub-circles, then roles, 
 
     ---
 
-    Circles, roles, mandates and tensions in plain words, and a tour of the app.
+    Circles, roles and tensions in plain words, and a tour of the app.
 
     [:octicons-arrow-right-24: How it works](start/how-it-works.md)
 
@@ -25,7 +25,7 @@ An organisation map: the root circle appears, then its sub-circles, then roles, 
 
     ---
 
-    Create an organisation, add a circle and a role, open a tension and invite someone, in five minutes.
+    Set up your organisation and invite someone in five minutes.
 
     [:octicons-arrow-right-24: Quick start](start/quickstart.md)
 
@@ -33,7 +33,7 @@ An organisation map: the root circle appears, then its sub-circles, then roles, 
 
     ---
 
-    What you can do in an organisation, by goal and by status: visitor, guest, member, coordinator or owner.
+    Where to start for each goal, and what each status allows.
 
     [:octicons-arrow-right-24: What can I do?](start/what-can-i-do.md)
 
@@ -41,7 +41,7 @@ An organisation map: the root circle appears, then its sub-circles, then roles, 
 
     ---
 
-    Real-world examples: a solo mind map, a project board, an org chart, and layouts for companies, associations and cooperatives.
+    Real-world examples: solo use, project boards, org charts, companies, associations and cooperatives.
 
     [:octicons-arrow-right-24: Guides](guides/index.md)
 
@@ -49,7 +49,7 @@ An organisation map: the root circle appears, then its sub-circles, then roles, 
 
     ---
 
-    Invite people by username or email, and understand the Guest and Member statuses.
+    Invite people by username or email; Guest and Member statuses.
 
     [:octicons-arrow-right-24: Invitations and membership](invitations.md)
 
@@ -57,7 +57,7 @@ An organisation map: the root circle appears, then its sub-circles, then roles, 
 
     ---
 
-    Why you got a notification, how email works, and how to quiet things down.
+    Who gets notified, how email works, and how to get fewer notifications.
 
     [:octicons-arrow-right-24: Notifications and email](notifications.md)
 

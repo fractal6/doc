@@ -5,7 +5,7 @@ description: "Guides Fractale tirés de cas concrets, avec structures et réglag
 
 # Guides
 
-Ces guides sont des exemples concrets : chacun suit une équipe fictive, montre sa structure et donne les réglages à reprendre.
+Chaque guide suit une équipe fictive, montre sa structure et donne les réglages à reprendre.
 
 <div class="grid cards" markdown>
 
@@ -13,7 +13,7 @@ Ces guides sont des exemples concrets : chacun suit une équipe fictive, montre 
 
     ---
 
-    Pour les indépendants et tous ceux qui veulent une carte mentale, une boîte à idées et un kanban personnel dans un même espace privé.
+    Une carte mentale, une boîte à idées et un kanban personnel privés, pour les indépendants et le travail en solo.
 
     [:octicons-arrow-right-24: Une carte mentale pour vos idées et projets](solo.md)
 
@@ -21,7 +21,7 @@ Ces guides sont des exemples concrets : chacun suit une équipe fictive, montre 
 
     ---
 
-    Pour une équipe qui mène un projet : colonnes, cartes, drafts, assignés et revue hebdomadaire.
+    Pour une équipe qui mène un projet : colonnes, cartes, drafts et revue hebdomadaire.
 
     [:octicons-arrow-right-24: Tableau kanban pour projets d'équipe](project-board.md)
 
