@@ -13,13 +13,13 @@ pr { color: #375a7f }
 
 # Tensions: discussions, tasks and governance
 
-A discussion thread sent to a [circle](glossary.md#circle) or a [role](glossary.md#role), called a [tension](glossary.md#tension), is the single building block Fractale uses for tasks, issues, questions, announcements — and even the [mandates](glossary.md#mandate) of circles and roles.
+A discussion thread sent to a [circle](glossary.md#circle) or a [role](glossary.md#role), called a [tension](glossary.md#tension), is the single building block Fractale uses for tasks, issues, questions, announcements – and even the [mandates](glossary.md#mandate) of circles and roles.
 
 --8<-- "tension-life.html"
 “Something is blocking me, so I open a tension and send it to the circle in charge. Two colleagues reply, we agree on a fix, and the tension is closed.”
 { .f6a-story }
 
-In plain terms, a tension is the gap between where you are and where you want to be. To open one, click the **+** button on the **Overview** map, click **+ Tension** in the **Tensions** tab, or open any circle or role and send a tension directly to it. You can also open a tension by sending an email directly to a circle or role — see [Open a tension by email](notifications.md#email-to-circle). To save time on recurring topics, [Coordinators](circle.md#coordinator) can pre-fill the form with reusable **Tension templates** in **Settings** → **Tension templates** (with an optional recursive setting to share them with sub-circles).
+In plain terms, a tension is the gap between where you are and where you want to be. To open one, click the **+** button on the **Overview** map, click **+ Tension** in the **Tensions** tab, or open any circle or role and send a tension directly to it. You can also open a tension by sending an email directly to a circle or role – see [Open a tension by email](notifications.md#email-to-circle). To save time on recurring topics, [Coordinators](circle.md#coordinator) can pre-fill the form with reusable **Tension templates** in **Settings** → **Tension templates** (with an optional recursive setting to share them with sub-circles).
 
 ## The five types { #types }
 
@@ -51,7 +51,7 @@ Smart shortcuts open inline pickers and turn references into clickable links:
 | `:word` | Opens an emoji picker |
 | `https://...` | Turns URLs into clickable links (external links open in a new tab) |
 
-In comments, you can react with emojis or open the **...** menu to **Copy text**, **Copy link**, **Edit** or **Delete** a comment (**Ctrl**+double-click your own comment to edit it in place). You can also reply directly by email from any notification — see [Notifications and email](notifications.md).
+In comments, you can react with emojis or open the **...** menu to **Copy text**, **Copy link**, **Edit** or **Delete** a comment (**Ctrl**+double-click your own comment to edit it in place). You can also reply directly by email from any notification – see [Notifications and email](notifications.md).
 
 ### Link attributes and HTML tags { #formatting-extras }
 
@@ -89,7 +89,7 @@ Being assigned to a tension:
 
 You are automatically subscribed to a tension when you create, comment on, close or reopen it. Click **Subscribe** or **Unsubscribe** at any time in the **Notifications** box on the right, or click **unsubscribe** at the bottom of a notification email.
 
-Notifications tied to a role — as lead link, assignee or Coordinator — follow that role rather than your subscription. See [Notifications and email](notifications.md) for how to tune them.
+Notifications tied to a role – as lead link, assignee or Coordinator – follow that role rather than your subscription. See [Notifications and email](notifications.md) for how to tune them.
 
 ### Status, pinning, moving and projects { #lifecycle }
 
@@ -102,8 +102,8 @@ Notifications tied to a role — as lead link, assignee or Coordinator — follo
 
 In the **Tensions** tab, switch between **List**, **By circles**, **By labels** and **By assignees**, change the order with **Sort by** (**Newest**, **Oldest**, **Activity**), and narrow down the list with filters:
 
-- **Type** — includes **More filters** for **Open roles**, **Roles**, **Circles**, **Archived roles** and **Archived circles**
-- **Status** — open, closed or all
+- **Type** – includes **More filters** for **Open roles**, **Roles**, **Circles**, **Archived roles** and **Archived circles**
+- **Status** – open, closed or all
 - **Label**, **Author** and **Depth** (current circle and direct children, or all sub-circles)
 
 ### Search and exact quotes { #search }
@@ -119,7 +119,7 @@ Quotes are especially useful for email addresses or multi-word phrases: searchin
 
 On desktop, click the export icon next to **+ Tension** in the **Tensions** tab to download the currently filtered tensions as an Excel spreadsheet (`.xlsx`).
 
-The file includes all matching tensions across every page (up to 10,000 rows), with ID, title, receiver, status, type, creation date, author, labels, assignees, projects, comment count and opening message — plus published mandate columns whenever governance tensions are included.
+The file includes all matching tensions across every page (up to 10,000 rows), with ID, title, receiver, status, type, creation date, author, labels, assignees, projects, comment count and opening message – plus published mandate columns whenever governance tensions are included.
 
 ## Governance tensions and contracts { #governance-tensions }
 
@@ -146,7 +146,7 @@ Circles and roles created directly by a Coordinator are published right away and
 
 When an action requires consent from two sides, Fractale opens a **[contract](glossary.md#contract)** on the tension rather than applying the change unilaterally:
 
-- Inviting someone to the organisation or to a role (Coordinator and invitee — see [Invitations and membership](invitations.md)).
+- Inviting someone to the organisation or to a role (Coordinator and invitee – see [Invitations and membership](invitations.md)).
 - Requesting to join an organisation (applicant and Coordinator).
 - Moving a circle or role to another circle when you do not hold Coordinator rights on both sides (source Coordinator and destination Coordinator).
 

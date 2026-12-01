@@ -7,7 +7,7 @@ content = """
 * **Organisation** : un cercle racine qui rassemble des personnes autour d'une raison d'être commune, structuré en rôles et sous-cercles.
 * **Cercle** : une équipe ou un domaine d'activité avec son mandat, ses rôles, ses sous-cercles, ses tensions et ses projets.
 * **Rôle** : une responsabilité tenue par un membre (son **Référent**) avec un mandat et une autorité (**Pair** ou **Coordinateur**).
-* **Mandat** : un document qui décrit un cercle ou un rôle en jusqu'à cinq rubriques — **Raison d’être**, **Domaines**, **Responsabilités**, **Politiques** et **Règles**.
+* **Mandat** : un document qui décrit un cercle ou un rôle en jusqu'à cinq rubriques – **Raison d’être**, **Domaines**, **Responsabilités**, **Politiques** et **Règles**.
 * **Tension** : un fil de discussion adressé à un cercle ou un rôle, parmi cinq types : **Opérationnel**, **Gouvernance**, **Question / Aide**, **Alerte** ou **Annonce**.
 
 Voir le [Glossaire](https://doc.fractale.co/fr/glossary/) et [Tensions](https://doc.fractale.co/fr/tension/).
@@ -103,7 +103,7 @@ Les tensions fermées sont masquées par défaut ; utilisez le filtre **Statut**
 [tension.tasks.comment]
 header = "Ajouter un commentaire"
 content = """
-Sur une page de tension, écrivez votre réponse dans l'onglet **Conversation** — Markdown, listes à cocher, `@mentions`, références `0x` et pièces jointes sont pris en charge — ou répondez directement à un email de notification.
+Sur une page de tension, écrivez votre réponse dans l'onglet **Conversation** – Markdown, listes à cocher, `@mentions`, références `0x` et pièces jointes sont pris en charge – ou répondez directement à un email de notification.
 
 Voir [Rédiger et mettre en forme](https://doc.fractale.co/fr/tension/#writing).
 """
@@ -155,7 +155,7 @@ Une tension de gouvernance est créée automatiquement pour suivre le mandat et 
 [role.tasks.edit]
 header = "Éditer un rôle"
 content = """
-Ouvrez le menu **...** du rôle sur la carte **Vue d’ensemble** et cliquez sur **Editer** — ou ouvrez **Document** dans sa tension de gouvernance — pour modifier son nom, son mandat, son autorité ou son **Référent**.
+Ouvrez le menu **...** du rôle sur la carte **Vue d’ensemble** et cliquez sur **Editer** – ou ouvrez **Document** dans sa tension de gouvernance – pour modifier son nom, son mandat, son autorité ou son **Référent**.
 
 Voir [Rôles](https://doc.fractale.co/fr/circle/#roles) et [Tensions de gouvernance](https://doc.fractale.co/fr/tension/#governance-tensions).
 """
@@ -191,7 +191,7 @@ Une tension de gouvernance est créée automatiquement pour suivre le mandat et 
 [circle.tasks.edit]
 header = "Éditer un cercle"
 content = """
-Ouvrez le menu **...** du cercle sur la carte **Vue d’ensemble** et cliquez sur **Editer** — ou ouvrez **Document** dans sa tension de gouvernance — pour modifier son nom, son mandat, son mode de gouvernance ou sa visibilité.
+Ouvrez le menu **...** du cercle sur la carte **Vue d’ensemble** et cliquez sur **Editer** – ou ouvrez **Document** dans sa tension de gouvernance – pour modifier son nom, son mandat, son mode de gouvernance ou sa visibilité.
 
 Voir [Cercles](https://doc.fractale.co/fr/circle/#circles) et [Tensions de gouvernance](https://doc.fractale.co/fr/tension/#governance-tensions).
 """

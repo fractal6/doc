@@ -13,13 +13,13 @@ pr { color: #375a7f }
 
 # Tensions : discussions, tâches et gouvernance
 
-Un fil de discussion adressé à un [cercle](glossary.md#circle) ou à un [rôle](glossary.md#role), appelé [tension](glossary.md#tension), est la brique unique que Fractale utilise pour les tâches, problèmes, questions, annonces — et même les [mandats](glossary.md#mandate) des cercles et des rôles.
+Un fil de discussion adressé à un [cercle](glossary.md#circle) ou à un [rôle](glossary.md#role), appelé [tension](glossary.md#tension), est la brique unique que Fractale utilise pour les tâches, problèmes, questions, annonces – et même les [mandats](glossary.md#mandate) des cercles et des rôles.
 
 --8<-- "tension-life.html"
 « Quelque chose me bloque : j'ouvre une tension et je l'adresse au cercle concerné. Deux collègues répondent, nous trouvons une solution, et la tension est fermée. »
 { .f6a-story }
 
-En termes simples, une tension désigne l'écart entre là où vous êtes et là où vous voulez être. Pour en ouvrir une, cliquez sur le bouton **+** de la carte **Vue d’ensemble**, cliquez sur **+ Tension** dans l'onglet **Tensions**, ou ouvrez n'importe quel cercle ou rôle et adressez-lui directement une tension. Vous pouvez aussi ouvrir une tension en envoyant un email directement à un cercle ou à un rôle — voir [Ouvrir une tension par email](notifications.md#email-to-circle). Pour gagner du temps sur les sujets récurrents, les [coordinateurs](circle.md#coordinator) peuvent préremplir le formulaire avec des **Modèles de Tensions** réutilisables dans **Paramètres** → **Modèles de Tensions** (avec l'option **Récursif** pour les partager avec les sous-cercles).
+En termes simples, une tension désigne l'écart entre là où vous êtes et là où vous voulez être. Pour en ouvrir une, cliquez sur le bouton **+** de la carte **Vue d’ensemble**, cliquez sur **+ Tension** dans l'onglet **Tensions**, ou ouvrez n'importe quel cercle ou rôle et adressez-lui directement une tension. Vous pouvez aussi ouvrir une tension en envoyant un email directement à un cercle ou à un rôle – voir [Ouvrir une tension par email](notifications.md#email-to-circle). Pour gagner du temps sur les sujets récurrents, les [coordinateurs](circle.md#coordinator) peuvent préremplir le formulaire avec des **Modèles de Tensions** réutilisables dans **Paramètres** → **Modèles de Tensions** (avec l'option **Récursif** pour les partager avec les sous-cercles).
 
 ## Les cinq types { #types }
 
@@ -51,7 +51,7 @@ Des raccourcis intelligents ouvrent des sélecteurs en ligne et transforment les
 | `:mot` | Ouvre un sélecteur d'émojis |
 | `https://...` | Transforme les URL en liens cliquables (les liens externes s'ouvrent dans un nouvel onglet) |
 
-Dans les commentaires, vous pouvez réagir avec des émojis ou ouvrir le menu **...** pour **Copier le texte**, **Copier le lien**, **Editer** ou **Supprimer** un commentaire (**Ctrl**+double-clic sur l'un de vos commentaires pour l'éditer sur place). Vous pouvez aussi répondre directement par email depuis n'importe quelle notification — voir [Notifications et email](notifications.md).
+Dans les commentaires, vous pouvez réagir avec des émojis ou ouvrir le menu **...** pour **Copier le texte**, **Copier le lien**, **Editer** ou **Supprimer** un commentaire (**Ctrl**+double-clic sur l'un de vos commentaires pour l'éditer sur place). Vous pouvez aussi répondre directement par email depuis n'importe quelle notification – voir [Notifications et email](notifications.md).
 
 ### Attributs de liens et balises HTML { #formatting-extras }
 
@@ -89,7 +89,7 @@ Les assignés sont les personnes chargées du suivi d'une tension. Choisissez-le
 
 Vous êtes automatiquement abonné à une tension quand vous la créez, la commentez, la fermez ou la rouvrez. Cliquez sur **S’abonner** ou **Se désabonner** à tout moment dans l'encadré **Notifications** à droite, ou sur **unsubscribe** au bas d'un email de notification.
 
-Les notifications liées à un rôle — comme référent, assigné ou coordinateur — suivent ce rôle plutôt que votre abonnement. Voir [Notifications et email](notifications.md) pour les ajuster.
+Les notifications liées à un rôle – comme référent, assigné ou coordinateur – suivent ce rôle plutôt que votre abonnement. Voir [Notifications et email](notifications.md) pour les ajuster.
 
 ### Statut, épinglage, déplacement et projets { #lifecycle }
 
@@ -102,8 +102,8 @@ Les notifications liées à un rôle — comme référent, assigné ou coordinat
 
 Dans l'onglet **Tensions**, passez entre **Liste**, **Par cercles**, **Par étiquettes** et **Par assignés**, changez l'ordre avec **Trier par** (**Plus récent**, **Plus ancien**, **Activité**), et affinez la liste grâce aux filtres :
 
-- **Type** — inclut **Plus de filtres** pour **Rôles ouverts**, **Rôles**, **Cercles**, **Rôles archivés** et **Cercles archivés**
-- **Statut** — **Ouvert**, **Fermé** ou tous
+- **Type** – inclut **Plus de filtres** pour **Rôles ouverts**, **Rôles**, **Cercles**, **Rôles archivés** et **Cercles archivés**
+- **Statut** – **Ouvert**, **Fermé** ou tous
 - **Etiquette**, **Auteur** et **Profondeur** (cercle courant et enfants directs, ou tous les sous-cercles)
 
 ### Recherche et expressions entre guillemets { #search }
@@ -119,7 +119,7 @@ Les guillemets sont particulièrement utiles pour les adresses email ou les expr
 
 Sur ordinateur, cliquez sur l'icône d'export à côté de **+ Tension** dans l'onglet **Tensions** pour télécharger les tensions filtrées au format tableur Excel (`.xlsx`).
 
-Le fichier reprend toutes les tensions correspondantes sur l'ensemble des pages (jusqu'à 10 000 lignes), avec identifiant, titre, destinataire, statut, type, date de création, auteur, étiquettes, assignés, projets, nombre de commentaires et message d'ouverture — plus les colonnes du mandat publié dès que des tensions de gouvernance sont incluses.
+Le fichier reprend toutes les tensions correspondantes sur l'ensemble des pages (jusqu'à 10 000 lignes), avec identifiant, titre, destinataire, statut, type, date de création, auteur, étiquettes, assignés, projets, nombre de commentaires et message d'ouverture – plus les colonnes du mandat publié dès que des tensions de gouvernance sont incluses.
 
 ## Tensions de gouvernance et contrats { #governance-tensions }
 
@@ -146,7 +146,7 @@ Les cercles et les rôles créés directement par un coordinateur sont publiés 
 
 Lorsqu'une action demande le consentement de deux parties, Fractale ouvre un **[contrat](glossary.md#contract)** sur la tension plutôt que d'appliquer le changement unilatéralement :
 
-- Inviter une personne dans l'organisation ou sur un rôle (coordinateur et personne invitée — voir [Invitations et adhésion](invitations.md)).
+- Inviter une personne dans l'organisation ou sur un rôle (coordinateur et personne invitée – voir [Invitations et adhésion](invitations.md)).
 - Demander à rejoindre une organisation (personne candidate et coordinateur).
 - Déplacer un cercle ou un rôle vers un autre cercle lorsque vous n'avez pas les droits de coordinateur des deux côtés (coordinateur d'origine et coordinateur de destination).
 

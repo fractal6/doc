@@ -5,7 +5,7 @@
 * **Organisation**: a root circle gathering people around a shared purpose, structured into roles and sub-circles.
 * **Circle**: a team or area of work with its own mandate, roles, sub-circles, tensions and projects.
 * **Role**: a responsibility held by a member (its **Lead link**) with a mandate and an authority (**Peer** or **Coordinator**).
-* **Mandate**: a document defining a circle or role across up to five sections — **Purpose**, **Domains**, **Accountabilities**, **Policies** and **Rules**.
+* **Mandate**: a document defining a circle or role across up to five sections – **Purpose**, **Domains**, **Accountabilities**, **Policies** and **Rules**.
 * **Tension**: a discussion thread sent to a circle or role, with one of five types: **Operational**, **Governance**, **Question & help**, **Alert** or **Announcement**.
 
 See the [Glossary](https://doc.fractale.co/glossary/) and [Tensions](https://doc.fractale.co/tension/).
@@ -88,7 +88,7 @@ Closed tensions are hidden by default; use the **Status** filter in the **Tensio
 
 ### Add comment
 
-On a tension page, write your reply in the **Conversation** tab — Markdown, checklists, `@mentions`, `0x` tension references and attachments are supported — or reply directly to a notification email.
+On a tension page, write your reply in the **Conversation** tab – Markdown, checklists, `@mentions`, `0x` tension references and attachments are supported – or reply directly to a notification email.
 
 See [Writing and formatting](https://doc.fractale.co/tension/#writing).
 
@@ -132,7 +132,7 @@ A governance tension is created automatically to track the role's mandate and re
 
 ### Edit role
 
-Open the role's **...** menu on the **Overview** map and click **Edit** — or open **Document** on its governance tension — to update its name, mandate, authority or **Lead link**.
+Open the role's **...** menu on the **Overview** map and click **Edit** – or open **Document** on its governance tension – to update its name, mandate, authority or **Lead link**.
 
 See [Roles](https://doc.fractale.co/circle/#roles) and [Governance tensions](https://doc.fractale.co/tension/#governance-tensions).
 
@@ -162,7 +162,7 @@ A governance tension is created automatically to track the circle's mandate and 
 
 ### Edit circle
 
-Open the circle's **...** menu on the **Overview** map and click **Edit** — or open **Document** on its governance tension — to update its name, mandate, governance mode or visibility.
+Open the circle's **...** menu on the **Overview** map and click **Edit** – or open **Document** on its governance tension – to update its name, mandate, governance mode or visibility.
 
 See [Circles](https://doc.fractale.co/circle/#circles) and [Governance tensions](https://doc.fractale.co/tension/#governance-tensions).
 

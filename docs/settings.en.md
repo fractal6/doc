@@ -11,15 +11,15 @@ Anyone signed in can open **Settings** on a circle to view its configuration; ch
 
 | Section | Who can change it | Scope |
 |---|---|---|
-| **Organisation** — avatar and switches | [Coordinators](circle.md#coordinator) of the root circle, and [Owners](circle.md#owner) | Whole organisation |
-| **Organisation** — **Terminology** | Owners | Whole organisation |
+| **Organisation** – avatar and switches | [Coordinators](circle.md#coordinator) of the root circle, and [Owners](circle.md#owner) | Whole organisation |
+| **Organisation** – **Terminology** | Owners | Whole organisation |
 | **Labels**, **Role templates**, **Tension templates**, **Project templates** | Coordinators of the circle, and Owners | Current circle (and sub-circles where inherited) |
 
 ## Organisation { #organisation }
 
 The **Organisation** section (**Organisation settings**) controls the settings that apply across the whole organisation.
 
-- **Edit the organisation / current circle**: the info box at the top links directly to **Edit the organisation (root circle)** — and **Edit the current circle** when you are on a sub-circle. Each link opens the [governance tension](tension.md#governance-tensions) where the circle's name, description, [mandate](glossary.md#mandate), visibility and governance mode are edited.
+- **Edit the organisation / current circle**: the info box at the top links directly to **Edit the organisation (root circle)** – and **Edit the current circle** when you are on a sub-circle. Each link opens the [governance tension](tension.md#governance-tensions) where the circle's name, description, [mandate](glossary.md#mandate), visibility and governance mode are edited.
 - **Avatar**: click **Change the avatar** to upload an image for the organisation, or **Remove** to go back to its initials.
 
 Four switches control membership, [tensions](glossary.md#tension) and pinning across the organisation:
@@ -35,8 +35,8 @@ Four switches control membership, [tensions](glossary.md#tension) and pinning ac
 
 In the **Terminology** block at the bottom of **Organisation settings**, an [Owner](circle.md#owner) can rename two core words across the organisation's interface:
 
-- **Tension** — for example *Ticket*, *Issue*, *Task*, *Proposal* or *Topic*.
-- **Mandate** — for example *Charter*, *Readme*, *Constitution* or *Guidelines*.
+- **Tension** – for example *Ticket*, *Issue*, *Task*, *Proposal* or *Topic*.
+- **Mandate** – for example *Charter*, *Readme*, *Constitution* or *Guidelines*.
 
 Custom terminology helps teams that do not use [Holacracy](glossary.md#holacracy) vocabulary adopt Fractale with words they already know, without changing how features work. The renamed **Tension** word is also used in tension spreadsheet exports.
 
@@ -48,7 +48,7 @@ The other four tabs in **Settings** manage reusable building blocks defined on t
 
 | Tab | What it defines | Sub-circle inheritance | Reference |
 |---|---|---|---|
-| **Labels** | Coloured tags (name, colour, optional description) to categorise and filter tensions | Always inherited by sub-circles | [Tensions — Labels](tension.md#labels) |
+| **Labels** | Coloured tags (name, colour, optional description) to categorise and filter tensions | Always inherited by sub-circles | [Tensions – Labels](tension.md#labels) |
 | **Role templates** | Reusable [role](glossary.md#role) definitions (name, colour, description, authority and mandate) | Always inherited by sub-circles | [Circles, roles and permissions](circle.md) |
 | **Tension templates** | Pre-filled tension forms (name, description, title, message, type, labels and assignees) | Shared with sub-circles when **Recursive** is checked | [Tensions](tension.md) |
 | **Project templates** | Reusable kanban board column layouts (name, description and columns) | Shared with sub-circles when **Recursive** is checked | [Projects and kanban boards](projects.md) |

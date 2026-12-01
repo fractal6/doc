@@ -7,7 +7,7 @@ hide:
 
 # Fractale, une plateforme d'auto-organisation
 
-Chaque équipe est un organisme vivant avec sa propre culture et son propre rythme — aucun modèle rigide ne convient à tous. **Fractale** ([fractale.co](https://fractale.co){:target="_blank"}) réunit discussions ([tensions](tension.md)), [tableaux kanban](projects.md) et carte vivante de [cercles et rôles](circle.md), pour que chacun voie qui fait quoi et agisse en autonomie. Commencez par un fil et un tableau, et laissez votre structure évoluer avec vous.
+Chaque équipe est un organisme vivant avec sa propre culture et son propre rythme – aucun modèle rigide ne convient à tous. **Fractale** ([fractale.co](https://fractale.co){:target="_blank"}) réunit discussions ([tensions](tension.md)), [tableaux kanban](projects.md) et carte vivante de [cercles et rôles](circle.md), pour que chacun voie qui fait quoi et agisse en autonomie. Commencez par un fil et un tableau, et laissez votre structure évoluer avec vous.
 
 [Démarrage rapide (5 min)](start/quickstart.md){ .md-button .md-button--primary }
 [Comment ça marche](start/how-it-works.md){ .md-button }

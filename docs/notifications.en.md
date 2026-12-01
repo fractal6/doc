@@ -77,7 +77,7 @@ Each email ends with links:
 
 You can open a new **Operational** tension in any active (non-archived) circle or role by sending an email to its Fractale address.
 
-- **From**: send from the email address linked to your Fractale account. You must have permission to create tensions in the target circle — a member of the organisation, or a [Guest](circle.md#guest) when **Guests can create tensions** is enabled in [Organisation settings](settings.md#organisation).
+- **From**: send from the email address linked to your Fractale account. You must have permission to create tensions in the target circle – a member of the organisation, or a [Guest](circle.md#guest) when **Guests can create tensions** is enabled in [Organisation settings](settings.md#organisation).
 - **To**: take the path after `/o/` (or `/t/`, `/p/`...) in the circle or role's URL and add `@fractale.co`:
 
 | Target | Example URL | Email address |

@@ -77,7 +77,7 @@ Les emails sont rédigés en anglais. Chacun se termine par des liens :
 
 Vous pouvez ouvrir une nouvelle tension **Opérationnel** dans n'importe quel cercle ou rôle actif (non archivé) en envoyant un email à son adresse Fractale.
 
-- **Expéditeur** : envoyez depuis l'adresse email liée à votre compte Fractale. Vous devez avoir le droit de créer des tensions dans le cercle visé — être membre de l'organisation, ou [invité](circle.md#guest) lorsque **Les invités peuvent créer des tensions** est activé dans les [paramètres de l'organisation](settings.md#organisation).
+- **Expéditeur** : envoyez depuis l'adresse email liée à votre compte Fractale. Vous devez avoir le droit de créer des tensions dans le cercle visé – être membre de l'organisation, ou [invité](circle.md#guest) lorsque **Les invités peuvent créer des tensions** est activé dans les [paramètres de l'organisation](settings.md#organisation).
 - **Destinataire** : reprenez le chemin après `/o/` (ou `/t/`, `/p/`...) dans l'URL du cercle ou du rôle et ajoutez `@fractale.co` :
 
 | Cible | Exemple d'URL | Adresse email |

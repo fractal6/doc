@@ -11,15 +11,15 @@ Toute personne connectée peut ouvrir **Paramètres** sur un cercle pour consult
 
 | Section | Qui peut modifier | Portée |
 |---|---|---|
-| **Organisation** — avatar et options | [Coordinateurs](circle.md#coordinator) du cercle racine et [propriétaires](circle.md#owner) | Toute l'organisation |
-| **Organisation** — **Terminologie** | Propriétaires | Toute l'organisation |
+| **Organisation** – avatar et options | [Coordinateurs](circle.md#coordinator) du cercle racine et [propriétaires](circle.md#owner) | Toute l'organisation |
+| **Organisation** – **Terminologie** | Propriétaires | Toute l'organisation |
 | **Etiquettes**, **Modèles de Rôles**, **Modèles de Tensions**, **Modèles de Projets** | Coordinateurs du cercle et propriétaires | Cercle courant (et sous-cercles s'ils sont hérités) |
 
 ## Organisation { #organisation }
 
 La section **Organisation** (**Paramètres de l’organisation**) contrôle les réglages qui s'appliquent à toute l'organisation.
 
-- **Modifier l'organisation ou le cercle courant** : l'encart en haut propose les liens **Editer l’organisation (cercle racine)** — et **Editer le cercle courant** lorsque vous êtes sur un sous-cercle. Chaque lien ouvre la [tension de gouvernance](tension.md#governance-tensions) où se modifient le nom, la description, le [mandat](glossary.md#mandate), la visibilité et le mode de gouvernance du cercle.
+- **Modifier l'organisation ou le cercle courant** : l'encart en haut propose les liens **Editer l’organisation (cercle racine)** – et **Editer le cercle courant** lorsque vous êtes sur un sous-cercle. Chaque lien ouvre la [tension de gouvernance](tension.md#governance-tensions) où se modifient le nom, la description, le [mandat](glossary.md#mandate), la visibilité et le mode de gouvernance du cercle.
 - **Avatar** : cliquez sur **Modifier l'avatar** pour téléverser une image pour l'organisation, ou sur **Supprimer** pour revenir à ses initiales.
 
 Quatre options contrôlent l'adhésion, les [tensions](glossary.md#tension) et l'épinglage dans l'organisation :
@@ -35,8 +35,8 @@ Quatre options contrôlent l'adhésion, les [tensions](glossary.md#tension) et l
 
 Dans le bloc **Terminologie** en bas des **Paramètres de l’organisation**, un [propriétaire](circle.md#owner) peut renommer deux termes clés dans toute l'interface de l'organisation :
 
-- **Tension** — par exemple *Ticket*, *Tâche*, *Proposition* ou *Sujet*.
-- **Mandat** — par exemple *Charte*, *Readme*, *Constitution* ou *Règlement*.
+- **Tension** – par exemple *Ticket*, *Tâche*, *Proposition* ou *Sujet*.
+- **Mandat** – par exemple *Charte*, *Readme*, *Constitution* ou *Règlement*.
 
 La terminologie personnalisée aide les équipes qui n'utilisent pas le vocabulaire de l'[Holacratie](glossary.md#holacracy) à adopter Fractale avec des mots familiers, sans rien changer au fonctionnement. Le terme choisi pour **Tension** est aussi repris dans les exports tableur des tensions.
 
@@ -48,7 +48,7 @@ Les quatre autres onglets de **Paramètres** gèrent les éléments réutilisabl
 
 | Onglet | Ce qu'il définit | Héritage dans les sous-cercles | Référence |
 |---|---|---|---|
-| **Etiquettes** | Étiquettes colorées (nom, couleur, description facultative) pour classer et filtrer les tensions | Toujours héritées par les sous-cercles | [Tensions — Étiquettes](tension.md#labels) |
+| **Etiquettes** | Étiquettes colorées (nom, couleur, description facultative) pour classer et filtrer les tensions | Toujours héritées par les sous-cercles | [Tensions – Étiquettes](tension.md#labels) |
 | **Modèles de Rôles** | Définitions de [rôles](glossary.md#role) réutilisables (nom, couleur, description, autorité et mandat) | Toujours hérités par les sous-cercles | [Cercles, rôles et permissions](circle.md) |
 | **Modèles de Tensions** | Formulaires de tension pré-remplis (nom, description, titre, message, type, étiquettes et assignés) | Partagés avec les sous-cercles si **Récursif** est coché | [Tensions](tension.md) |
 | **Modèles de Projets** | Dispositions de colonnes kanban réutilisables (nom, description et colonnes) | Partagés avec les sous-cercles si **Récursif** est coché | [Projets et tableaux](projects.md) |

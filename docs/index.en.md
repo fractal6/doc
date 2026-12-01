@@ -7,7 +7,7 @@ hide:
 
 # Fractale, a self-organisation platform
 
-Every team is a living organism with its own culture and rhythm — no single rigid model fits all. **Fractale** ([fractale.co](https://fractale.co){:target="_blank"}) brings discussions ([tensions](tension.md)), [kanban boards](projects.md) and a live map of [circles and roles](circle.md) together, so everyone sees who does what and can act with autonomy. Start with a thread and a board, and let your structure evolve as you grow.
+Every team is a living organism with its own culture and rhythm – no single rigid model fits all. **Fractale** ([fractale.co](https://fractale.co){:target="_blank"}) brings discussions ([tensions](tension.md)), [kanban boards](projects.md) and a live map of [circles and roles](circle.md) together, so everyone sees who does what and can act with autonomy. Start with a thread and a board, and let your structure evolve as you grow.
 
 [Quick start (5 min)](start/quickstart.md){ .md-button .md-button--primary }
 [How it works](start/how-it-works.md){ .md-button }

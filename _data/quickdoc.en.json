@@ -5,7 +5,7 @@
       {
         "name": "definition",
         "header": "Definitions",
-        "content": "* **Organisation**: a root circle gathering people around a shared purpose, structured into roles and sub-circles.\n* **Circle**: a team or area of work with its own mandate, roles, sub-circles, tensions and projects.\n* **Role**: a responsibility held by a member (its **Lead link**) with a mandate and an authority (**Peer** or **Coordinator**).\n* **Mandate**: a document defining a circle or role across up to five sections — **Purpose**, **Domains**, **Accountabilities**, **Policies** and **Rules**.\n* **Tension**: a discussion thread sent to a circle or role, with one of five types: **Operational**, **Governance**, **Question & help**, **Alert** or **Announcement**.\n\nSee the [Glossary](https://doc.fractale.co/glossary/) and [Tensions](https://doc.fractale.co/tension/).\n"
+        "content": "* **Organisation**: a root circle gathering people around a shared purpose, structured into roles and sub-circles.\n* **Circle**: a team or area of work with its own mandate, roles, sub-circles, tensions and projects.\n* **Role**: a responsibility held by a member (its **Lead link**) with a mandate and an authority (**Peer** or **Coordinator**).\n* **Mandate**: a document defining a circle or role across up to five sections – **Purpose**, **Domains**, **Accountabilities**, **Policies** and **Rules**.\n* **Tension**: a discussion thread sent to a circle or role, with one of five types: **Operational**, **Governance**, **Question & help**, **Alert** or **Announcement**.\n\nSee the [Glossary](https://doc.fractale.co/glossary/) and [Tensions](https://doc.fractale.co/tension/).\n"
       },
       {
         "name": "create",
@@ -65,7 +65,7 @@
       {
         "name": "comment",
         "header": "Add comment",
-        "content": "On a tension page, write your reply in the **Conversation** tab — Markdown, checklists, `@mentions`, `0x` tension references and attachments are supported — or reply directly to a notification email.\n\nSee [Writing and formatting](https://doc.fractale.co/tension/#writing).\n"
+        "content": "On a tension page, write your reply in the **Conversation** tab – Markdown, checklists, `@mentions`, `0x` tension references and attachments are supported – or reply directly to a notification email.\n\nSee [Writing and formatting](https://doc.fractale.co/tension/#writing).\n"
       },
       {
         "name": "assignee",
@@ -100,7 +100,7 @@
       {
         "name": "edit",
         "header": "Edit role",
-        "content": "Open the role's **...** menu on the **Overview** map and click **Edit** — or open **Document** on its governance tension — to update its name, mandate, authority or **Lead link**.\n\nSee [Roles](https://doc.fractale.co/circle/#roles) and [Governance tensions](https://doc.fractale.co/tension/#governance-tensions).\n"
+        "content": "Open the role's **...** menu on the **Overview** map and click **Edit** – or open **Document** on its governance tension – to update its name, mandate, authority or **Lead link**.\n\nSee [Roles](https://doc.fractale.co/circle/#roles) and [Governance tensions](https://doc.fractale.co/tension/#governance-tensions).\n"
       },
       {
         "name": "archive",
@@ -125,7 +125,7 @@
       {
         "name": "edit",
         "header": "Edit circle",
-        "content": "Open the circle's **...** menu on the **Overview** map and click **Edit** — or open **Document** on its governance tension — to update its name, mandate, governance mode or visibility.\n\nSee [Circles](https://doc.fractale.co/circle/#circles) and [Governance tensions](https://doc.fractale.co/tension/#governance-tensions).\n"
+        "content": "Open the circle's **...** menu on the **Overview** map and click **Edit** – or open **Document** on its governance tension – to update its name, mandate, governance mode or visibility.\n\nSee [Circles](https://doc.fractale.co/circle/#circles) and [Governance tensions](https://doc.fractale.co/tension/#governance-tensions).\n"
       },
       {
         "name": "archive",
