@@ -42,7 +42,7 @@
 [data-md-color-scheme="slate"] .f6n-hero,
 [data-md-color-scheme="slate"] .md-typeset .grid.cards.f6q {
     --f6n-ink: #ecebf5;
-    --f6n-paper: #2c2e3e;
+    --f6n-paper: #2c2a36;
     --f6n-shadow: #0b0b12;
     --f6n-tint: 0.2;
 }
@@ -97,8 +97,8 @@ svg.f6n { display: block; width: 100%; height: auto; }
     border: 1px solid var(--md-default-fg-color--lightest);
     border-radius: 0.4rem;
 }
-/* Pull the banner up against the title: Material puts a 1.25em gap under every H1 */
-.md-typeset h1 + .f6n-hero { margin-top: -1.4rem; }
+/* Pull the banner up closer to the title */
+.md-typeset h1 + .f6n-hero { margin-top: -0.4rem; }
 .md-typeset .f6n-hero svg.f6n { width: 100%; height: 100%; max-width: none; --f6n-c: initial; } /* uncoloured shapes stay paper */
 .md-typeset .f6n-hero .f6n-bg { fill-opacity: 0; }
 @media screen and (max-width: 44.984375em) {
