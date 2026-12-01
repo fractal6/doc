@@ -24,7 +24,7 @@
  * (a raw <div> is not parsed inside a list item, hence the pymdownx.blocks.html block; CSS moves the image to the top of the card).
  */
 
-.f6n, .f6n-hero {
+.f6n, .f6n-hero, .md-typeset .grid.cards.f6q {
     --f6n-ink: #1d1b33;
     --f6n-paper: #fff;
     --f6n-shadow: #1d1b33;
@@ -39,7 +39,8 @@
 }
 
 [data-md-color-scheme="slate"] .f6n,
-[data-md-color-scheme="slate"] .f6n-hero {
+[data-md-color-scheme="slate"] .f6n-hero,
+[data-md-color-scheme="slate"] .md-typeset .grid.cards.f6q {
     --f6n-ink: #ecebf5;
     --f6n-paper: #2c2e3e;
     --f6n-shadow: #0b0b12;
@@ -61,13 +62,29 @@ svg.f6n { display: block; width: 100%; height: auto; }
 .f6n-green { --f6n-c: var(--f6n-green); }
 .f6n-orange { --f6n-c: var(--f6n-orange); }
 
-/* Illustrated cards: the image becomes the top banner of the card */
-.md-typeset .grid.cards.f6q > ul > li { display: flex; flex-direction: column; overflow: hidden; border-radius: 0.4rem; }
+/* Illustrated cards: the image becomes the top banner of the card, framed with f6-neo ink and shadow */
+.md-typeset .grid.cards.f6q { grid-gap: 0.6rem; }
+.md-typeset .grid.cards.f6q > ul > li {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-color: color-mix(in srgb, var(--f6n-ink) 28%, transparent);
+    border-radius: 0.4rem;
+}
+.md-typeset .grid.cards.f6q > ul > li:hover,
+.md-typeset .grid.cards.f6q > ul > li:focus-within {
+    border-color: var(--f6n-ink);
+    box-shadow: 3px 3px 0 var(--f6n-shadow);
+}
+.md-typeset .grid.cards.f6q > ul > li:hover { transform: translate(-1px, -1px); }
 .md-typeset .grid.cards.f6q > ul > li > p { margin: 0.3em 0; }
 .md-typeset .grid.cards.f6q > ul > li > .f6n-img {
     order: -1;
     margin: -0.8rem -0.8rem 0.6rem;
-    border-bottom: 0.05rem solid var(--md-default-fg-color--lightest);
+    border-bottom: 0.05rem solid color-mix(in srgb, var(--f6n-ink) 22%, transparent);
+}
+@media (prefers-reduced-motion: reduce) {
+    .md-typeset .grid.cards.f6q > ul > li:hover { transform: none; }
 }
 
 /* Guide banner: the guide's card image at the top of its page, right below the H1. The banner paints the

@@ -42,11 +42,50 @@
     color: var(--md-default-fg-color--light);
 }
 
+/* Hero CTA button row: side-by-side Material buttons, wrapping on narrow screens.
+   Markup: [Label](page.md){ .md-button ... } links in a paragraph with { .f6-cta }. */
+.md-typeset .f6-cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 1rem 0 2rem;
+}
+.md-typeset .f6-cta > p {
+    display: contents;
+}
+.md-typeset .f6-cta .md-button {
+    font-size: 0.8rem;
+    border-radius: 0.25rem;
+}
+.md-typeset .f6-cta .f6-cta-link {
+    margin-left: 0.4rem;
+    font-size: 0.8rem;
+    color: var(--md-default-fg-color--light);
+}
+.md-typeset .f6-cta .f6-cta-link:hover,
+.md-typeset .f6-cta .f6-cta-link:focus-visible {
+    color: var(--md-accent-fg-color);
+}
+@media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+}
+
 /* Clickable cards: the bold title is the card's only link, stretched over the whole card.
-   Markup: -   __[Title](page.md)__ in a <div class="grid cards" markdown>. */
+   Markup: -   __[Title](page.md)__ (optionally preceded by :material-...:{ .lg .middle }) in a <div class="grid cards" markdown>. */
 .md-typeset .grid.cards > ul > li {
     position: relative;
     transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.md-typeset .grid.cards > ul > li > p:first-child:has(> .twemoji) {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.md-typeset .grid.cards > ul > li > p:first-child > .twemoji {
+    flex-shrink: 0;
+    color: var(--md-default-fg-color--light);
+    transition: color 0.15s ease;
 }
 .md-typeset .grid.cards > ul > li > p:first-child a {
     color: var(--md-default-fg-color);
@@ -61,7 +100,8 @@
     transform: translateY(-2px);
     border-color: var(--md-accent-fg-color);
 }
-.md-typeset .grid.cards > ul > li:hover > p:first-child a {
+.md-typeset .grid.cards > ul > li:hover > p:first-child a,
+.md-typeset .grid.cards > ul > li:hover > p:first-child > .twemoji {
     color: var(--md-accent-fg-color);
 }
 .md-typeset .grid.cards > ul > li:has(> p:first-child a:focus-visible) {
@@ -69,6 +109,7 @@
     outline-offset: 2px;
 }
 @media (prefers-reduced-motion: reduce) {
-    .md-typeset .grid.cards > ul > li { transition: none; }
+    .md-typeset .grid.cards > ul > li,
+    .md-typeset .grid.cards > ul > li > p:first-child > .twemoji { transition: none; }
     .md-typeset .grid.cards > ul > li:hover { transform: none; }
 }

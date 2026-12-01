@@ -3,11 +3,17 @@ title: Plateforme d'auto-organisation pour les équipes
 description: "Fractale est une plateforme d'auto-organisation : des discussions en tensions, vos projets en kanban, vos équipes en cercles et rôles."
 hide:
   - navigation
+  - toc
 ---
 
 # Fractale, une plateforme d'auto-organisation
 
-**Fractale** ([fractale.co](https://fractale.co){:target="_blank"}) est une plateforme d'auto-organisation : discutez en [tensions](tension.md "Tension : un fil de discussion adressé à un cercle ou à un rôle pour suivre une tâche, un problème, une idée ou une question."), menez le travail sur des [tableaux](projects.md) et cartographiez vos équipes en [cercles](circle.md "Cercle : une équipe, un groupe de rôles et de sous-cercles autour d'une raison d'être commune. L'organisation elle-même est le cercle racine."). Nouveau ici ? Lisez [Comment ça marche](start/how-it-works.md), ou choisissez une question ci-dessous.
+Chaque équipe est un organisme vivant avec sa propre culture et son propre rythme — aucun modèle rigide ne convient à tous. **Fractale** ([fractale.co](https://fractale.co){:target="_blank"}) réunit discussions ([tensions](tension.md)), [tableaux kanban](projects.md) et carte vivante de [cercles et rôles](circle.md), pour que chacun voie qui fait quoi et agisse en autonomie. Commencez par un fil et un tableau, et laissez votre structure évoluer avec vous.
+
+[Démarrage rapide (5 min)](start/quickstart.md){ .md-button .md-button--primary }
+[Comment ça marche](start/how-it-works.md){ .md-button }
+[Référence ↓](#reference){ .f6-cta-link }
+{ .f6-cta }
 
 ## Que cherchez-vous ? { #start }
 
@@ -69,45 +75,57 @@ hide:
 
 </div>
 
-## Apprendre les bases { #basics }
+## Référence { #reference }
 
 <div class="grid cards" markdown>
 
--   __[Comment ça marche](start/how-it-works.md)__
+-   :material-forum-outline:{ .lg .middle } __[Tensions](tension.md)__
 
     ---
 
-    Par quoi commencer, pas à pas : tensions, tableaux, puis cercles et rôles, et un tour de l'application.
+    Fils de discussion pour tâches, problèmes et gouvernance : types, étiquettes, mentions et modèles.
 
--   __[Démarrage rapide](start/quickstart.md)__
-
-    ---
-
-    Ouvrez votre première tension et placez-la sur un tableau en cinq minutes.
-
--   __[Glossaire](glossary.md)__
+-   :material-view-column-outline:{ .lg .middle } __[Projets et tableaux](projects.md)__
 
     ---
 
-    Les mots de Fractale en langage simple : tension, cercle, rôle, mandat, invité, membre.
+    Tableaux kanban faits de colonnes, tensions et drafts, avec modèles et collaborateurs.
 
--   __[Invitations et adhésion](invitations.md)__
+-   :material-chart-bubble:{ .lg .middle } __[Cercles, rôles et permissions](circle.md)__
+
+    ---
+
+    Visibilité, mandats, autorités Peer et Coordinator, et modes de gouvernance.
+
+-   :material-account-plus-outline:{ .lg .middle } __[Invitations et adhésion](invitations.md)__
 
     ---
 
     Inviter des personnes par nom d'utilisateur ou par email ; statuts d'invité et de membre.
 
--   __[Notifications et email](notifications.md)__
+-   :material-bell-outline:{ .lg .middle } __[Notifications et email](notifications.md)__
 
     ---
 
     Qui est notifié, comment fonctionnent les emails, et comment en recevoir moins.
 
--   __[Aide rapide](_shorts/help.md)__
+-   :material-cog-outline:{ .lg .middle } __[Paramètres de l'organisation](settings.md)__
+
+    ---
+
+    Avatar, options d'accès et de tensions, vocabulaire personnalisé, étiquettes et modèles.
+
+-   :material-lightning-bolt-outline:{ .lg .middle } __[Aide rapide](_shorts/help.md)__
 
     ---
 
     De courts pas-à-pas pour les actions courantes : ouvrir une tension, inviter quelqu'un, ajouter un rôle ou un cercle.
+
+-   :material-book-open-variant-outline:{ .lg .middle } __[Glossaire](glossary.md)__
+
+    ---
+
+    Les mots de Fractale en langage simple : tension, cercle, rôle, mandat, invité, membre.
 
 </div>
 
