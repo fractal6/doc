@@ -55,7 +55,9 @@ nav:
 
 theme:
   name: material
-  logo: assets/logo.png
+  icon:
+    logo: custom/logo
+  favicon: assets/favicon.svg
   custom_dir: overrides
   features:
     - announce.dismiss
