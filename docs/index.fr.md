@@ -2,7 +2,6 @@
 title: Plateforme d'auto-organisation pour les équipes
 description: "Fractale est une plateforme d'auto-organisation : des discussions en tensions, vos projets en kanban, vos équipes en cercles et rôles."
 hide:
-  - navigation
   - toc
 ---
 

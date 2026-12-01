@@ -38,7 +38,8 @@ User documentation for [Fractale](https://fractale.co), published at https://doc
 - The app links to `/tension`, `/circle/#authority` and `/circle/#<roletype>`: keep `circle.md` ids `authority`, `peer`, `coordinator`, `guest`, `member`, `owner` in both languages.
 - The Quick help shipped in the app links to doc pages and ids (e.g. `/tension/#governance-tensions`, `/settings/`): renaming a page or an id means updating `shorts/doc.*.toml` and running `make quickdoc`. Pages also link to Quick help headings (`_shorts/help.md#create-role`...), so keep those headers stable.
 - Headings linked from another page carry an explicit id (`## Title { #id }`), identical in EN and FR.
-- A top-level tab made of a single page (`index`, `faq_dev`) sets `hide: [navigation]` in its front matter, so no empty left menu shows.
+- No top tabs: the left sidebar holds the whole nav (`navigation.sections`, top-level sections shown as labels). Do not set `hide: [navigation]` on a page, or it loses the only menu on desktop. `hide: [toc]` (card pages without H2: landing page, Guides index) widens the content column on desktop so the cards fit 3 per row; paragraphs keep the reading width.
+- Footer on desktop (`extra.css`, desktop layout block): the copyright and social icons are a block fixed at the bottom of the sidebar column, and only the previous / next links stay at the end of the page, under the text column. Below 76.25em Material's footer bar is unchanged.
 - A scene is used on at most one page per nav section; the landing page has no scene, only a short intro and navigation cards.
 
 ## Commands

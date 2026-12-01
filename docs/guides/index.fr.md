@@ -1,6 +1,8 @@
 ---
 title: "Guides : exemples concrets pour Fractale"
 description: "Guides Fractale tirés de cas concrets, avec structures et réglages : kanban en solo, tableau de projet, organigrammes d'entreprise et d'association."
+hide:
+  - toc
 ---
 
 # Guides

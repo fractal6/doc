@@ -1,6 +1,8 @@
 ---
 title: "Guides: real-world examples for Fractale"
 description: Real-world Fractale guides with layouts and settings recipes, from a solo kanban and a project board to org charts for companies and associations.
+hide:
+  - toc
 ---
 
 # Guides

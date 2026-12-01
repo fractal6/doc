@@ -2,7 +2,6 @@
 title: Self-organisation platform for teams
 description: Fractale is a self-organisation platform. Discuss in tensions, run projects on kanban boards and map your teams as circles and roles.
 hide:
-  - navigation
   - toc
 ---
 

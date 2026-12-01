@@ -24,7 +24,7 @@ extra:
       link: https://fractale.co
       name: fractale.co
     - icon: fontawesome/brands/github
-      link: https://github.com/fractal6/doc
+      link: https://github.com/fractal6
     - icon: material/chat-outline
       link: https://matrix.to/#/#fractal6:matrix.org
       name: Chat on matrix
@@ -61,7 +61,7 @@ theme:
   custom_dir: overrides
   features:
     - announce.dismiss
-    - navigation.tabs
+    - navigation.sections
     - navigation.indexes
     - navigation.top
     - navigation.footer

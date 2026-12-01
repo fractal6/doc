@@ -1,6 +1,10 @@
-/* Palette: warm off-white page with the f6-neo ink as text (light), neutral near-black instead of
-   Material's blue-grey slate (dark). Material derives most other colours from these. */
+/* Palette: warm off-white page with the f6-neo ink as text (light), deep navy (dark).
+   Material derives most other colours from these. --f6-surface (sidebar), --f6-surface-strong (hover)
+   and --f6-border are ours, used by the header and sidebar layout below. */
 [data-md-color-scheme="default"] {
+    --f6-surface: #f5f3ee;
+    --f6-surface-strong: #ebe8e0;
+    --f6-border: rgba(29, 27, 51, 0.1);
     --md-default-fg-color: rgba(29, 27, 51, 0.92);
     --md-default-fg-color--light: rgba(29, 27, 51, 0.64);
     --md-default-fg-color--lighter: rgba(29, 27, 51, 0.36);
@@ -12,19 +16,149 @@
     --md-code-bg-color: #f2f0ea;
 }
 [data-md-color-scheme="slate"] {
-    --md-default-fg-color: hsla(250, 10%, 93%, 0.88);
-    --md-default-fg-color--light: hsla(250, 10%, 93%, 0.6);
-    --md-default-fg-color--lighter: hsla(250, 10%, 93%, 0.34);
-    --md-default-fg-color--lightest: hsla(250, 10%, 93%, 0.12);
-    --md-default-bg-color: hsl(250, 7%, 11%);
-    --md-default-bg-color--light: hsla(250, 7%, 11%, 0.54);
-    --md-default-bg-color--lighter: hsla(250, 7%, 11%, 0.26);
-    --md-default-bg-color--lightest: hsla(250, 7%, 11%, 0.07);
-    --md-code-bg-color: hsl(250, 7%, 15%);
-    --md-code-bg-color--light: hsla(250, 7%, 15%, 0.9);
-    --md-code-bg-color--lighter: hsla(250, 7%, 15%, 0.54);
-    --md-footer-bg-color: hsl(250, 7%, 8%);
-    --md-footer-bg-color--dark: hsl(250, 7%, 6%);
+    --f6-surface: #111827;
+    --f6-surface-strong: #1f2937;
+    --f6-border: #1f2937;
+    --md-default-fg-color: #f3f4f6;
+    --md-default-fg-color--light: #9ca3af;
+    --md-default-fg-color--lighter: #6b7280;
+    --md-default-fg-color--lightest: rgba(148, 163, 184, 0.14);
+    --md-default-bg-color: #0b1120;
+    --md-default-bg-color--light: rgba(11, 17, 32, 0.54);
+    --md-default-bg-color--lighter: rgba(11, 17, 32, 0.26);
+    --md-default-bg-color--lightest: rgba(11, 17, 32, 0.07);
+    --md-code-bg-color: #151e2f;
+    --md-code-bg-color--light: rgba(21, 30, 47, 0.9);
+    --md-code-bg-color--lighter: rgba(21, 30, 47, 0.54);
+    --md-footer-bg-color: #111827;
+    --md-footer-bg-color--dark: #0b1120;
+}
+
+/* Header: page-coloured with a hairline border instead of a solid primary-colour bar */
+.md-header {
+    --md-primary-fg-color: var(--md-default-bg-color);
+    --md-primary-bg-color: var(--md-default-fg-color);
+    --md-primary-bg-color--light: var(--md-default-fg-color--light);
+    box-shadow: 0 1px 0 var(--f6-border);
+}
+@media screen and (min-width: 60em) {
+    .md-header .md-search__form {
+        background-color: var(--f6-surface);
+        box-shadow: inset 0 0 0 1px var(--f6-border);
+        border-radius: 0.4rem;
+    }
+    .md-header .md-search__form:hover { background-color: var(--f6-surface-strong); }
+}
+
+/* Desktop layout: full-width page, the whole nav in a left column flush with the window edge
+   (own surface and border, uppercase section labels), the text column centred in the rest. */
+@media screen and (min-width: 76.25em) {
+    .md-header__inner.md-grid,
+    .md-main__inner.md-grid {
+        max-width: none;
+    }
+    .md-header__inner { padding: 0 0.6rem; }
+    .md-main__inner { margin-top: 0; }
+    /* The sidebar box has no height of its own (Material sizes its scroll area), so the column is
+       painted on the page container (main and footer): full page height, 13rem wide, 1px border. */
+    .md-container:has(.md-sidebar--primary:not([hidden])) {
+        background: linear-gradient(to right,
+            var(--f6-surface) 13rem, var(--f6-border) 13rem calc(13rem + 1px), transparent calc(13rem + 1px));
+    }
+    .md-sidebar--primary { width: 13rem; padding: 0; }
+    /* NOTE(gotcha): Material shrinks the scroll area when the footer scrolls into view; the
+       min-height keeps it down to the window bottom (2.4rem = header) and the transparent border
+       ends it, scrollbar included, at the top of the fixed footer block (4rem, see below) */
+    .md-sidebar--primary .md-sidebar__scrollwrap {
+        min-height: calc(100vh - 2.4rem);
+        margin: 0;
+        border-bottom: 4rem solid transparent;
+    }
+    .md-nav--primary > .md-nav__title { display: none; }
+    .md-nav--primary > .md-nav__list { padding: 1.6rem 0.8rem 1.2rem; }
+    .md-nav--primary .md-nav__item { padding: 0; }
+    .md-nav--primary .md-nav__link {
+        margin-top: 0.1rem;
+        padding: 0.4rem 0.6rem;
+        border-radius: 0.4rem;
+        color: var(--md-default-fg-color--light);
+        transition: background-color 125ms, color 125ms;
+    }
+    .md-nav--primary .md-nav__link[href]:hover {
+        background: var(--f6-surface-strong);
+        color: var(--md-default-fg-color);
+    }
+    .md-nav--primary .md-nav__link--active,
+    .md-nav--primary .md-nav__link--active[href]:hover {
+        background: color-mix(in srgb, var(--md-typeset-a-color) 10%, var(--md-default-bg-color));
+        box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--md-typeset-a-color) 45%, var(--f6-border));
+        color: var(--md-default-fg-color);
+        font-weight: 700;
+    }
+    /* Section label (Get started, Guides, Features) */
+    .md-nav--primary .md-nav__item--section { margin: 1.4rem 0 0; }
+    .md-nav--primary .md-nav__item--section > .md-nav__link {
+        padding-bottom: 0.3rem;
+        font-size: 0.6rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--md-default-fg-color--light);
+        background: none;
+        box-shadow: none;
+    }
+    /* A section with an index page (Guides) wraps its label link in a container: the link alone
+       carries the row (padding, hover, active), so the label stays aligned with the other ones */
+    .md-nav--primary .md-nav__link.md-nav__container { padding: 0; }
+    .md-nav--primary .md-nav__container > .md-nav__link { margin: 0; padding-bottom: 0.3rem; }
+    .md-nav--primary .md-nav__item--section > .md-nav { margin-left: 0; }
+    [dir] .md-sidebar--primary:not([hidden]) ~ .md-content > .md-content__inner {
+        max-width: 42rem;
+        margin-left: auto;
+        margin-right: auto;
+        padding-top: 1.6rem;
+    }
+    /* Page without a table of contents (home): wider column so the cards fit 3 per row, with a
+       gutter kept on both sides; its paragraphs keep the reading width */
+    [dir] .md-sidebar--primary:not([hidden]) ~ .md-sidebar--secondary[hidden] ~ .md-content > .md-content__inner {
+        max-width: min(60rem, 100% - 2.4rem);
+    }
+    .md-sidebar--secondary[hidden] ~ .md-content > .md-content__inner > p { max-width: 42rem; }
+    /* Footer: no bar, in page colours; the previous/next links sit under the text column
+       (between the two sidebars, or the wide column when there is no table of contents) */
+    .md-footer {
+        --md-footer-fg-color: var(--md-default-fg-color);
+        --md-footer-fg-color--light: var(--md-default-fg-color--light);
+        --md-footer-fg-color--lighter: var(--md-default-fg-color--light);
+        padding: 0 12.1rem 0 13rem;
+        background: none;
+    }
+    .md-container:has(.md-sidebar--secondary[hidden]) > .md-footer { padding-right: 0; }
+    .md-footer__inner {
+        max-width: 42rem;
+        padding: 0;
+        border-top: 1px solid var(--f6-border);
+    }
+    .md-container:has(.md-sidebar--secondary[hidden]) .md-footer__inner { max-width: min(60rem, 100% - 2.4rem); }
+    /* Copyright and social icons: a block fixed at the bottom of the nav column */
+    .md-footer-meta {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 13rem;
+        height: 3.75rem;
+        border-top: 1px solid var(--f6-border);
+        background: var(--f6-surface);
+    }
+    .md-footer-meta__inner {
+        flex-flow: column-reverse; /* icons above the copyright line */
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+        padding: 0 0.8rem;
+    }
+    .md-copyright { margin: 0; padding: 0; text-align: center; }
+    .md-social { margin: 0; padding: 0; }
 }
 
 /* Headings: a strong H1 (Material's is light grey and thin), bolder H2/H3 */

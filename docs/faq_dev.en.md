@@ -1,8 +1,6 @@
 ---
 title: "Developer FAQ: self-hosting backup and troubleshooting"
 description: Developer FAQ for self-hosted Fractale. Back up and import the Dgraph database, free a port already in use, and fix a Webpack syntax error.
-hide:
-  - navigation
 ---
 
 ## **Backup your data**
