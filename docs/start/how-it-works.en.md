@@ -43,7 +43,7 @@ Coming from other tools:
 
 ## Tensions
 
-A tension is the gap between where you are and where you want to be. In practice, it is a thread sent to a circle or a role about a task, an issue, an idea or a question. It has a type (Operational, Governance, Help, Alert or Announcement), comments, labels and assignees. It is closed once solved.
+A tension is the gap between where you are and where you want to be. In practice, it is a thread sent to a circle or a role about a task, an issue, an idea or a question. It has a type (**Operational**, **Governance**, **Question & help**, **Alert** or **Announcement**), comments, labels and assignees. It is closed once solved.
 
 --8<-- "tension-life.html"
 “Something is blocking me, so I open a tension and send it to the circle in charge. Two colleagues reply, we agree on a fix, and the tension is closed.”

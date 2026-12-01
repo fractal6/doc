@@ -7,7 +7,7 @@ hide:
 
 # Fractale, a self-organisation platform
 
-**Fractale** ([fractale.co](https://fractale.co){:target="_blank"}) is a self-organisation platform: discuss in [tensions](glossary.md#tension), run work on [boards](projects.md) and map your teams as [circles](glossary.md#circle). New here? Read [How it works](start/how-it-works.md), or pick a question below.
+**Fractale** ([fractale.co](https://fractale.co){:target="_blank"}) is a self-organisation platform: discuss in [tensions](tension.md "Tension: a discussion thread sent to a circle or a role to track a task, an issue, an idea or a question."), run work on [boards](projects.md) and map your teams as [circles](circle.md "Circle: a team, a group of roles and sub-circles around a common purpose. The organisation itself is the root circle."). New here? Read [How it works](start/how-it-works.md), or pick a question below.
 
 ## What are you looking for? { #start }
 

@@ -111,6 +111,6 @@ Un cercle sans rôle de coordinateur est géré par les coordinateurs de ses cer
 5. Jour 4 : réglez la visibilité des cercles sensibles, par exemple **Secret** pour RH.
 6. Jour 5 : demandez à chaque titulaire de rôle de rédiger la **Raison d’être** et les **Responsabilités** de son rôle.
 
-La structure continue d'évoluer grâce aux tensions de type **Gouvernance** ; voir les [types de tension](../tension.md).
+La structure continue d'évoluer grâce aux tensions de type **Gouvernance** ; voir les [tensions de gouvernance](../tension.md#governance-tensions).
 
 [Cartographiez votre organisation sur fractale.co](https://fractale.co/signup){:target="_blank"}

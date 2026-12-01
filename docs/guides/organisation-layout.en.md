@@ -111,6 +111,6 @@ A circle with no Coordinator role is handled by the Coordinators of its parent c
 5. Day 4: set the visibility of sensitive circles, such as **Secret** for HR.
 6. Day 5: ask each role holder to write the **Purpose** and **Accountabilities** of their role.
 
-The structure keeps changing through tensions of type **Governance**; see the [tension types](../tension.md).
+The structure keeps changing through tensions of type **Governance**; see [governance tensions](../tension.md#governance-tensions).
 
 [Map your organisation on fractale.co](https://fractale.co/signup){:target="_blank"}

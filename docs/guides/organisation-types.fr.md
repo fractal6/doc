@@ -14,7 +14,7 @@ Cette page propose une structure prête à l'emploi en holacratie, sociocratie, 
 Chaque section donne un arbre de [cercles](../glossary.md#circle) et de [rôles](../glossary.md#role) et les réglages à reprendre. [Concevoir la structure de votre organisation](organisation-layout.md) explique ces réglages.
 
 !!! note "Types de tension utilisés ci-dessous"
-    **Opérationnel** pour le travail courant, **Question / Aide** pour les questions, **Gouvernance** pour la structure et les [mandats](../glossary.md#mandate). **Alerte** notifie tous les membres du cercle ciblé et de ses sous-cercles. **Annonce**, envoyée depuis le cercle racine, notifie toutes les personnes qui suivent l'organisation. Les deux sont envoyées par un coordinateur. Voir [Tensions](../tension.md).
+    **Opérationnel** pour le travail courant, **Question / Aide** pour les questions, **Gouvernance** pour la structure et les [mandats](../glossary.md#mandate). **Alerte** notifie tous les membres du cercle ciblé et de ses sous-cercles. **Annonce**, envoyée depuis le cercle racine, notifie toutes les personnes qui suivent l'organisation. Les deux sont envoyées par un coordinateur. Voir [Tensions](../tension.md#types).
 
 ## Entreprise hiérarchique classique
 

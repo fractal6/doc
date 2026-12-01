@@ -1,6 +1,6 @@
 ---
 title: Email notification settings and in-app notifications
-description: Who gets notified in Fractale, in the app and by email. What you receive, who your action notifies, replying by email, getting fewer notifications.
+description: "Who gets notified in Fractale, in the app and by email: what you receive, replying or opening tensions by email, and getting fewer notifications."
 ---
 
 # Email notification settings and in-app notifications
@@ -73,6 +73,21 @@ Each email ends with links:
 - **unsubscribe** stops notifications for this tension, or for all announcements of the organisation if it is an Announcement.
 - **leave this organisation**, on an Alert, is the way to stop receiving its alerts.
 
+### Open a tension by email { #email-to-circle }
+
+You can open a new **Operational** tension in any active (non-archived) circle or role by sending an email to its Fractale address.
+
+- **From**: send from the email address linked to your Fractale account. You must have permission to create tensions in the target circle — a member of the organisation, or a [Guest](circle.md#guest) when **Guests can create tensions** is enabled in [Organisation settings](settings.md#organisation).
+- **To**: take the path after `/o/` (or `/t/`, `/p/`...) in the circle or role's URL and add `@fractale.co`:
+
+| Target | Example URL | Email address |
+|---|---|---|
+| Root circle (organisation) | `fractale.co/o/acme` | `acme@fractale.co` |
+| Sub-circle | `fractale.co/o/acme/design` | `acme/design@fractale.co` |
+| Role in a sub-circle | `fractale.co/o/acme/design/ux` | `acme/design/ux@fractale.co` |
+
+Fractale creates an open **Operational** tension in that circle or role, using the email subject as the title, the body as the opening message, and any email attachments (including inline images) as attachments on that message. You are automatically subscribed, and normal creation notifications apply.
+
 ## Get fewer notifications
 
 - **On a tension**: click **Unsubscribe** in the **Notifications** box of the tension. Click **Subscribe** to follow it again.
@@ -83,7 +98,7 @@ As a lead link, assignee or Coordinator, you are notified as long as you hold th
 
 ## Invitations and votes
 
-An invitation to the organisation or to a role, a request to join, and a tension moved between two circles (both Coordinators must approve) wait for an answer before they apply. Each one is a contract, shown under a second badge on the bell: **You have pending contracts**.
+An invitation to the organisation or to a role, a request to join, and a circle or role moved between two circles (when you do not have Coordinator rights on both sides) wait for an answer before they apply. Each one is a [contract](tension.md#contracts), shown under a second badge on the bell: **You have pending contracts**.
 
 - **When it opens and on each comment**, the invited person and the Coordinators of the circle are notified, with a link to accept or decline. Someone invited by email who has no account gets an email with a link to sign up. See [Invitations and membership](invitations.md).
 - **When it is accepted**, the change is notified like any other event.

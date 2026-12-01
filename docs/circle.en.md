@@ -1,21 +1,15 @@
 ---
 title: Circles, roles and permissions
-description: Circles, roles and permissions in Fractale. Who sees a circle, what Peers, Coordinators, Guests, Members and Owners can do, and how governance modes work.
+description: "Circles, roles and permissions in Fractale: visibility, mandates, open roles, templates, Peers, Coordinators, governance modes and archiving."
 ---
 
 # Circles, roles and permissions
 
 Circles, roles and permissions decide who sees what and who can change what: a [circle](glossary.md#circle) groups roles around a purpose, and each [role](glossary.md#role) has an authority, Peer or Coordinator.
 
-```mermaid
-graph TD
-  root(("Organisation (root circle)")) --> ops(("Operations circle"))
-  root --> owner["Owner"]
-  ops --> coordo["Coordinator role"]
-  ops --> peer1["Peer role"]
-  ops --> peer2["Peer role"]
-  root --> guest["Guest, no role"]
-```
+--8<-- "org-tree.html"
+“We start with one circle for the whole organisation. We add a circle for each team, then the roles inside, and each of us takes a role.”
+{ .f6a-story }
 
 ## Circles { #circles }
 
@@ -31,15 +25,27 @@ The visibility of a circle also applies to the roles directly inside it.
 
 ## Roles { #roles }
 
-A ***role*** is a responsibility a person holds on behalf of the organisation, as defined by [Holacracy](https://github.com/holacracyone){:target="_blank"}. Whoever holds a role is its ***lead link***.
+A ***role*** is a responsibility a person holds on behalf of the organisation, as defined by [Holacracy](https://github.com/holacracyone){:target="_blank"}. Whoever holds a role is its [lead link](glossary.md#lead-link).
 
-A role is described by its [mandate](glossary.md#mandate): a name and one or more of the following:
+A role is described by its [mandate](glossary.md#mandate): a name and up to five sections (a circle uses the same sections):
 
-1. a ***purpose***: what the role is for.
-2. ***domains***: things the role alone controls, such as assets or processes.
-3. ***accountabilities***: ongoing activities the role takes care of, for other roles or for its purpose.
+1. **Purpose**: what the role is for.
+2. **Domains**: things the role alone controls, such as assets, resources or processes.
+3. **Accountabilities**: ongoing activities the role takes care of, for other roles or for its purpose.
+4. **Policies**: principles and guidelines that govern the role, including grants and limits of authority on its domains.
+5. **Rules**: concrete conditions that translate policies into what is allowed, forbidden or required, adjustable without changing the policy itself.
 
-A role may also hold ***policies***: rules, or grants and limits of authority, that apply within that role.
+### Open roles { #open-roles }
+
+A role with no [lead link](glossary.md#lead-link) is an **Open role**. Find open roles in the **Tensions** tab via **Type** → **More filters** → **Open roles**, or directly on the **Overview** map.
+
+To fill an open role, a [Coordinator](#coordinator) (or [Owner](#owner)) opens its **...** menu and clicks **Lead link** to invite someone or link themselves directly.
+
+### Role templates { #role-templates }
+
+[Coordinators](#coordinator) and [Owners](#owner) can define reusable roles in **Settings** → **Role templates** (name, colour, short description, authority and mandate).
+
+Templates defined in a circle are automatically available in that circle and all of its sub-circles when creating a new role. See [Organisation settings](settings.md#templates).
 
 ## Membership
 
@@ -63,7 +69,7 @@ Each role has an authority, Peer or Coordinator, that sets what its lead link ca
 
 #### Peer { #peer }
 
-A Peer role can create tensions and comments, edit, close and reopen its own or assigned tensions, and propose changes to mandates.
+A Peer role can create tensions and comments, edit, close and reopen its own or assigned tensions, and [propose changes to mandates](tension.md#governance-tensions).
 
 #### Coordinator { #coordinator }
 
@@ -108,3 +114,10 @@ Each circle has a governance mode, set at creation and changeable later:
 
 - **Coordinated**, the default: Peer and Coordinator roles have the rights described above.
 - **Agile**: every role of the circle has Coordinator rights in that circle, except creating projects, labels and templates. Use it to give a team more rights without making its members Coordinators.
+
+## Archiving { #archiving }
+
+Circles, roles and organisations are archived rather than deleted; every lifecycle change is recorded on the circle or role's [governance tension](tension.md#governance-tensions).
+
+- **Roles and circles**: open the **...** menu on the **Overview** map (or click **Document** on the governance tension) and choose **Archive** or **Unarchive**. Archiving a circle also archives its sub-circles and roles (and unlinks their lead links), which requires Coordinator rights on the circle and every active sub-circle inside it, or to be an Owner. By default, a checkbox lets you also close all open tensions attached to the archived circle or role (and its sub-circles). Archived items remain accessible via **Tensions** → **Type** → **More filters** (**Archived roles** / **Archived circles**) and can be unarchived later, as long as their parent circle is active.
+- **Organisations**: archiving the root organisation hides it from active listings and **Explore** without deleting or archiving its inner circles, roles, lead links or tensions. It appears under the **Archived** tab of your profile and can be unarchived at any time.

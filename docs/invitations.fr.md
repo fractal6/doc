@@ -58,6 +58,8 @@ Deux paramètres de l'onglet **Paramètres**, section **Organisation**, contrôl
 - **Les utilisateurs peuvent rejoindre cette organisation** : les visiteurs connectés voient un bouton **Rejoindre cette organisation** dans l'en-tête de l'organisation. Ils expliquent leur motivation et cliquent sur **Rejoindre** ; une fois la demande acceptée par un coordinateur, ils arrivent comme invités. Il est fait pour les organisations publiques : l'activer rend le cercle racine **Public**, et passer le cercle racine en **Private** ou **Secret** le désactive. Il est activé par défaut pour les organisations créées publiques.
 - **Les invités peuvent créer des tensions** : quand il est désactivé, les invités peuvent toujours lire et commenter, mais pas ouvrir de tensions. Il est activé par défaut.
 
+Voir aussi [Paramètres de l'organisation](settings.md) pour les autres options de l'organisation et la terminologie personnalisée.
+
 ## Quitter un rôle ou l'organisation
 
 - **Quitter un rôle** : cliquez sur le bouton du rôle dans l'en-tête de l'organisation, ou ouvrez le menu du rôle (**...**) sur la carte, puis cliquez sur **Quitter ce rôle**. Voir [Quitter un rôle](_shorts/help.md#quitter-un-role).

@@ -19,6 +19,8 @@ Cela dépend de votre objectif et de votre statut dans l'organisation.
 | Cartographier mes équipes et qui fait quoi | Onglet **Vue d’ensemble**, bouton **+** | [Concevoir la structure de votre organisation](../guides/organisation-layout.md) |
 | Décider qui voit un cercle | Visibilité du cercle | [Cercles, rôles et permissions](../circle.md) |
 | Décider qui peut modifier un cercle | Autorité du rôle et mode de gouvernance du cercle | [Autorité](../circle.md#authority) |
+| Personnaliser la terminologie ou les paramètres | Onglet **Paramètres** | [Paramètres de l'organisation](../settings.md) |
+| Migrer une organisation existante depuis HolaSpirit | **Nouvelle Organisation**, **Importer une organisation** | [Importer une organisation](../guides/import.md) |
 
 ## Par statut
 

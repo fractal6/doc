@@ -7,7 +7,7 @@ hide:
 
 # Fractale, une plateforme d'auto-organisation
 
-**Fractale** ([fractale.co](https://fractale.co){:target="_blank"}) est une plateforme d'auto-organisation : discutez en [tensions](glossary.md#tension), menez le travail sur des [tableaux](projects.md) et cartographiez vos équipes en [cercles](glossary.md#circle). Nouveau ici ? Lisez [Comment ça marche](start/how-it-works.md), ou choisissez une question ci-dessous.
+**Fractale** ([fractale.co](https://fractale.co){:target="_blank"}) est une plateforme d'auto-organisation : discutez en [tensions](tension.md "Tension : un fil de discussion adressé à un cercle ou à un rôle pour suivre une tâche, un problème, une idée ou une question."), menez le travail sur des [tableaux](projects.md) et cartographiez vos équipes en [cercles](circle.md "Cercle : une équipe, un groupe de rôles et de sous-cercles autour d'une raison d'être commune. L'organisation elle-même est le cercle racine."). Nouveau ici ? Lisez [Comment ça marche](start/how-it-works.md), ou choisissez une question ci-dessous.
 
 ## Que cherchez-vous ? { #start }
 

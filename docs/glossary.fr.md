@@ -1,6 +1,6 @@
 ---
 title: "Glossaire de l'auto-organisation : cercles, rôles, tensions"
-description: Glossaire de l'auto-organisation de Fractale. Définitions simples de tension, cercle, rôle, mandat, coordinateur, pair, invité, membre et propriétaire.
+description: Glossaire de l'auto-organisation de Fractale. Définitions simples de tension, cercle, rôle, mandat, référent, contrat, coordinateur, pair et gouvernance.
 ---
 
 # Glossaire de l'auto-organisation : cercles, rôles, tensions
@@ -10,6 +10,10 @@ Ce glossaire de l'auto-organisation donne une définition simple de chaque terme
 ### Cercle { #circle }
 
 Une équipe, appelée *cercle* : un groupe de rôles et de sous-cercles autour d'une raison d'être commune. L'organisation elle-même est le cercle racine. Voir [Cercles](circle.md#circles).
+
+### Contrat { #contract }
+
+Un accord attaché à une tension, appelé *contrat*, lorsqu'un changement demande le consentement de deux parties : une invitation, une demande d'adhésion ou le déplacement d'un cercle ou d'un rôle entre cercles sans les droits de coordinateur des deux côtés. Voir [Contrats](tension.md#contracts).
 
 ### Coordinateur { #coordinator }
 
@@ -42,6 +46,10 @@ Un rôle qui a l'autorité de base dans son cercle : créer des tensions et des 
 ### Propriétaire { #owner }
 
 Une personne qui a les droits de coordinateur dans tous les cercles de l'organisation, quels que soient ses rôles ; la personne qui crée une organisation en est le premier propriétaire. Voir [Propriétaire](circle.md#owner).
+
+### Référent { #lead-link }
+
+La personne qui tient un rôle et porte son mandat, appelée *référent* (sur un cercle, ses coordinateurs tiennent lieu de référents). Voir [Rôles](circle.md#roles).
 
 ### Rôle { #role }
 

@@ -19,6 +19,8 @@ It depends on your goal and on your status in the organisation.
 | Map my teams and who does what | **Overview** tab, **+** button | [Design your organisation layout](../guides/organisation-layout.md) |
 | Decide who sees a circle | Circle visibility | [Circles, roles and permissions](../circle.md) |
 | Decide who can change a circle | Role authority and circle governance mode | [Authority](../circle.md#authority) |
+| Customise terminology or organisation settings | **Settings** tab | [Organisation settings](../settings.md) |
+| Migrate an existing organisation from HolaSpirit | **New Organisation**, **Import an organisation** | [Import an organisation](../guides/import.md) |
 
 ## By status
 

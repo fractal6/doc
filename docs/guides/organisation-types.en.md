@@ -14,7 +14,7 @@ This page gives a ready-made layout for holacracy, sociocracy, cooperative and n
 Each section gives a tree of [circles](../glossary.md#circle) and [roles](../glossary.md#role) and the settings to copy. [Design your organisation layout](organisation-layout.md) explains the settings.
 
 !!! note "Tension types used below"
-    **Operational** for everyday work, **Help** for questions, **Governance** for structure and [mandates](../glossary.md#mandate). **Alert** notifies every member of the target circle and its sub-circles. **Announcement**, sent from the root circle, notifies everyone watching the organisation. Both are sent by a Coordinator. See [Tensions](../tension.md).
+    **Operational** for everyday work, **Question & help** for questions, **Governance** for structure and [mandates](../glossary.md#mandate). **Alert** notifies every member of the target circle and its sub-circles. **Announcement**, sent from the root circle, notifies everyone watching the organisation. Both are sent by a Coordinator. See [Tensions](../tension.md#types).
 
 ## Classic hierarchical company
 
@@ -39,7 +39,7 @@ graph TD
 | Governance | **Coordinated** in every circle |
 | Visibility | Organisation **Private**; **HR** **Secret** |
 | Who coordinates | One head per department; the CEO in the root circle, who also handles invitations |
-| Tension types | **Operational** for work, **Help** for questions to other departments, **Alert** for incidents |
+| Tension types | **Operational** for work, **Question & help** for questions to other departments, **Alert** for incidents |
 
 ## Flat startup
 
@@ -90,7 +90,7 @@ graph TD
 | Governance | **Coordinated** for **Board**; **Agile** for the activity circles |
 | Visibility | Organisation **Public**; **Board** **Private** |
 | Who coordinates | The chair in the root circle; one team lead per activity |
-| Tension types | **Announcement** for news to supporters who watch the organisation, **Alert** for urgent calls to volunteers, **Help** for questions |
+| Tension types | **Announcement** for news to supporters who watch the organisation, **Alert** for urgent calls to volunteers, **Question & help** for questions |
 | Organisation settings | **Users can join this organisation** on, so new volunteers can ask to join; **Guests can create tensions** on |
 
 ## Cooperative, sociocracy and holacracy { #cooperative-sociocracy-and-holacracy }
@@ -118,7 +118,7 @@ graph TD
 | Governance | [Holacracy](../glossary.md#holacracy)-style: **Coordinated**, the lead link is the Coordinator. [Sociocracy](../glossary.md#sociocracy)-style: **Agile**, all roles of a circle have equal authority |
 | Visibility | Organisation **Private**, or **Public** for a cooperative that publishes its structure |
 | Who coordinates | One lead link per circle; the facilitator in the general circle |
-| Tension types | **Governance** for roles and mandates, **Operational** for work, **Help** across circles |
+| Tension types | **Governance** for roles and mandates, **Operational** for work, **Question & help** across circles |
 | Roles | Rep links and facilitators as **Role templates**, reused in every circle |
 
 !!! tip "Link roles"
@@ -147,7 +147,7 @@ graph TD
 | Governance | **Coordinated** for **Core** and **Security**; **Agile** for **Docs** and **Community** |
 | Visibility | Organisation **Public**; **Security** **Secret** for vulnerability reports |
 | Who coordinates | The project lead in the root circle; maintainers in **Core** |
-| Tension types | **Operational** for bugs and features, **Help** for user questions, **Announcement** for releases |
+| Tension types | **Operational** for bugs and features, **Question & help** for user questions, **Announcement** for releases |
 | Organisation settings | **Users can join this organisation** and **Guests can create tensions** on |
 | Templates | **Tension templates** for bug reports and feature requests; **Only allow template-based tensions** if you want every report to follow them |
 

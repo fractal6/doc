@@ -45,6 +45,15 @@ Each guide follows a fictional team, shows its layout and gives the settings to 
 
     For companies, startups, associations, cooperatives and open-source communities: one layout and recipe each.
 
+-   __[Import an organisation](import.md)__
+
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "g-import.html"
+    ///
+
+    For teams migrating from HolaSpirit: upload a spreadsheet export to recreate circles, roles, mandates and policies.
+
 </div>
 
 New to Fractale? Start with [How it works](../start/how-it-works.md) and the [Quick start](../start/quickstart.md).

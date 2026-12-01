@@ -1,6 +1,6 @@
 ---
 title: Réglages des notifications par email et dans l'appli
-description: Qui est notifié dans Fractale, dans l'application et par email. Ce que vous recevez, qui votre action notifie, répondre par email, en recevoir moins.
+description: "Qui est notifié dans Fractale, dans l'appli et par email : ce que vous recevez, répondre ou ouvrir une tension par email, et en recevoir moins."
 ---
 
 # Réglages des notifications par email et dans l'application
@@ -73,6 +73,21 @@ Les emails sont rédigés en anglais. Chacun se termine par des liens :
 - **unsubscribe** arrête les notifications de cette tension, ou de toutes les annonces de l'organisation s'il s'agit d'une annonce.
 - **leave this organisation**, sur une alerte, est le moyen de ne plus recevoir ses alertes.
 
+### Ouvrir une tension par email { #email-to-circle }
+
+Vous pouvez ouvrir une nouvelle tension **Opérationnel** dans n'importe quel cercle ou rôle actif (non archivé) en envoyant un email à son adresse Fractale.
+
+- **Expéditeur** : envoyez depuis l'adresse email liée à votre compte Fractale. Vous devez avoir le droit de créer des tensions dans le cercle visé — être membre de l'organisation, ou [invité](circle.md#guest) lorsque **Les invités peuvent créer des tensions** est activé dans les [paramètres de l'organisation](settings.md#organisation).
+- **Destinataire** : reprenez le chemin après `/o/` (ou `/t/`, `/p/`...) dans l'URL du cercle ou du rôle et ajoutez `@fractale.co` :
+
+| Cible | Exemple d'URL | Adresse email |
+|---|---|---|
+| Cercle racine (organisation) | `fractale.co/o/acme` | `acme@fractale.co` |
+| Sous-cercle | `fractale.co/o/acme/design` | `acme/design@fractale.co` |
+| Rôle dans un sous-cercle | `fractale.co/o/acme/design/ux` | `acme/design/ux@fractale.co` |
+
+Fractale crée une tension **Opérationnel** ouverte dans ce cercle ou ce rôle, avec l'objet de l'email comme titre, le corps comme message d'ouverture, et les pièces jointes (images intégrées comprises) jointes à ce message. Vous êtes automatiquement abonné et les notifications de création habituelles s'appliquent.
+
 ## Recevoir moins de notifications
 
 - **Sur une tension** : cliquez sur **Se désabonner** dans l'encadré **Notifications** de la tension. Cliquez sur **S’abonner** pour la suivre à nouveau.
@@ -83,7 +98,7 @@ En tant que référent, assigné ou coordinateur, vous êtes notifié tant que v
 
 ## Invitations et votes
 
-Une invitation dans l'organisation ou sur un rôle, une demande d'adhésion, et une tension déplacée entre deux cercles (les deux coordinateurs doivent approuver) attendent une réponse avant de s'appliquer. Chacune est un contrat, affiché sous un second badge de la cloche : **Vous avez des contrats en attente**.
+Une invitation dans l'organisation ou sur un rôle, une demande d'adhésion, et un cercle ou un rôle déplacé entre deux cercles (lorsque vous n'avez pas les droits de coordinateur des deux côtés) attendent une réponse avant de s'appliquer. Chacun est un [contrat](tension.md#contracts), affiché sous un second badge de la cloche : **Vous avez des contrats en attente**.
 
 - **À son ouverture et à chaque commentaire**, la personne invitée et les coordinateurs du cercle sont notifiés, avec un lien pour accepter ou décliner. Une personne invitée par email qui n'a pas de compte reçoit un email avec un lien pour s'inscrire. Voir [Invitations et adhésion](invitations.md).
 - **Quand il est accepté**, le changement est notifié comme tout autre événement.

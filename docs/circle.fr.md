@@ -1,21 +1,15 @@
 ---
 title: Cercles, rôles et permissions
-description: Cercles, rôles et permissions dans Fractale. Qui voit un cercle, les droits des pairs, coordinateurs, invités et propriétaires, les modes de gouvernance.
+description: "Cercles, rôles et permissions dans Fractale : visibilité, mandats, rôles ouverts, modèles, pairs, coordinateurs, gouvernance et archivage."
 ---
 
 # Cercles, rôles et permissions
 
 Les cercles, les rôles et les permissions décident qui voit quoi et qui peut modifier quoi : un [cercle](glossary.md#circle) regroupe des rôles autour d'une raison d'être, et chaque [rôle](glossary.md#role) a une autorité, **Peer** ou **Coordinator**.
 
-```mermaid
-graph TD
-  root(("Organisation (cercle racine)")) --> ops(("Cercle Opérations"))
-  root --> owner["Propriétaire"]
-  ops --> coordo["Rôle coordinateur"]
-  ops --> peer1["Rôle pair"]
-  ops --> peer2["Rôle pair"]
-  root --> guest["Invité, sans rôle"]
-```
+--8<-- "org-tree.html"
+« Nous partons d'un seul cercle pour toute l'organisation. Nous ajoutons un cercle par équipe, puis les rôles à l'intérieur, et chacun prend un rôle. »
+{ .f6a-story }
 
 ## Cercles { #circles }
 
@@ -31,15 +25,27 @@ La visibilité d'un cercle s'applique aussi aux rôles qui sont directement deda
 
 ## Rôles { #roles }
 
-Un ***rôle*** est une responsabilité qu'une personne tient au nom de l'organisation, selon la définition d'[Holacracy](https://github.com/holacracyone){:target="_blank"}. La personne qui tient un rôle en est le ***référent***.
+Un ***rôle*** est une responsabilité qu'une personne tient au nom de l'organisation, selon la définition d'[Holacracy](https://github.com/holacracyone){:target="_blank"}. La personne qui tient un rôle en est le [référent](glossary.md#lead-link).
 
-Un rôle est décrit par son [mandat](glossary.md#mandate) : un nom et un ou plusieurs des éléments suivants :
+Un rôle est décrit par son [mandat](glossary.md#mandate) : un nom et jusqu'à cinq rubriques (un cercle utilise les mêmes rubriques) :
 
-1. une ***raison d'être*** : ce à quoi sert le rôle.
-2. des ***domaines*** : ce que le rôle est seul à contrôler, comme des ressources ou des processus.
-3. des ***responsabilités*** : des activités continues dont le rôle s'occupe, pour d'autres rôles ou pour sa raison d'être.
+1. **Raison d’être** : ce à quoi sert le rôle.
+2. **Domaines** : ce que le rôle est seul à contrôler, comme des biens, des ressources ou des processus.
+3. **Responsabilités** : des activités continues dont le rôle s'occupe, pour d'autres rôles ou pour sa raison d'être.
+4. **Politiques** : les principes et directives qui gouvernent le rôle, y compris les délégations et limites d'autorité sur ses domaines.
+5. **Règles** : des conditions concrètes qui traduisent les politiques en ce qui est autorisé, interdit ou requis, ajustables sans modifier la politique elle-même.
 
-Un rôle peut aussi porter des ***politiques*** : des règles, ou des délégations et des limites d'autorité, qui s'appliquent à ce rôle.
+### Rôles ouverts { #open-roles }
+
+Un rôle sans [référent](glossary.md#lead-link) est un **Rôle ouvert**. Retrouvez les rôles ouverts dans l'onglet **Tensions** via **Type** → **Plus de filtres** → **Rôles ouverts**, ou directement sur la carte **Vue d’ensemble**.
+
+Pour pourvoir un rôle ouvert, un [coordinateur](#coordinator) (ou un [propriétaire](#owner)) ouvre son menu **...** et clique sur **Référent** pour inviter quelqu'un ou se lier directement.
+
+### Modèles de rôles { #role-templates }
+
+Les [coordinateurs](#coordinator) et les [propriétaires](#owner) peuvent définir des rôles réutilisables dans **Paramètres** → **Modèles de Rôles** (nom, couleur, courte description, autorité et mandat).
+
+Les modèles définis dans un cercle sont automatiquement disponibles dans ce cercle et tous ses sous-cercles lors de la création d'un nouveau rôle. Voir [Paramètres de l'organisation](settings.md#templates).
 
 ## Adhésion
 
@@ -63,7 +69,7 @@ Chaque rôle a une autorité, **Peer** ou **Coordinator**, qui fixe ce que son r
 
 #### Pair { #peer }
 
-Un rôle **Peer** peut créer des tensions et des commentaires, modifier, fermer et rouvrir ses propres tensions ou celles qui lui sont assignées, et proposer des modifications de mandat.
+Un rôle **Peer** peut créer des tensions et des commentaires, modifier, fermer et rouvrir ses propres tensions ou celles qui lui sont assignées, et [proposer des modifications de mandat](tension.md#governance-tensions).
 
 #### Coordinateur { #coordinator }
 
@@ -108,3 +114,10 @@ Chaque cercle a un mode de gouvernance, choisi à la création et modifiable ens
 
 - **Coordinated**, par défaut : les rôles pair et coordinateur ont les droits décrits plus haut.
 - **Agile** : chaque rôle du cercle a les droits de coordinateur dans ce cercle, sauf pour créer des projets, des étiquettes et des modèles. Utilisez-le pour donner plus de droits à une équipe sans faire de ses membres des coordinateurs.
+
+## Archivage { #archiving }
+
+Les cercles, les rôles et les organisations sont archivés plutôt que supprimés ; chaque changement d'état est enregistré sur la [tension de gouvernance](tension.md#governance-tensions) du cercle ou du rôle.
+
+- **Rôles et cercles** : ouvrez le menu **...** sur la carte **Vue d’ensemble** (ou cliquez sur **Document** dans la tension de gouvernance) et choisissez **Archiver** ou **Désarchiver**. Archiver un cercle archive aussi ses sous-cercles et ses rôles (et détache leurs référents), ce qui demande les droits de coordinateur sur le cercle et sur chaque sous-cercle actif qu'il contient, ou d'être propriétaire. Par défaut, une case à cocher permet aussi de fermer toutes les tensions ouvertes rattachées au cercle ou au rôle archivé (et à ses sous-cercles). Les éléments archivés restent accessibles via **Tensions** → **Type** → **Plus de filtres** (**Rôles archivés** / **Cercles archivés**) et peuvent être désarchivés plus tard, tant que leur cercle parent est actif.
+- **Organisations** : archiver l'organisation racine la masque des listes actives et d'**Explorer** sans supprimer ni archiver ses cercles internes, ses rôles, ses référents ou ses tensions. Elle apparaît dans l'onglet **Archivé** de votre profil et peut être désarchivée à tout moment.

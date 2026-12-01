@@ -58,6 +58,8 @@ Two settings in the **Settings** tab, **Organisation** section, control who come
 - **Users can join this organisation**: logged-in visitors see a **Join this organisation** button in the organisation header. They explain their motivation and click **Join**; once a Coordinator accepts the request, they join as a Guest. It is for public organisations: turning it on makes the root circle **Public**, and making the root circle Private or Secret turns it off. It is on by default for organisations created public.
 - **Guests can create tensions**: when it is off, Guests can still read and comment, but cannot open tensions. It is on by default.
 
+See also [Organisation settings](settings.md) for the other organisation-wide switches and custom terminology.
+
 ## Leave a role or the organisation
 
 - **Leave a role**: click the role button in the organisation header, or open the role menu (**...**) on the map, then click **Leave this role**. See [Leave role](_shorts/help.md#leave-role).

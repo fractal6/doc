@@ -45,6 +45,15 @@ Chaque guide suit une équipe fictive, montre sa structure et donne les réglage
 
     Pour les entreprises, startups, associations, coopératives et communautés open source : une structure et une recette pour chacune.
 
+-   __[Importer une organisation](import.md)__
+
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "g-import.html"
+    ///
+
+    Pour les équipes venant d'HolaSpirit : importez un tableur pour recréer cercles, rôles, mandats et politiques.
+
 </div>
 
 Nouveau sur Fractale ? Commencez par [Comment ça marche](../start/how-it-works.md) et le [Démarrage rapide](../start/quickstart.md).

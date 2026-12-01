@@ -1,6 +1,6 @@
 ---
 title: "Self-organisation glossary: circles, roles, tensions"
-description: Self-organisation glossary for Fractale. Plain definitions of tension, circle, role, mandate, coordinator, peer, guest, member, owner, governance and more.
+description: Self-organisation glossary for Fractale. Plain definitions of tension, circle, role, mandate, lead link, contract, coordinator, peer, governance and more.
 ---
 
 # Self-organisation glossary: circles, roles, tensions
@@ -10,6 +10,10 @@ This self-organisation glossary gives a plain definition of each Fractale term, 
 ### Circle { #circle }
 
 A team, called a *circle*: a group of roles and sub-circles around a common purpose. The organisation itself is the root circle. See [Circles](circle.md#circles).
+
+### Contract { #contract }
+
+An agreement attached to a tension, called a *contract*, when a change needs consent from two sides: an invitation, a join request, or moving a circle or role between circles without Coordinator rights on both sides. See [Contracts](tension.md#contracts).
 
 ### Coordinator { #coordinator }
 
@@ -26,6 +30,10 @@ A person who joined the organisation but holds no role. A Guest can read and com
 ### Holacracy { #holacracy }
 
 A self-management method where authority is given to roles defined by written rules rather than to managers. Fractale borrows its circles, roles and tensions, but you do not need to know it. See [Where it comes from](start/how-it-works.md#where-it-comes-from).
+
+### Lead link { #lead-link }
+
+The person who holds a role and carries its mandate, called a *lead link* (on a circle, its Coordinators act as its lead links). See [Roles](circle.md#roles).
 
 ### Mandate { #mandate }
 

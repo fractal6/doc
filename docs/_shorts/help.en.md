@@ -2,200 +2,175 @@
 
 ### Definitions
 
-**Organisation** (fractal): a group of humans sharing a common purpose (the root or anchor circle) organised in autonomous roles and sub-circles.  
+* **Organisation**: a root circle gathering people around a shared purpose, structured into roles and sub-circles.
+* **Circle**: a team or area of work with its own mandate, roles, sub-circles, tensions and projects.
+* **Role**: a responsibility held by a member (its **Lead link**) with a mandate and an authority (**Peer** or **Coordinator**).
+* **Mandate**: a document defining a circle or role across up to five sections — **Purpose**, **Domains**, **Accountabilities**, **Policies** and **Rules**.
+* **Tension**: a discussion thread sent to a circle or role, with one of five types: **Operational**, **Governance**, **Question & help**, **Alert** or **Announcement**.
 
-**Role**: a function that can be linked to a member with a given mandate.
-
-**Circle**: a set of roles and sub-circles (team, group etc.), with a given mandate.  
-
-**Mandate**: a document that defines the function of a role or a circle by making explicit:
-
-* its purpose: why it exists.
-* its responsibilities (optional): what are the expectations of this role/circle.
-* its policies (optional): the rules of access to its resources.
-* its domains (optional): what properties/resources it controls.
-
-**Tension**: A communication thread in Fractale. A tension can be used for example to track and keep record of tasks, issues, questions, propositions and so on. It has a destination which can be either a **role** or **circle**. Each newly created tension will notify users according to its destination.
-
-A tension belong to a type according to its topic. There are five different types:
-
-* **Operational**: A general category of tension for everyday activities. it could be a task, an issue or whatever that needs to be share in an organisation.
-* **Governance**: For topics related to governance, organisational structure, mandates, etc.
-* **Help**: For help requests, questions or clarifications.
-* **Alert**: For alert requests, internal communication.
-* **Announcement**: For announcement, external communication.
-
-Each tension type has a notification policy and an access policy which limit respectively who will be notified at tension creation and who can do it.
-See [the tension section](https://doc.fractale.co/tension) to learn more.
+See the [Glossary](https://doc.fractale.co/glossary/) and [Tensions](https://doc.fractale.co/tension/).
 
 
 ### Create organisation
 
-Click on the plus (+) button in the top right corner of the page. Then click on the **Create new organisation** button.
+Open the menu under your username (top right) and click **New Organisation**. Choose a visibility, fill in **Name** and **Purpose**, then click **Create**.
+
+See the [Quick start](https://doc.fractale.co/start/quickstart/).
+
 
 ### Governance process
 
-The governance process of a **circle** allows you to define the scope of rights associated with roles inside this circle. There are two governance processes:
+Each circle has a governance mode, set at creation and changeable later:
 
-###### Coordinated
+* **Coordinated** (default): **Peer** roles create tensions and comments, edit/close their own or assigned tensions and propose mandate changes; **Coordinator** roles manage the circle's tensions, roles, sub-circles, invitations, projects, labels and templates.
+* **Agile**: every role in the circle has Coordinator rights in that circle, except creating projects, labels and templates.
 
-In the coordinated mode, the coordinator roles have the following rights within their circles:
-
-* creation of roles and sub-circles
-* modification of roles and sub-circles
-* creation of tensions and comments
-* modification of tensions (title, labels, assigned)
-* move tensions
-
-Normal roles have the following rights within their circles : 
-
-* creation of tensions and comments 
-* close your own tensions
-
-###### Agile
-
-In the agile mode, all roles have the following rights within their circles:
-
-* creation of roles and sub-circles
-* modification of roles and sub-circles
-* creation of tensions and comments
-* modification of tensions (title, labels, assigned)
-* move tensions
-
-Note: the rights of a role associated with a circle are inherited in sub-circles that do not have roles.
+If a circle has no Coordinator role, the Coordinators of the closest parent circle that has one hold Coordinator rights on it. See [Governance](https://doc.fractale.co/circle/#governance).
 
 
 ### Organisation navigation
 
-On the organisation overview tab, you can navigate in your organisation by clicking a role or circle. The **focus** will be refreshed as well as:
+In the **Overview** tab, click any circle or role on the map (or in the left tree) to focus it.
 
-* the organisation path in the header of the page indicating your current localisation
-* the mandate in the current circle
-* the recent activities of the circle
+The header path, the displayed mandate and the circle's recent activity update to match your focus.
 
 
 ### Create and edit labels
 
-In the **settings panel**, the *labels menu* allow you to create, edit and remove labels.
+In **Settings** → **Labels**, Coordinators and Owners can create, edit and delete labels (name, colour and optional description).
 
-Note that labels are defined at the circle level. The labels that can be attach to a tension are the ones that belongs of its receiver, plus all the labels defined at an upper level. In other words, child circle inherit the labels of their parents.
+Labels defined on a circle are automatically available in that circle and all of its sub-circles. See [Labels](https://doc.fractale.co/tension/#labels).
 
 
 ### Create and edit template roles
 
-In the **settings panel**, the *roles menu* allow you to create, edit and remove roles. 
+In **Settings** → **Role templates**, Coordinators and Owners can define reusable roles (name, colour, description, authority and mandate).
 
-Once a template role is created, you will be able to use it when you create a new role in your organisation
-
-This is useful when you want to create multiple identical roles in different circles, that share the same mandate.
-
-Note that template roles are defined at the circle level. When you create a role you will be able to use the template roles that are defined in this circle or any other in the parent circles..
+Templates defined on a circle are available in that circle and all of its sub-circles when creating a new role. See [Role templates](https://doc.fractale.co/circle/#role-templates).
 
 
 ### Invite member
 
-New member can be invite to join your organisation. You can invite either from the **members** tab, by clicking the invite button, or from the invite button in the **overview** organisation map. You can also invite a new member to join a role you have created, although you can invite people that are already member of your organisation to join a role 
+In the **Members** tab (or on the **Overview** map), click **Invite people**, enter a username or email address and click **Invite**.
+
+To invite someone directly to a role, open the role's **...** menu on the map and click **Lead link**. See [Invitations and membership](https://doc.fractale.co/invitations/).
+
+
+### Projects and boards
+
+Open the **Projects** tab and click **New project** to organise tensions and quick drafts as cards on a kanban board.
+
+Coordinators and Owners can create projects and manage reusable column layouts in **Settings** → **Project templates**. See [Projects and kanban boards](https://doc.fractale.co/projects/).
+
+
+### Settings and terminology
+
+Open the **Settings** tab on a circle to configure organisation-wide options (avatar, access and tension switches) and manage labels and templates.
+
+In **Settings** → **Organisation**, Owners can also customise **Terminology** to rename **Tension** and **Mandate** across the interface. See [Organisation settings](https://doc.fractale.co/settings/).
+
 
 ## Tensions
 
 ### Create tension
 
-Click on the plus button located in the right bottom corner of the screen.
-Or in the togglable tree menu, click on the plus(+) button that appear when hovering a line.
+Click **+** on the **Overview** map, **+ Tension** in the **Tensions** tab, or the **+** icon on any item in the tree menu, then fill in the form and click **Submit tension**.
 
-You can also create a tension by clicking on the tooltip that appear when you hover a role/circle in the organisation map.
+You can also open a tension by sending an email directly to a circle or role. See [Tensions](https://doc.fractale.co/tension/) and [Open a tension by email](https://doc.fractale.co/notifications/#email-to-circle).
 
 
 ### Close/Reopen tension
 
-A Tension can be closed or reopen at any time by members with **sufficient rights**, when they considered it as solved. Closed tension are not shown be default but can still be consulted by using the right filters in the tensions page..
+The author, assignees and Coordinators can click **Close** once a tension is solved, and **Reopen** later if needed.
+
+Closed tensions are hidden by default; use the **Status** filter in the **Tensions** tab to view them. See [Tensions](https://doc.fractale.co/tension/#lifecycle).
 
 
 ### Add comment
 
-In a tension page, you can add a comment to a tension in the *conversation sub-tab*.
+On a tension page, write your reply in the **Conversation** tab — Markdown, checklists, `@mentions`, `0x` tension references and attachments are supported — or reply directly to a notification email.
+
+See [Writing and formatting](https://doc.fractale.co/tension/#writing).
+
 
 ### Add/remove assignees
 
-In a tension page, you can add/remove assignees by clicking on the assignees button on the right panel.
+On a tension page, click **Assignees** in the right-hand panel (or set assignees when creating the tension).
+
+Assigning requires Coordinator rights on the receiving circle (or Owner). See [Assignees](https://doc.fractale.co/tension/#assignees).
+
 
 ### Add/Remove labels
 
-In a tension page, you can add/remove labels by clicking on the labels button on the right panel.
+On a tension page, click **Labels** in the right-hand panel, or pick labels while creating the tension.
 
-You can also add labels when creating a tension with the labels button at the bottom of the page.
+The author, assignees and Coordinators can edit a tension's labels. See [Labels](https://doc.fractale.co/tension/#labels).
+
+
+### Search and export
+
+In the **Tensions** tab, combine filters (**Type**, **Status**, **Label**, **Author**, **Depth**) and use quotes (`"..."`) in the search bar to match exact phrases or email addresses.
+
+On desktop, click the export icon next to **+ Tension** to download the filtered tensions as an Excel file (`.xlsx`). See [Searching, filtering and exporting](https://doc.fractale.co/tension/#search-and-export).
+
+
+### Governance tensions
+
+Every circle and role has its own **Governance** tension holding its **Document** (mandate), **Revisions** (history and diffs) and **Contracts** (two-sided approvals).
+
+Any member can edit **Document** to propose a change; a Coordinator (or Owner) clicks **Publish** to apply it live. See [Governance tensions and contracts](https://doc.fractale.co/tension/#governance-tensions).
 
 
 ## Roles
 
 ### Create role
 
-In the **overview panel**, click on the plus (+) button on the right of the search bar. In the window that opens, click on the **New Role** button. You can enter the role information in the form, then click on "Create Role" to add the role.
+In the **Overview** tab, focus the circle that will hold the role, click **+**, open the **Role** tab, pick a template or **Ad-hoc Role**, fill in the form and click **Create role**.
 
-Note1: The role will be created inside the current focused circle.  
-Note2: For each role created, there is a governance tension that is co-created automatically and that allows to consult and edit the history of modifications of the role.  
-Note3: If you click **Submit tension** instead of **Create Role**, only a governance tension will be created but the role won't be added to your organisation. You can still edit and add it later.  
+A governance tension is created automatically to track the role's mandate and revisions. See [Roles](https://doc.fractale.co/circle/#roles).
 
 
 ### Edit role
 
-If you have sufficient rights, you can edit the following properties of a role:
+Open the role's **...** menu on the **Overview** map and click **Edit** — or open **Document** on its governance tension — to update its name, mandate, authority or **Lead link**.
 
-* its name
-* its mandate
-* its authority
-* its lead link (invite or leave)
-
-To edit those properties, open the panel by clicking on either the tooltip (the triple dot on the right) that appear above each circle in the organisation map (**overview tab**), or from the side pane of the tension related to this role.
+See [Roles](https://doc.fractale.co/circle/#roles) and [Governance tensions](https://doc.fractale.co/tension/#governance-tensions).
 
 
 ### Archive role
 
-In the **overview tab**, click on the  "tree dots" (...) button on the right of the search bar. In the menu that opens, click on the **archive role** entry to archive the focused role (visible only if you have the **sufficient rights**).
+On the **Overview** map, open the role's **...** menu (or **Document** on its governance tension) and click **Archive**.
 
-You can also archive a role on the tension page of the role, by clicking on the _action_ button on the right panel.
-
-Note: you can access the tension page of a role by clicking on the Edit button in "three dot" (...) button.
+Archived roles stay accessible under **Tensions** → **Type** → **More filters** → **Archived roles** and can be unarchived later. See [Archiving](https://doc.fractale.co/circle/#archiving).
 
 
 ### Leave role
 
-In the **overview tab**, click on the  "tree dots" (...) button on the right of the search bar. In the menu that opens, click on the **leave role** entry to leave the focused role (visible only if are **linked to** this role).
+Click your role in the organisation header, or open the role's **...** menu on the **Overview** map, then click **Leave this role**.
 
-You can also leave a role on the tension page of the role, by clicking on the _action_ button on the right panel.
-
-Note: you can access the tension page of a role by clicking on the Edit button in "three dot" (...) button.
+See [Invitations and membership](https://doc.fractale.co/invitations/).
 
 
 ## Circles
 
 ### Create circle
 
-In the Overview panel, click on the plus (+) button on the right of the search bar. In the window that opens, click on the **New Sub-Circle** button. You can enter the circle information in the form, then click on "Create Circle" to add the circle.
+In the **Overview** tab, focus the parent circle, click **+**, open the **Circle** tab, fill in the form and click **Create circle**.
 
-Note1: The circle will be created inside the current focused circle.  
-Note2: For each circle created, there is a governance tension that is co-created automatically and that allows to consult and edit the history of modifications of the circle.  
-Note3: If you click **Submit tension** instead of **Create Circle**, only a governance tension will be created but the circle won't be added to your organisation. You can still edit and add it later.  
+A governance tension is created automatically to track the circle's mandate and revisions. See [Circles](https://doc.fractale.co/circle/#circles).
 
 
 ### Edit circle
 
-If you have sufficient rights, you can edit the following properties of a circle:
+Open the circle's **...** menu on the **Overview** map and click **Edit** — or open **Document** on its governance tension — to update its name, mandate, governance mode or visibility.
 
-* its name
-* its mandate
-* its governance process
-* its visibility
-
-To edit those properties open the panel by either clicking in the tooltip (the triple dot on the right) that appear above each circle, or from the side pane of the tension related to this circle.
+See [Circles](https://doc.fractale.co/circle/#circles) and [Governance tensions](https://doc.fractale.co/tension/#governance-tensions).
 
 
 ### Archive circle
 
-In the Overview panel, click on the  "tree dots" (...) button on the right of the search bar. In the menu that opens, click on the **archive circle** entry to archive the focused circle (visible only if you have the **sufficient rights**).
+On the **Overview** map, open the circle's **...** menu (or **Document** on its governance tension) and click **Archive**. This also archives its sub-circles and roles.
 
-You can also archive a circle on the tension page of the circle, by clicking on the _action_ button on the right panel.
-
-_Note_: You can access the tension page of a circle by clicking on the Edit button in "three dot" (...) button.  
+Archived circles remain accessible under **Tensions** → **Type** → **More filters** → **Archived circles** and can be unarchived later. See [Archiving](https://doc.fractale.co/circle/#archiving).
 
 
