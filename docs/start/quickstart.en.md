@@ -40,7 +40,7 @@ See [Run a project with a board](../guides/project-board.md).
 ## 5. Invite someone
 
 --8<-- "invite.html"
-“As a coordinator, I invite Sam by email. He accepts and joins as a Guest. The day he takes his first role, he becomes a Member.”
+“As a coordinator, I invite a new teammate by email. They accept and join as a Guest. Once they take their first role, they become a Member.”
 { .f6a-story }
 
 In the **Members** tab, click **Invite people**, or use the same button on the map. Enter a username or an email address, then click **Invite**. Once they accept, they are a [Guest](../glossary.md#guest), and a [Member](../glossary.md#member) once they hold a role.

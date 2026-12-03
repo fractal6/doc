@@ -61,7 +61,7 @@ Every team is a living organism with its own culture and rhythm – no single ri
     --8<-- "q-types.html"
     ///
 
-    A ready-made layout and its settings for each kind of organisation.
+    Eight organisation structures, from the flat team to sociocracy, each explained and laid out with settings to copy.
 
 -   __[I was invited: what can I do?](start/what-can-i-do.md)__
 

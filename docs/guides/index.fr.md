@@ -7,7 +7,7 @@ hide:
 
 # Guides
 
-Chaque guide suit une équipe fictive, montre sa structure et donne les réglages à reprendre. Ils vont de la configuration la plus simple à la plus structurée : prenez le premier qui vous correspond.
+Chaque guide part d'une situation type, montre comment l'organiser dans Fractale et donne les réglages à reprendre. Ils vont de la configuration la plus simple à la plus structurée : prenez le premier qui vous correspond.
 
 <div class="grid cards f6q" markdown>
 
@@ -27,7 +27,7 @@ Chaque guide suit une équipe fictive, montre sa structure et donne les réglage
     --8<-- "g-project.html"
     ///
 
-    Pour une équipe qui mène un projet : colonnes, cartes, drafts et revue hebdomadaire.
+    Pour une équipe qui mène un projet : colonnes, cartes, drafts et revue régulière.
 
 -   __[Concevoir la structure de votre organisation](organisation-layout.md)__
 
@@ -38,14 +38,14 @@ Chaque guide suit une équipe fictive, montre sa structure et donne les réglage
 
     Pour qui cartographie plusieurs équipes : quand ajouter un cercle, un rôle ou un projet, et qui voit quoi.
 
--   __[Types d'organisation et hiérarchies](organisation-types.md)__
+-   __[Structures d'organisation et hiérarchies](organisation-types.md)__
 
     /// html | div.f6n-img
         markdown: html
     --8<-- "g-types.html"
     ///
 
-    Pour les entreprises, startups, associations, coopératives et communautés open source : une structure et une recette pour chacune.
+    Pour les entreprises, associations, coopératives et communautés ouvertes : huit structures d'organisation, de l'équipe à plat à la sociocratie, chacune expliquée, avec sa carte et ses réglages.
 
 -   __[Importer une organisation](import.md)__
 

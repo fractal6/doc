@@ -17,7 +17,7 @@ Fractale works alone too, as a personal kanban and mind map for ideas and projec
 
 ## The scenario
 
-Léa is a freelance designer. She juggles clients, ideas for side projects and paperwork. She creates a private organisation, **Lea Studio**, and starts with a single board. The branches come later, once the board gets crowded.
+You work alone, say as a freelance designer: you juggle clients, ideas for side projects and paperwork. You create a private organisation and start with a single board. The branches come later, once the board gets crowded.
 
 ```mermaid
 graph LR
@@ -28,29 +28,29 @@ graph LR
 
 ## The personal kanban
 
-A board, called a project, holds cards in columns. Léa's board, **Personal kanban**, has four columns: **Inbox**, **Exploring**, **Doing** and **Done**. Cards land in **Inbox** and move right as work goes on. See [Projects and boards](../projects.md).
+A board, called a project, holds cards in columns. The board, **Personal kanban**, has four columns: **Inbox**, **Exploring**, **Doing** and **Done**. Cards land in **Inbox** and move right as work goes on. See [Projects and boards](../projects.md).
 
 ## The idea inbox
 
-A thought goes to the board first, as a one-line draft. When an idea is worth tracking, Léa converts the draft into a discussion thread, called a [tension](../glossary.md#tension), and tags it with a label: `idea` for things to try, `someday` for things to keep. She keeps her notes on it as comments and closes it when it is done.
+A thought goes to the board first, as a one-line draft. When an idea is worth tracking, convert the draft into a discussion thread, called a [tension](../glossary.md#tension), and tag it with a label: `idea` for things to try, `someday` for things to keep. Keep your notes on it as comments and close it when it is done.
 
 ## When it grows: the mind map { #mind-map }
 
-After a few months, one board mixes clients, ideas and paperwork. Léa adds branches, each one a space called a [circle](../glossary.md#circle): **Clients**, **Ideas** and **Admin**. Then sub-branches, which are sub-circles: one per client, one per kind of idea. The organisation map becomes her mind map.
+When one board mixes clients, ideas and paperwork, add branches, each one a space called a [circle](../glossary.md#circle): **Clients**, **Ideas** and **Admin**. Then sub-branches, which are sub-circles: one per client, one per kind of idea. The organisation map becomes your mind map.
 
 ```mermaid
 graph TD
-  root(("Lea Studio")) --> clients(("Clients"))
+  root(("Your organisation")) --> clients(("Clients"))
   root --> ideas(("Ideas"))
   root --> admin(("Admin"))
-  clients --> acme(("Acme"))
-  clients --> bakery(("Bakery"))
+  clients --> clienta(("Client A"))
+  clients --> clientb(("Client B"))
   ideas --> writing(("Writing"))
   ideas --> side(("Side projects"))
   root -.-> board["Board: Personal kanban"]
 ```
 
-She opens new tensions in the right branch, and sends the older ones there with **Move** on the tension page. A branch can have its own board too.
+Open new tensions in the right branch, and send the older ones there with **Move** on the tension page. A branch can have its own board too.
 
 !!! note
     The map draws circles inside one another, not nodes joined by lines. You add branches with forms, not by drawing.
@@ -60,7 +60,7 @@ She opens new tensions in the right branch, and sends the older ones there with 
 
 ## The second brain
 
-Each circle has a [mandate](../glossary.md#mandate), a short document with a **Purpose**, **Accountabilities**, **Domains** and **Policies**. Léa uses it as the notes page of each branch: what the client wants, what the idea is about, which rules she follows for invoices.
+Each circle has a [mandate](../glossary.md#mandate), a short document with a **Purpose**, **Accountabilities**, **Domains** and **Policies**. Use it as the notes page of each branch: what the client wants, what the idea is about, which rules you follow for invoices.
 
 Each mandate keeps its **Revisions**, and the **Activity** panel of the **Overview** tab shows what changed recently.
 
@@ -75,12 +75,12 @@ Each mandate keeps its **Revisions**, and the **Activity** panel of the **Overvi
 
 ## First steps
 
-1. Day 1: sign up, then create **Lea Studio** as a **Private** organisation from **New Organisation** in the menu under your username. See the [Quick start](../start/quickstart.md).
-2. Day 1: in the **Projects** tab, click **New project** and name it **Personal kanban**. Keep the **Simple Kanban** layout, rename **Todo** to **Inbox** and **In Progress** to **Doing**, add **Exploring** after **Inbox** with **Add a column**, then click **Create**.
-3. Day 2: in **Settings**, **Labels**, create `idea` and `someday`. See [Create and edit labels](../_shorts/help.md#create-and-edit-labels).
-4. All week: capture each idea as a draft with the **+** button of the **Inbox** column; type a title and press **Enter**.
-5. End of week: open the menu (**...**) of each draft and choose **Convert draft to tension** or **Delete draft**. Drag the rest across columns.
-6. Later, when the board gets crowded: add the three circles, then one sub-circle per active client, and write the **Purpose** of each; one line is enough. See [Create circle](../_shorts/help.md#create-circle).
+- **Step 1**: sign up, then create a **Private** organisation, with the name of your choice, from **New Organisation** in the menu under your username. See the [Quick start](../start/quickstart.md).
+- **Step 2**: in the **Projects** tab, click **New project** and name it **Personal kanban**. Keep the **Simple Kanban** layout, rename **Todo** to **Inbox** and **In Progress** to **Doing**, add **Exploring** after **Inbox** with **Add a column**, then click **Create**.
+- **Step 3**: in **Settings**, **Labels**, create `idea` and `someday`. See [Create and edit labels](../_shorts/help.md#create-and-edit-labels).
+- **Step 4**: capture each idea as a draft with the **+** button of the **Inbox** column; type a title and press **Enter**.
+- **Step 5**: regularly, sort the drafts: open the menu (**...**) of each draft and choose **Convert draft to tension** or **Delete draft**. Drag the rest across columns.
+- **Step 6**: when the board gets crowded, add the three circles, then one sub-circle per active client, and write the **Purpose** of each; one line is enough. See [Create circle](../_shorts/help.md#create-circle).
 
 ## Later: invite a collaborator
 

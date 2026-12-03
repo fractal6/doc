@@ -29,7 +29,7 @@ A person who joined the organisation but holds no role. A Guest can read and com
 
 ### Holacracy { #holacracy }
 
-A self-management method where authority is given to roles defined by written rules rather than to managers. Fractale borrows its circles, roles and tensions, but you do not need to know it. See [Where it comes from](start/how-it-works.md#where-it-comes-from).
+A self-management method where authority is given to roles defined by written rules rather than to managers. Fractale borrows its circles, roles and tensions, but you do not need to know it. See [Where it comes from](start/how-it-works.md#where-it-comes-from) and [Circles of roles](guides/organisation-types.md#holacracy).
 
 ### Lead link { #lead-link }
 
@@ -57,7 +57,7 @@ A responsibility one person holds, like a hat they wear, called a *role*. A role
 
 ### Sociocracy { #sociocracy }
 
-A governance method based on nested circles that take decisions together. In Fractale, a circle in **Agile** mode gives all its roles equal authority. See [Organisation types](guides/organisation-types.md#cooperative-sociocracy-and-holacracy).
+A governance method based on nested circles that take decisions together. In Fractale, a circle in **Agile** mode gives all its roles equal authority. See [Circles by consent](guides/organisation-types.md#sociocracy).
 
 ### Tension { #tension }
 

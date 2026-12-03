@@ -2,6 +2,23 @@
 
 Follow-ups of the docs redesign. Not published (outside `docs/`).
 
+## Browser LANG
+
+No — the browser's preferred language is not honoured. The language is decided only by the URL: `/` is English, `/fr/` is French.
+
+- **No detection in the site**: `mkdocs.yml` has no `extra_javascript`, and `overrides/main.html` only adds meta tags. Nothing reads `navigator.language` or redirects.
+- **No detection on the server**: the site is deployed as static files on GitLab Pages (`.gitlab-ci.yml`), which does not negotiate on `Accept-Language`.
+- **What exists instead**: the header language switcher, and `<link rel="alternate" hreflang="en|fr">` tags on each page. Those tags help search engines send French searchers to `/fr/`, but they do not redirect a visitor.
+
+A French-browser user who types `doc.fractale.co` therefore lands on English.
+
+The app is uneven too:
+- **Quick help** links are per language: `shorts/doc.fr.toml` points to `doc.fractale.co/fr/...`.
+- **Hard-coded links** in the Elm UI always go to English, whatever the user's language: `Navbar.elm:168`, `Footbar.elm:50`, `Error.elm:165,173` and `NodeDoc.elm:833`.
+
+If you want it honoured, the usual fix on a static site is a small script in `overrides/main.html`. On a first visit to an English page, if `navigator.language` starts with `fr`, it redirects to the `/fr/` twin; it then stores the choice in `localStorage` so the language switcher still wins. The app-side links would need the user's language added separately.
+
+
 ## SEO outside this repo
 
 - Submit `sitemap.xml` in Google Search Console and Bing Webmaster Tools.

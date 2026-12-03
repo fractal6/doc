@@ -25,7 +25,7 @@ La façon dont un cercle fait évoluer sa propre structure : ses rôles, ses sou
 
 ### Holacratie { #holacracy }
 
-Une méthode d'autogestion où l'autorité est confiée à des rôles définis par des règles écrites plutôt qu'à des managers. Fractale lui emprunte ses cercles, ses rôles et ses tensions, mais vous n'avez pas besoin de la connaître. Voir [D'où vient Fractale](start/how-it-works.md#where-it-comes-from).
+Une méthode d'autogestion où l'autorité est confiée à des rôles définis par des règles écrites plutôt qu'à des managers. Fractale lui emprunte ses cercles, ses rôles et ses tensions, mais vous n'avez pas besoin de la connaître. Voir [D'où vient Fractale](start/how-it-works.md#where-it-comes-from) et [Cercles de rôles](guides/organisation-types.md#holacracy).
 
 ### Invité { #guest }
 
@@ -57,7 +57,7 @@ Une responsabilité tenue par une personne, comme une casquette qu'elle porte, a
 
 ### Sociocratie { #sociocracy }
 
-Une méthode de gouvernance fondée sur des cercles imbriqués qui décident ensemble. Dans Fractale, un cercle en mode **Agile** donne la même autorité à tous ses rôles. Voir [Types d'organisation](guides/organisation-types.md#cooperative-sociocracy-and-holacracy).
+Une méthode de gouvernance fondée sur des cercles imbriqués qui décident ensemble. Dans Fractale, un cercle en mode **Agile** donne la même autorité à tous ses rôles. Voir [Cercles au consentement](guides/organisation-types.md#sociocracy).
 
 ### Tension { #tension }
 

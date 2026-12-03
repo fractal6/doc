@@ -15,8 +15,8 @@ Fractale has three building blocks: discussion threads, called [tensions](../glo
 
 | Step | What you get | When |
 |---|---|---|
-| 1. [Tensions](../tension.md) | One thread per task, idea or question, with comments, labels and assignees | From day one |
-| 2. [A board](../projects.md) | What is to do, in progress and done, at a glance | From day one |
+| 1. [Tensions](../tension.md) | One thread per task, idea or question, with comments, labels and assignees | From the start |
+| 2. [A board](../projects.md) | What is to do, in progress and done, at a glance | From the start |
 | 3. [Circles and roles](../circle.md) | Separate spaces, each with its own tensions, boards, visibility and people in charge | When one space is no longer enough |
 
 Circles add hierarchy, and hierarchy adds complexity, for a team as much as for one person. See [Do you need circles yet?](../guides/organisation-layout.md#when-to-add-circles)

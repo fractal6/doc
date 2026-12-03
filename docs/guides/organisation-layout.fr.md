@@ -17,7 +17,7 @@ Une organisation Fractale est un organigramme en cercles et rôles qui reste viv
 
 ## Avez-vous déjà besoin de cercles ? { #when-to-add-circles }
 
-Une organisation fonctionne dès le premier jour avec un seul cercle, la racine : elle a déjà des tensions, des tableaux, des étiquettes et des membres. Les cercles ajoutent de la hiérarchie, et la hiérarchie ajoute de la complexité : chaque tension doit être adressée au bon cercle, les droits se donnent cercle par cercle, et chacun doit se repérer sur la carte. C'est vrai pour une équipe autant que pour une personne seule.
+Une organisation fonctionne dès le départ avec un seul cercle, la racine : elle a déjà des tensions, des tableaux, des étiquettes et des membres. Les cercles ajoutent de la hiérarchie, et la hiérarchie ajoute de la complexité : chaque tension doit être adressée au bon cercle, les droits se donnent cercle par cercle, et chacun doit se repérer sur la carte. C'est vrai pour une équipe autant que pour une personne seule.
 
 Ajoutez un cercle quand l'un de ces signes apparaît :
 
@@ -32,23 +32,13 @@ Rien n'est figé : une tension, un projet, un rôle ou un cercle peut changer de
 
 ## Le scénario
 
-Brightside est une entreprise de 30 personnes qui développe une application mobile. Elle se cartographie avec trois cercles sous la racine : **Produit**, **Communauté** et **Opérations**, plus un cercle **RH** secret à l'intérieur d'**Opérations**.
+Prenons une organisation de 30 personnes qui développe une application mobile. Elle se cartographie avec trois cercles sous la racine : **Produit**, **Communauté** et **Opérations**, plus un cercle **RH** secret à l'intérieur d'**Opérations**.
 
-```mermaid
-graph TD
-  root(("Brightside")) --> product(("Produit"))
-  root --> community(("Communauté"))
-  root --> ops(("Opérations"))
-  root --> ceo["PDG (Coordinateur)"]
-  product --> plead["Responsable produit (Coordinateur)"]
-  product --> dev["Développeur (Pair)"]
-  product --> design["Designer (Pair)"]
-  community --> clead["Responsable communauté (Coordinateur)"]
-  community --> support["Support (Pair)"]
-  ops --> finance["Finance (Coordinateur)"]
-  ops --> hr(("RH, Secret"))
-  hr --> people["Chargé RH (Coordinateur)"]
-```
+--8<-- "s-layout.html"
+
+Les points dorés sont des rôles Coordinateurs, les points blancs des rôles Pairs, et les pointillés marquent un cercle Secret.
+
+Votre organisation fonctionne peut-être autrement, en pyramide, en équipes autonomes ou en cercles à la manière de la sociocratie : [Structures d'organisation et hiérarchies](organisation-types.md) donne une carte pour chacune.
 
 ## Règles de base
 
@@ -70,7 +60,7 @@ Chaque cercle a une visibilité :
 
 Vous la choisissez à la création du cercle. Pour la changer ensuite, faites un clic droit sur le cercle dans la carte et choisissez **Visibilité** ; ses sous-cercles gardent la leur.
 
-Brightside garde l'organisation **Private** et rend **RH** **Secret** : les discussions sur les salaires restent entre les personnes qui y tiennent un rôle.
+Dans le scénario, l'organisation reste **Private** et **RH** est **Secret** : les discussions sur les salaires restent entre les personnes qui y tiennent un rôle.
 
 ## Qui peut modifier quoi
 
@@ -104,13 +94,13 @@ Un cercle sans rôle de coordinateur est géré par les coordinateurs de ses cer
 
 ## Premiers pas
 
-1. Jour 1 : créez l'organisation et rédigez sa **Raison d’être**. Voir [Créer une organisation](../_shorts/help.md#creer-une-organisation).
-2. Jour 1 : ajoutez les deux à quatre premiers cercles. Voir [Créer un cercle](../_shorts/help.md#creer-un-cercle).
-3. Jour 2 : ajoutez un rôle de coordinateur par cercle, puis les rôles de pair. Voir [Créer un rôle](../_shorts/help.md#creer-un-role).
-4. Jour 3 : invitez les personnes sur leurs rôles. Voir [Invitations et adhésion](../invitations.md).
-5. Jour 4 : réglez la visibilité des cercles sensibles, par exemple **Secret** pour RH.
-6. Jour 5 : demandez à chaque titulaire de rôle de rédiger la **Raison d’être** et les **Responsabilités** de son rôle.
+- **Étape 1** : créez l'organisation et rédigez sa **Raison d’être**. Voir [Créer une organisation](../_shorts/help.md#creer-une-organisation).
+- **Étape 2** : ajoutez les deux à quatre premiers cercles. Voir [Créer un cercle](../_shorts/help.md#creer-un-cercle).
+- **Étape 3** : ajoutez un rôle de coordinateur par cercle, puis les rôles de pair. Voir [Créer un rôle](../_shorts/help.md#creer-un-role).
+- **Étape 4** : invitez les personnes sur leurs rôles. Voir [Invitations et adhésion](../invitations.md).
+- **Étape 5** : réglez la visibilité des cercles sensibles, par exemple **Secret** pour RH.
+- **Étape 6** : demandez à chaque titulaire de rôle de rédiger la **Raison d’être** et les **Responsabilités** de son rôle.
 
-La structure continue d'évoluer grâce aux tensions de type **Gouvernance** ; voir les [tensions de gouvernance](../tension.md#governance-tensions).
+L'organigramme continue d'évoluer grâce aux tensions de type **Gouvernance** ; voir les [tensions de gouvernance](../tension.md#governance-tensions).
 
 [Cartographiez votre organisation sur fractale.co](https://fractale.co/signup){:target="_blank"}

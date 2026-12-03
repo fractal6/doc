@@ -7,7 +7,7 @@ hide:
 
 # Guides
 
-Each guide follows a fictional team, shows its layout and gives the settings to copy. They go from the simplest setup to the most structured: pick the first one that fits.
+Each guide takes a typical situation, shows its layout and gives the settings to copy. They go from the simplest setup to the most structured: pick the first one that fits.
 
 <div class="grid cards f6q" markdown>
 
@@ -27,7 +27,7 @@ Each guide follows a fictional team, shows its layout and gives the settings to 
     --8<-- "g-project.html"
     ///
 
-    For a team that ships a project: columns, cards, drafts and a weekly review.
+    For a team that ships a project: columns, cards, drafts and a regular review.
 
 -   __[Design your organisation layout](organisation-layout.md)__
 
@@ -38,14 +38,14 @@ Each guide follows a fictional team, shows its layout and gives the settings to 
 
     For whoever maps several teams: when to add a circle, a role or a project, and who sees what.
 
--   __[Organisation types and hierarchies](organisation-types.md)__
+-   __[Organisation structures and hierarchies](organisation-types.md)__
 
     /// html | div.f6n-img
         markdown: html
     --8<-- "g-types.html"
     ///
 
-    For companies, startups, associations, cooperatives and open-source communities: one layout and recipe each.
+    For companies, associations, cooperatives and open communities: eight organisation structures, from the flat team to sociocracy, each explained, with its map and settings.
 
 -   __[Import an organisation](import.md)__
 

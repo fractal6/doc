@@ -15,8 +15,8 @@ Fractale a trois briques : des fils de discussion, appelés [tensions](../glossa
 
 | Étape | Ce que vous obtenez | Quand |
 |---|---|---|
-| 1. [Des tensions](../tension.md) | Un fil par tâche, idée ou question, avec commentaires, étiquettes et assignés | Dès le premier jour |
-| 2. [Un tableau](../projects.md) | Ce qui est à faire, en cours et terminé, d'un coup d'œil | Dès le premier jour |
+| 1. [Des tensions](../tension.md) | Un fil par tâche, idée ou question, avec commentaires, étiquettes et assignés | Dès le départ |
+| 2. [Un tableau](../projects.md) | Ce qui est à faire, en cours et terminé, d'un coup d'œil | Dès le départ |
 | 3. [Des cercles et des rôles](../circle.md) | Des espaces séparés, chacun avec ses tensions, ses tableaux, sa visibilité et ses responsables | Quand un seul espace ne suffit plus |
 
 Les cercles ajoutent de la hiérarchie, et la hiérarchie ajoute de la complexité, pour une équipe autant que pour une personne seule. Voir [Avez-vous déjà besoin de cercles ?](../guides/organisation-layout.md#when-to-add-circles)

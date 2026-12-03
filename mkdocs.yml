@@ -8,6 +8,7 @@ extra_css:
   - stylesheets/extra.css
   - stylesheets/f6-anim.css
   - stylesheets/f6-neo.css
+  - stylesheets/f6-struct.css
 
 watch:
   - scenes
@@ -40,7 +41,7 @@ nav:
     - Solo, ideas and projects: guides/solo.md
     - Run a project with a board: guides/project-board.md
     - Design your organisation layout: guides/organisation-layout.md
-    - Organisation types and hierarchies: guides/organisation-types.md
+    - Organisation structures and hierarchies: guides/organisation-types.md
     - Import an organisation: guides/import.md
   - Features:
     - Tensions: tension.md
@@ -112,7 +113,7 @@ plugins:
             Solo, ideas and projects: Solo, idées et projets
             Run a project with a board: Piloter un projet avec un tableau
             Design your organisation layout: Concevoir la structure de votre organisation
-            Organisation types and hierarchies: Types d'organisation et hiérarchies
+            Organisation structures and hierarchies: Structures d'organisation et hiérarchies
             Import an organisation: Importer une organisation
             Features: Fonctionnalités
             Tensions: Tensions

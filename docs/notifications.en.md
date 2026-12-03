@@ -82,9 +82,9 @@ You can open a new **Operational** tension in any active (non-archived) circle o
 
 | Target | Example URL | Email address |
 |---|---|---|
-| Root circle (organisation) | `fractale.co/o/acme` | `acme@fractale.co` |
-| Sub-circle | `fractale.co/o/acme/design` | `acme/design@fractale.co` |
-| Role in a sub-circle | `fractale.co/o/acme/design/ux` | `acme/design/ux@fractale.co` |
+| Root circle (organisation) | `fractale.co/o/my-org` | `my-org@fractale.co` |
+| Sub-circle | `fractale.co/o/my-org/design` | `my-org/design@fractale.co` |
+| Role in a sub-circle | `fractale.co/o/my-org/design/ux` | `my-org/design/ux@fractale.co` |
 
 Fractale creates an open **Operational** tension in that circle or role, using the email subject as the title, the body as the opening message, and any email attachments (including inline images) as attachments on that message. You are automatically subscribed, and normal creation notifications apply.
 

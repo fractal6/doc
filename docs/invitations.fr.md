@@ -8,7 +8,7 @@ description: Invitez des membres dans votre organisation par nom d'utilisateur o
 Invitez des membres dans votre organisation par nom d'utilisateur ou adresse email : la personne accepte, arrive comme [invité](glossary.md#guest), et devient [membre](glossary.md#member) dès qu'elle tient un rôle.
 
 --8<-- "invite.html"
-« En tant que coordinateur, j'invite Sam par email. Il accepte et arrive comme invité. Le jour où il prend son premier rôle, il devient membre. »
+« En tant que coordinateur, j'invite un nouveau collègue par email. Il accepte et arrive comme invité. Dès qu'il prend son premier rôle, il devient membre. »
 { .f6a-story }
 
 ## Qui peut inviter

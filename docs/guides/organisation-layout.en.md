@@ -17,7 +17,7 @@ A Fractale organisation is an org chart with circles and roles that stays alive:
 
 ## Do you need circles yet? { #when-to-add-circles }
 
-An organisation works from day one with a single circle, the root: it already has tensions, boards, labels and members. Circles add hierarchy, and hierarchy adds complexity: each tension has to be sent to the right circle, rights are given circle by circle, and people have to find their way on the map. This holds for a team as much as for someone working alone.
+An organisation works from the start with a single circle, the root: it already has tensions, boards, labels and members. Circles add hierarchy, and hierarchy adds complexity: each tension has to be sent to the right circle, rights are given circle by circle, and people have to find their way on the map. This holds for a team as much as for someone working alone.
 
 Add a circle when one of these signs shows up:
 
@@ -32,23 +32,13 @@ Nothing is locked in: a tension, a project, a role or a circle can go to another
 
 ## The scenario
 
-Brightside is a 30-person company that makes a mobile app. It maps itself with three circles under the root: **Product**, **Community** and **Operations**, plus a secret **HR** circle inside **Operations**.
+Take a 30-person organisation that builds a mobile app. It maps itself with three circles under the root: **Product**, **Community** and **Operations**, plus a secret **HR** circle inside **Operations**.
 
-```mermaid
-graph TD
-  root(("Brightside")) --> product(("Product"))
-  root --> community(("Community"))
-  root --> ops(("Operations"))
-  root --> ceo["CEO (Coordinator)"]
-  product --> plead["Product lead (Coordinator)"]
-  product --> dev["Developer (Peer)"]
-  product --> design["Designer (Peer)"]
-  community --> clead["Community lead (Coordinator)"]
-  community --> support["Support (Peer)"]
-  ops --> finance["Finance (Coordinator)"]
-  ops --> hr(("HR, Secret"))
-  hr --> people["People partner (Coordinator)"]
-```
+--8<-- "s-layout.html"
+
+Gold dots are Coordinator roles, white dots are Peer roles, and dashed borders mark Secret circles.
+
+Your organisation may work differently, as a pyramid, self-managing teams or sociocracy-style circles: [Organisation structures and hierarchies](organisation-types.md) gives a layout for each one.
 
 ## Rules of thumb
 
@@ -70,7 +60,7 @@ Each circle has a visibility:
 
 You choose it when you create a circle. To change it later, right-click the circle on the map and choose **Visibility**; its sub-circles keep their own.
 
-Brightside keeps the organisation **Private** and makes **HR** **Secret**, so salary discussions stay with the people who hold a role in it.
+In the scenario, the organisation stays **Private** and **HR** is **Secret**, so salary discussions stay with the people who hold a role in it.
 
 ## Who can change what
 
@@ -104,13 +94,13 @@ A circle with no Coordinator role is handled by the Coordinators of its parent c
 
 ## First steps
 
-1. Day 1: create the organisation and write its **Purpose**. See [Create organisation](../_shorts/help.md#create-organisation).
-2. Day 1: add the first two to four circles. See [Create circle](../_shorts/help.md#create-circle).
-3. Day 2: add one Coordinator role per circle, then the Peer roles. See [Create role](../_shorts/help.md#create-role).
-4. Day 3: invite people to their roles. See [Invitations and membership](../invitations.md).
-5. Day 4: set the visibility of sensitive circles, such as **Secret** for HR.
-6. Day 5: ask each role holder to write the **Purpose** and **Accountabilities** of their role.
+- **Step 1**: create the organisation and write its **Purpose**. See [Create organisation](../_shorts/help.md#create-organisation).
+- **Step 2**: add the first two to four circles. See [Create circle](../_shorts/help.md#create-circle).
+- **Step 3**: add one Coordinator role per circle, then the Peer roles. See [Create role](../_shorts/help.md#create-role).
+- **Step 4**: invite people to their roles. See [Invitations and membership](../invitations.md).
+- **Step 5**: set the visibility of sensitive circles, such as **Secret** for HR.
+- **Step 6**: ask each role holder to write the **Purpose** and **Accountabilities** of their role.
 
-The structure keeps changing through tensions of type **Governance**; see [governance tensions](../tension.md#governance-tensions).
+The layout keeps changing through tensions of type **Governance**; see [governance tensions](../tension.md#governance-tensions).
 
 [Map your organisation on fractale.co](https://fractale.co/signup){:target="_blank"}

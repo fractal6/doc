@@ -82,9 +82,9 @@ Vous pouvez ouvrir une nouvelle tension **Opérationnel** dans n'importe quel ce
 
 | Cible | Exemple d'URL | Adresse email |
 |---|---|---|
-| Cercle racine (organisation) | `fractale.co/o/acme` | `acme@fractale.co` |
-| Sous-cercle | `fractale.co/o/acme/design` | `acme/design@fractale.co` |
-| Rôle dans un sous-cercle | `fractale.co/o/acme/design/ux` | `acme/design/ux@fractale.co` |
+| Cercle racine (organisation) | `fractale.co/o/my-org` | `my-org@fractale.co` |
+| Sous-cercle | `fractale.co/o/my-org/design` | `my-org/design@fractale.co` |
+| Rôle dans un sous-cercle | `fractale.co/o/my-org/design/ux` | `my-org/design/ux@fractale.co` |
 
 Fractale crée une tension **Opérationnel** ouverte dans ce cercle ou ce rôle, avec l'objet de l'email comme titre, le corps comme message d'ouverture, et les pièces jointes (images intégrées comprises) jointes à ce message. Vous êtes automatiquement abonné et les notifications de création habituelles s'appliquent.
 

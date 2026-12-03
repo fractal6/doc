@@ -1,6 +1,6 @@
 ---
 title: Kanban board for team projects
-description: Run team projects on a kanban board in Fractale. Create a project in a circle, pick columns, turn drafts into tensions, assign, label and review weekly.
+description: Run team projects on a kanban board in Fractale. Create a project in a circle, pick columns, turn drafts into tensions, assign, label and review regularly.
 ---
 
 # Kanban board for team projects
@@ -17,7 +17,7 @@ A project in Fractale is a kanban board for team projects: columns of cards, whe
 
 ## The scenario
 
-Atelier Nova is a small web agency. Its **Web** circle holds three roles: Sam is the [Coordinator](../glossary.md#coordinator), Inès and Tom are [Peers](../glossary.md#peer). A freelance copywriter, Jo, is a [Guest](../glossary.md#guest). They run the **Website redesign** project on one board, with a **Review** column added to the default layout.
+A small web agency works in a **Web** circle that holds three roles: one [Coordinator](../glossary.md#coordinator) and two [Peers](../glossary.md#peer). A freelance copywriter works with them as a [Guest](../glossary.md#guest). The team runs the **Website redesign** project on one board, with a **Review** column added to the default layout.
 
 ```mermaid
 graph LR
@@ -57,9 +57,9 @@ Both boxes are off by default. Change them in the project form, or in **Project 
 |---|---|---|
 | Circle | **Overview** tab | **Web**, governance **Coordinated** |
 | Column layout | **New project** form | **Simple Kanban** plus **Review** |
-| Collaborators | **New project** form | Jo, the copywriter |
-| **Allow peers to edit** | **Permissions** | On, so Inès and Tom can move cards |
-| **Allow guests to edit** | **Permissions** | Off; Jo is a collaborator already |
+| Collaborators | **New project** form | The freelance copywriter |
+| **Allow peers to edit** | **Permissions** | On, so the two Peers can move cards |
+| **Allow guests to edit** | **Permissions** | Off; the copywriter is a collaborator already |
 | Labels | **Settings** tab, **Labels** | `design`, `content`, `bug` |
 
 !!! tip "A roadmap board"
@@ -67,11 +67,11 @@ Both boxes are off by default. Change them in the project form, or in **Project 
 
 ## First steps
 
-1. Day 1: Sam creates the project and the **Review** column, adds Jo as a collaborator and ticks **Allow peers to edit**.
-2. Day 1: Sam creates the labels. See [Create and edit labels](../_shorts/help.md#create-and-edit-labels).
-3. Day 2: everyone dumps tasks as drafts in **Todo**.
-4. Day 3: the team converts the drafts worth discussing into tensions and assigns them.
-5. Every Monday, 15 minutes, the weekly review:
+- **Step 1**: the Coordinator creates the project and the **Review** column, adds the copywriter as a collaborator and ticks **Allow peers to edit**.
+- **Step 2**: the Coordinator creates the labels. See [Create and edit labels](../_shorts/help.md#create-and-edit-labels).
+- **Step 3**: everyone dumps tasks as drafts in **Todo**.
+- **Step 4**: the team converts the drafts worth discussing into tensions and assigns them.
+- **Step 5**: then, at a regular rhythm, for example once a week, review the board:
     1. Filter by assignee and check that each person has one or two cards in **In Progress**.
     2. Move what is finished to **Done** and close those tensions. See [Close/Reopen tension](../_shorts/help.md#closereopen-tension).
     3. Convert or delete the remaining drafts.

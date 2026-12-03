@@ -113,7 +113,7 @@ The search bar looks through tension titles, opening messages and labels.
 - **Unquoted words** match tensions containing *any* of the words you typed.
 - **Quoted text** (`"..."` or `'...'`) requires *all* of the words inside the quotes to appear in the same tension.
 
-Quotes are especially useful for email addresses or multi-word phrases: searching `"alice@example.com"` only returns tensions that contain that full address, whereas unquoted `alice@example.com` also matches tensions mentioning `alice` or `example.com` on their own. You can combine both in one query, such as `"alice@example.com" invoice`.
+Quotes are especially useful for email addresses or multi-word phrases: searching `"name@example.com"` only returns tensions that contain that full address, whereas unquoted `name@example.com` also matches tensions mentioning `name` or `example.com` on their own. You can combine both in one query, such as `"name@example.com" invoice`.
 
 ### Exporting tensions { #export }
 

@@ -113,7 +113,7 @@ La barre de recherche parcourt les titres des tensions, leurs messages d'ouvertu
 - **Les mots sans guillemets** trouvent les tensions qui contiennent *au moins un* des mots saisis.
 - **Le texte entre guillemets** (`"..."` ou `'...'`) exige que *tous* les mots entre guillemets figurent dans la même tension.
 
-Les guillemets sont particulièrement utiles pour les adresses email ou les expressions de plusieurs mots : rechercher `"alice@example.com"` ne renvoie que les tensions contenant cette adresse complète, tandis que `alice@example.com` sans guillemets renvoie aussi les tensions mentionnant `alice` ou `example.com` séparément. Vous pouvez combiner les deux dans une même requête, par exemple `"alice@example.com" facture`.
+Les guillemets sont particulièrement utiles pour les adresses email ou les expressions de plusieurs mots : rechercher `"name@example.com"` ne renvoie que les tensions contenant cette adresse complète, tandis que `name@example.com` sans guillemets renvoie aussi les tensions mentionnant `name` ou `example.com` séparément. Vous pouvez combiner les deux dans une même requête, par exemple `"name@example.com" facture`.
 
 ### Exporter des tensions { #export }
 

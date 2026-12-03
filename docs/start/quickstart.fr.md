@@ -40,7 +40,7 @@ Voir [Piloter un projet avec un tableau](../guides/project-board.md).
 ## 5. Invitez quelqu'un
 
 --8<-- "invite.html"
-« En tant que coordinateur, j'invite Sam par email. Il accepte et arrive comme invité. Le jour où il prend son premier rôle, il devient membre. »
+« En tant que coordinateur, j'invite un nouveau collègue par email. Il accepte et arrive comme invité. Dès qu'il prend son premier rôle, il devient membre. »
 { .f6a-story }
 
 Dans l'onglet **Membres**, cliquez sur **Inviter des personnes**, ou utilisez le même bouton sur la carte. Saisissez un nom d'utilisateur ou une adresse email, puis cliquez sur **Inviter**. Une fois l'invitation acceptée, la personne est [invitée](../glossary.md#guest), puis [membre](../glossary.md#member) dès qu'elle tient un rôle.

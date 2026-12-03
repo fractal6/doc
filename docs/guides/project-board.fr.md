@@ -17,7 +17,7 @@ Dans Fractale, un projet est un tableau kanban pour projets d'équipe : des colo
 
 ## Le scénario
 
-Atelier Nova est une petite agence web. Son cercle **Web** compte trois rôles : Sam est [coordinateur](../glossary.md#coordinator), Inès et Tom sont [pairs](../glossary.md#peer). Jo, rédactrice indépendante, est [invitée](../glossary.md#guest). L'équipe mène le projet **Refonte du site** sur un seul tableau, avec une colonne **Relecture** ajoutée aux colonnes par défaut.
+Une petite agence web travaille dans un cercle **Web** qui compte trois rôles : un [coordinateur](../glossary.md#coordinator) et deux [pairs](../glossary.md#peer). Un rédacteur indépendant travaille avec eux comme [invité](../glossary.md#guest). L'équipe mène le projet **Refonte du site** sur un seul tableau, avec une colonne **Relecture** ajoutée aux colonnes par défaut.
 
 ```mermaid
 graph LR
@@ -57,9 +57,9 @@ Les deux cases sont décochées par défaut. Modifiez-les dans le formulaire du 
 |---|---|---|
 | Cercle | Onglet **Vue d’ensemble** | **Web**, gouvernance **Coordinated** |
 | Colonnes | Formulaire **Nouveau projet** | **Kanban simple** plus **Relecture** |
-| Collaborateurs | Formulaire **Nouveau projet** | Jo, la rédactrice |
-| **Autoriser les pairs à modifier** | **Permissions** | Coché, pour qu'Inès et Tom puissent déplacer les cartes |
-| **Autoriser les invités à modifier** | **Permissions** | Décoché ; Jo est déjà collaboratrice |
+| Collaborateurs | Formulaire **Nouveau projet** | Le rédacteur indépendant |
+| **Autoriser les pairs à modifier** | **Permissions** | Coché, pour que les deux pairs puissent déplacer les cartes |
+| **Autoriser les invités à modifier** | **Permissions** | Décoché ; le rédacteur est déjà collaborateur |
 | Étiquettes | Onglet **Paramètres**, **Etiquettes** | `design`, `contenu`, `bug` |
 
 !!! tip "Un tableau en feuille de route"
@@ -67,11 +67,11 @@ Les deux cases sont décochées par défaut. Modifiez-les dans le formulaire du 
 
 ## Premiers pas
 
-1. Jour 1 : Sam crée le projet et la colonne **Relecture**, ajoute Jo comme collaboratrice et coche **Autoriser les pairs à modifier**.
-2. Jour 1 : Sam crée les étiquettes. Voir [Créer et éditer des labels](../_shorts/help.md#creer-et-editer-des-labels).
-3. Jour 2 : chacun vide sa tête en drafts dans **À faire**.
-4. Jour 3 : l'équipe convertit en tensions les drafts qui méritent une discussion et les assigne.
-5. Chaque lundi, 15 minutes de revue hebdomadaire :
+- **Étape 1** : le coordinateur crée le projet et la colonne **Relecture**, ajoute le rédacteur comme collaborateur et coche **Autoriser les pairs à modifier**.
+- **Étape 2** : le coordinateur crée les étiquettes. Voir [Créer et éditer des labels](../_shorts/help.md#creer-et-editer-des-labels).
+- **Étape 3** : chacun vide sa tête en drafts dans **À faire**.
+- **Étape 4** : l'équipe convertit en tensions les drafts qui méritent une discussion et les assigne.
+- **Étape 5** : ensuite, à un rythme régulier, par exemple une fois par semaine, passez le tableau en revue :
     1. Filtrez par assigné et vérifiez que chacun a une ou deux cartes dans **En cours**.
     2. Déplacez ce qui est fini dans **Terminé** et fermez ces tensions. Voir [Fermer/Rouvrir une tension](../_shorts/help.md#fermerrouvrir-une-tension).
     3. Convertissez ou supprimez les drafts restants.

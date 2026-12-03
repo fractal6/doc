@@ -54,14 +54,14 @@ Chaque équipe est un organisme vivant avec sa propre culture et son propre ryth
 
     Quand ajouter un cercle, un rôle ou un tableau, et qui voit quoi.
 
--   __[Entreprise, association, coopérative : quelle structure ?](guides/organisation-types.md)__
+-   __[Entreprise, association, coopérative : quel organigramme ?](guides/organisation-types.md)__
 
     /// html | div.f6n-img
         markdown: html
     --8<-- "q-types.html"
     ///
 
-    Une structure prête à l'emploi et ses réglages pour chaque type d'organisation.
+    Huit structures d'organisation, de l'équipe à plat à la sociocratie, chacune expliquée et mise en carte, avec ses réglages à reprendre.
 
 -   __[J'ai été invité : que puis-je faire ?](start/what-can-i-do.md)__
 
