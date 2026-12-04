@@ -9,7 +9,7 @@ description: Construisez un organigramme vivant en cercles et rôles avec Fracta
 --8<-- "g-layout.html"
 </div>
 
-Une organisation Fractale est un organigramme en cercles et rôles qui reste vivant : les équipes sont des [cercles](../glossary.md#circle), les responsabilités sont des [rôles](../glossary.md#role), et les deux évoluent à mesure que l'organisation apprend.
+Une organisation Fractale est un organigramme vivant en cercles et rôles : les équipes sont des [cercles](../glossary.md#circle), les responsabilités sont des [rôles](../glossary.md#role), et vous faites évoluer les deux à mesure que l'organisation apprend.
 
 --8<-- "org-tree.html"
 « Nous partons d'un seul cercle pour toute l'organisation. Nous ajoutons un cercle par équipe, puis les rôles à l'intérieur, et chacun prend un rôle. »
@@ -17,13 +17,13 @@ Une organisation Fractale est un organigramme en cercles et rôles qui reste viv
 
 ## Avez-vous déjà besoin de cercles ? { #when-to-add-circles }
 
-Une organisation fonctionne dès le départ avec un seul cercle, la racine : elle a déjà des tensions, des tableaux, des étiquettes et des membres. Les cercles ajoutent de la hiérarchie, et la hiérarchie ajoute de la complexité : chaque tension doit être adressée au bon cercle, les droits se donnent cercle par cercle, et chacun doit se repérer sur la carte. C'est vrai pour une équipe autant que pour une personne seule.
+Une organisation fonctionne dès le départ avec un seul cercle, la racine : elle a déjà des tensions, des tableaux, des étiquettes et des membres. Les cercles ajoutent de la hiérarchie, et la hiérarchie ajoute de la complexité : vous adressez chaque tension au bon cercle, vous donnez les droits cercle par cercle, et chacun doit se repérer sur la carte. C'est vrai pour une équipe autant que pour une personne seule.
 
 Ajoutez un cercle quand l'un de ces signes apparaît :
 
 | Signe | Que faire |
 |---|---|
-| La liste des tensions mélange des sujets sans rapport | Essayez d'abord les étiquettes et la vue **Par étiquettes** ; un cercle si cela ne suffit pas |
+| La liste des tensions mélange des sujets sans rapport | D'abord les étiquettes et la vue **Par étiquettes** ; un cercle si cela ne suffit pas |
 | Un domaine d'activité a ses propres responsables | Un cercle avec son propre [coordinateur](../glossary.md#coordinator) |
 | Certaines discussions ne concernent pas tout le monde | Un cercle **Private** ou **Secret** ; voir [Qui voit quoi](#who-sees-what) |
 | Un travail a une fin | Un tableau, pas un cercle ; voir [Piloter un projet avec un tableau](project-board.md) |
@@ -38,7 +38,7 @@ Prenons une organisation de 30 personnes qui développe une application mobile. 
 
 Les points dorés sont des rôles Coordinateurs, les points blancs des rôles Pairs, et les pointillés marquent un cercle Secret.
 
-Votre organisation fonctionne peut-être autrement, en pyramide, en équipes autonomes ou en cercles à la manière de la sociocratie : [Structures d'organisation et hiérarchies](organisation-types.md) donne une carte pour chacune.
+Si votre organisation fonctionne en pyramide, en équipes autonomes ou en cercles à la manière de la sociocratie, [Structures d'organisation et hiérarchies](organisation-types.md) donne un kit de départ pour chacune de ces structures.
 
 ## Règles de base
 
@@ -64,7 +64,7 @@ Dans le scénario, l'organisation reste **Private** et **RH** est **Secret** : l
 
 ## Qui peut modifier quoi
 
-Chaque cercle a un mode de [gouvernance](../glossary.md#governance), choisi dans le formulaire du cercle et modifiable ensuite avec **Gouvernance** dans le même menu :
+Chaque cercle a un mode de [gouvernance](../glossary.md#governance). Vous le choisissez dans le formulaire du cercle et le modifiez ensuite avec **Gouvernance** dans le même menu :
 
 - **Coordinated**, par défaut : seuls les rôles de coordinateur peuvent modifier le cercle.
 - **Agile** : tous les rôles du cercle peuvent le modifier.
@@ -101,6 +101,6 @@ Un cercle sans rôle de coordinateur est géré par les coordinateurs de ses cer
 - **Étape 5** : réglez la visibilité des cercles sensibles, par exemple **Secret** pour RH.
 - **Étape 6** : demandez à chaque titulaire de rôle de rédiger la **Raison d’être** et les **Responsabilités** de son rôle.
 
-L'organigramme continue d'évoluer grâce aux tensions de type **Gouvernance** ; voir les [tensions de gouvernance](../tension.md#governance-tensions).
+Vous continuez à faire évoluer l'organigramme avec des tensions de type **Gouvernance** ; voir les [tensions de gouvernance](../tension.md#governance-tensions).
 
 [Cartographiez votre organisation sur fractale.co](https://fractale.co/signup){:target="_blank"}

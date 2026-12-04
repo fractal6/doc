@@ -5,7 +5,7 @@ description: "Configure your Fractale organisation: avatar, access and tension s
 
 # Organisation settings and customisation
 
-The **Settings** tab of a [circle](glossary.md#circle) groups organisation-wide options, custom vocabulary, and the labels and templates available in that circle.
+In the **Settings** tab of a [circle](glossary.md#circle), you set the organisation-wide options and custom vocabulary, and manage the labels and templates available in that circle.
 
 Anyone signed in can open **Settings** on a circle to view its configuration; changing settings requires the following rights:
 
@@ -17,9 +17,9 @@ Anyone signed in can open **Settings** on a circle to view its configuration; ch
 
 ## Organisation { #organisation }
 
-The **Organisation** section (**Organisation settings**) controls the settings that apply across the whole organisation.
+The **Organisation** section (**Organisation settings**) holds the settings that apply to the whole organisation.
 
-- **Edit the organisation / current circle**: the info box at the top links directly to **Edit the organisation (root circle)** – and **Edit the current circle** when you are on a sub-circle. Each link opens the [governance tension](tension.md#governance-tensions) where the circle's name, description, [mandate](glossary.md#mandate), visibility and governance mode are edited.
+- **Edit the organisation / current circle**: the info box at the top links to **Edit the organisation (root circle)** – and **Edit the current circle** when you are on a sub-circle. Each link opens the [governance tension](tension.md#governance-tensions) where you edit the circle's name, description, [mandate](glossary.md#mandate), visibility and governance mode.
 - **Avatar**: click **Change the avatar** to upload an image for the organisation, or **Remove** to go back to its initials.
 
 Four switches control membership, [tensions](glossary.md#tension) and pinning across the organisation:
@@ -38,13 +38,13 @@ In the **Terminology** block at the bottom of **Organisation settings**, an [Own
 - **Tension** – for example *Ticket*, *Issue*, *Task*, *Proposal* or *Topic*.
 - **Mandate** – for example *Charter*, *Readme*, *Constitution* or *Guidelines*.
 
-Custom terminology helps teams that do not use [Holacracy](glossary.md#holacracy) vocabulary adopt Fractale with words they already know, without changing how features work. The renamed **Tension** word is also used in tension spreadsheet exports.
+With custom terminology, a team that does not use [Holacracy](glossary.md#holacracy) vocabulary works in Fractale with the words it already knows; the features work the same. Tension spreadsheet exports use the renamed **Tension** word too.
 
 Type a replacement word and click **Save**, then reload the page to apply it everywhere. To restore the default word, clear the field and click **Save**.
 
 ## Labels and templates { #templates }
 
-The other four tabs in **Settings** manage reusable building blocks defined on the current circle. Each tab also lists items inherited from parent circles and items defined in sub-circles so Coordinators can see where they live.
+In the other four tabs of **Settings**, you manage the labels and templates defined on the current circle. Each tab also lists items inherited from parent circles and items defined in sub-circles so Coordinators can see where they live.
 
 | Tab | What it defines | Sub-circle inheritance | Reference |
 |---|---|---|---|

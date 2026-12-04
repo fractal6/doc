@@ -7,7 +7,7 @@ hide:
 
 # Fractale, a self-organisation platform
 
-Every team is a living organism with its own culture and rhythm – no single rigid model fits all. **Fractale** ([fractale.co](https://fractale.co){:target="_blank"}) brings discussions ([tensions](tension.md)), [kanban boards](projects.md) and a live map of [circles and roles](circle.md) together, so everyone sees who does what and can act with autonomy. Start with a thread and a board, and let your structure evolve as you grow.
+**Fractale** ([fractale.co](https://fractale.co){:target="_blank"}) brings discussions ([tensions](tension.md)), [kanban boards](projects.md) and a live map of [circles and roles](circle.md) together, so everyone sees who does what and can act with autonomy. Your team is a living organism with its own culture and rhythm. You build the structure that fits it and change it as it grows.
 
 [Quick start (5 min)](start/quickstart.md){ .md-button .md-button--primary }
 [How it works](start/how-it-works.md){ .md-button }
@@ -27,15 +27,6 @@ Every team is a living organism with its own culture and rhythm – no single ri
 
     Open a tension: one thread to discuss it, assign it and close it.
 
--   __[How do I manage a project?](guides/project-board.md)__
-
-    /// html | div.f6n-img
-        markdown: html
-    --8<-- "q-project.html"
-    ///
-
-    Put the work on a board and move the cards as it goes on.
-
 -   __[How do I organise my own ideas?](guides/solo.md)__
 
     /// html | div.f6n-img
@@ -44,6 +35,15 @@ Every team is a living organism with its own culture and rhythm – no single ri
     ///
 
     A private space with one board and an idea inbox.
+
+-   __[How do I manage a project?](guides/project-board.md)__
+
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "q-project.html"
+    ///
+
+    Put the work on a board and move the cards as it goes on.
 
 -   __[What structure for my organisation?](guides/organisation-layout.md)__
 
@@ -61,7 +61,7 @@ Every team is a living organism with its own culture and rhythm – no single ri
     --8<-- "q-types.html"
     ///
 
-    Eight organisation structures, from the flat team to sociocracy, each explained and laid out with settings to copy.
+    Eight organisation structures, from the flat team to holacracy: the problem each solves, what it costs, and a starter kit to copy.
 
 -   __[I was invited: what can I do?](start/what-can-i-do.md)__
 

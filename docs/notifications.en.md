@@ -65,7 +65,7 @@ Anything not listed: no notification. For example, a Coordinator gets comments o
 
 ## Notification emails
 
-Reply to a notification email and your reply is posted as a comment on the tension, under your name. Send it from the address of your account; attachments are added to the comment.
+Reply to a notification email and Fractale posts your reply as a comment on the tension, under your name. Send it from the address of your account; attachments are added to the comment.
 
 Each email ends with links:
 
@@ -86,7 +86,7 @@ You can open a new **Operational** tension in any active (non-archived) circle o
 | Sub-circle | `fractale.co/o/my-org/design` | `my-org/design@fractale.co` |
 | Role in a sub-circle | `fractale.co/o/my-org/design/ux` | `my-org/design/ux@fractale.co` |
 
-Fractale creates an open **Operational** tension in that circle or role, using the email subject as the title, the body as the opening message, and any email attachments (including inline images) as attachments on that message. You are automatically subscribed, and normal creation notifications apply.
+Fractale creates an open **Operational** tension in that circle or role, using the email subject as the title, the body as the opening message, and any email attachments (including inline images) as attachments on that message. It subscribes you, and the usual creation notifications apply.
 
 ## Get fewer notifications
 

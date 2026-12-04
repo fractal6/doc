@@ -1,6 +1,6 @@
 ---
 title: Tensions, boards and circles explained
-description: "Tensions, boards and circles explained in plain words: what to use first, how a Fractale organisation is mapped, and a short tour of the app."
+description: "Tensions, boards and circles explained in plain words: what to use first, how you map your organisation in Fractale, and a tour of the app."
 ---
 
 # Tensions, boards and circles explained
@@ -36,14 +36,14 @@ Coming from other tools:
 | If you know | In Fractale |
 |---|---|
 | An issue, a ticket or an email thread | A tension |
-| A team | A circle |
+| A team, a group | A circle |
 | A hat someone wears | A role |
 | A job description | A mandate |
 | A team admin | A [coordinator](../glossary.md#coordinator) |
 
 ## Tensions
 
-A tension is the gap between where you are and where you want to be. In practice, it is a thread sent to a circle or a role about a task, an issue, an idea or a question. It has a type (**Operational**, **Governance**, **Question & help**, **Alert** or **Announcement**), comments, labels and assignees. It is closed once solved.
+A tension is the gap between where you are and where you want to be. In practice, it is a thread you send to a circle or a role about a task, an issue, an idea or a question. It has a built-in type (**Operational**, **Governance**, **Question & help**, **Alert** or **Announcement**), comments, labels and assignees. You close it once it is solved.
 
 --8<-- "tension-life.html"
 “Something is blocking me, so I open a tension and send it to the circle in charge. Two colleagues reply, we agree on a fix, and the tension is closed.”
@@ -65,7 +65,7 @@ Each organisation has five tabs:
 
 - **Transparency**: members see who does what: [circles, roles and mandates](../circle.md), [tensions and journals](../tension.md), according to their roles.
 - **Tension-driven decisions**: members raise tensions and discuss them together until they are solved.
-- **Adaptation**: circles, roles and mandates change [step by step](../_shorts/help.md) as the organisation learns.
+- **Adaptation**: members change circles, roles and mandates [step by step](../_shorts/help.md) as the organisation learns.
 
 ## Where it comes from { #where-it-comes-from }
 
@@ -80,4 +80,4 @@ Fractale draws on:
 - Real-life experience
 
 !!! tip "You don't need to know Holacracy"
-    These are inspirations, not rules Fractale follows. Start with a first tension and a board; the [Quick start](quickstart.md) takes five minutes.
+    Fractale borrows ideas from these sources without following their rules. Start with a first tension and a board; the [Quick start](quickstart.md) takes five minutes.

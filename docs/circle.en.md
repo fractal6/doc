@@ -1,6 +1,6 @@
 ---
 title: Circles, roles and permissions
-description: "Circles, roles and permissions in Fractale: visibility, mandates, open roles, templates, Peers, Coordinators, governance modes and archiving."
+description: "Circles, roles and permissions in Fractale set who sees what and who changes what: visibility, mandates, Peers, Coordinators, governance modes."
 ---
 
 # Circles, roles and permissions
@@ -37,7 +37,7 @@ A role is described by its [mandate](glossary.md#mandate): a name and up to five
 
 ### Open roles { #open-roles }
 
-A role with no [lead link](glossary.md#lead-link) is an **Open role**. Find open roles in the **Tensions** tab via **Type** → **More filters** → **Open roles**, or directly on the **Overview** map.
+A role with no [lead link](glossary.md#lead-link) is an **Open role**. Find open roles in the **Tensions** tab via **Type** → **More filters** → **Open roles**, or on the **Overview** map.
 
 To fill an open role, a [Coordinator](#coordinator) (or [Owner](#owner)) opens its **...** menu and clicks **Lead link** to invite someone or link themselves directly.
 
@@ -45,7 +45,7 @@ To fill an open role, a [Coordinator](#coordinator) (or [Owner](#owner)) opens i
 
 [Coordinators](#coordinator) and [Owners](#owner) can define reusable roles in **Settings** → **Role templates** (name, colour, short description, authority and mandate).
 
-Templates defined in a circle are automatically available in that circle and all of its sub-circles when creating a new role. See [Organisation settings](settings.md#templates).
+Templates defined in a circle are available in that circle and all of its sub-circles when you create a role. See [Organisation settings](settings.md#templates).
 
 ## Membership
 
@@ -101,7 +101,7 @@ What each person can do in one circle, in the default **Coordinated** mode:
 
 [^guest]: When the organisation setting **Guests can create tensions** is on, which is the default.
 
-See [What can I do?](start/what-can-i-do.md) for the same rights across the whole organisation.
+See [Who can do what](start/what-can-i-do.md) for the same rights across the whole organisation.
 
 ## Scope of authority
 
@@ -117,7 +117,7 @@ Each circle has a governance mode, set at creation and changeable later:
 
 ## Archiving { #archiving }
 
-Circles, roles and organisations are archived rather than deleted; every lifecycle change is recorded on the circle or role's [governance tension](tension.md#governance-tensions).
+You archive circles, roles and organisations instead of deleting them; Fractale records each lifecycle change on the circle or role's [governance tension](tension.md#governance-tensions).
 
 - **Roles and circles**: open the **...** menu on the **Overview** map (or click **Document** on the governance tension) and choose **Archive** or **Unarchive**. Archiving a circle also archives its sub-circles and roles (and unlinks their lead links), which requires Coordinator rights on the circle and every active sub-circle inside it, or to be an Owner. By default, a checkbox lets you also close all open tensions attached to the archived circle or role (and its sub-circles). Archived items remain accessible via **Tensions** → **Type** → **More filters** (**Archived roles** / **Archived circles**) and can be unarchived later, as long as their parent circle is active.
 - **Organisations**: archiving the root organisation hides it from active listings and **Explore** without deleting or archiving its inner circles, roles, lead links or tensions. It appears under the **Archived** tab of your profile and can be unarchived at any time.

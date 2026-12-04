@@ -1,6 +1,6 @@
 ---
 title: "Tensions : discussions, tâches et gouvernance"
-description: "Fonctionnement des tensions dans Fractale : types, Markdown, mentions, références, étiquettes, assignés, abonnements, recherche, export et gouvernance."
+description: "Discutez, suivez vos tâches et menez la gouvernance dans les tensions Fractale : types, Markdown, mentions, étiquettes, assignés, recherche et export."
 ---
 
 <style>
@@ -13,13 +13,13 @@ pr { color: #375a7f }
 
 # Tensions : discussions, tâches et gouvernance
 
-Un fil de discussion adressé à un [cercle](glossary.md#circle) ou à un [rôle](glossary.md#role), appelé [tension](glossary.md#tension), est la brique unique que Fractale utilise pour les tâches, problèmes, questions, annonces – et même les [mandats](glossary.md#mandate) des cercles et des rôles.
+Un fil de discussion adressé à un [cercle](glossary.md#circle) ou à un [rôle](glossary.md#role), appelé [tension](glossary.md#tension), porte vos tâches, problèmes, questions et annonces, ainsi que les [mandats](glossary.md#mandate) des cercles et des rôles.
 
 --8<-- "tension-life.html"
 « Quelque chose me bloque : j'ouvre une tension et je l'adresse au cercle concerné. Deux collègues répondent, nous trouvons une solution, et la tension est fermée. »
 { .f6a-story }
 
-En termes simples, une tension désigne l'écart entre là où vous êtes et là où vous voulez être. Pour en ouvrir une, cliquez sur le bouton **+** de la carte **Vue d’ensemble**, cliquez sur **+ Tension** dans l'onglet **Tensions**, ou ouvrez n'importe quel cercle ou rôle et adressez-lui directement une tension. Vous pouvez aussi ouvrir une tension en envoyant un email directement à un cercle ou à un rôle – voir [Ouvrir une tension par email](notifications.md#email-to-circle). Pour gagner du temps sur les sujets récurrents, les [coordinateurs](circle.md#coordinator) peuvent préremplir le formulaire avec des **Modèles de Tensions** réutilisables dans **Paramètres** → **Modèles de Tensions** (avec l'option **Récursif** pour les partager avec les sous-cercles).
+Une tension désigne l'écart entre là où vous êtes et là où vous voulez être. Pour en ouvrir une, cliquez sur le bouton **+** de la carte **Vue d’ensemble**, cliquez sur **+ Tension** dans l'onglet **Tensions**, ou ouvrez n'importe quel cercle ou rôle et adressez-lui une tension. Vous pouvez aussi ouvrir une tension en envoyant un email à un cercle ou à un rôle – voir [Ouvrir une tension par email](notifications.md#email-to-circle). Pour gagner du temps sur les sujets récurrents, les [coordinateurs](circle.md#coordinator) peuvent préremplir le formulaire avec des **Modèles de Tensions** réutilisables dans **Paramètres** → **Modèles de Tensions** (avec l'option **Récursif** pour les partager avec les sous-cercles).
 
 ## Les cinq types { #types }
 
@@ -39,10 +39,10 @@ L'auteur, les assignés ou les [coordinateurs](circle.md#coordinator) peuvent ch
 
 La description et les commentaires d'une tension prennent en charge le Markdown. Basculez entre les onglets **Ecrire** et **Aperçu** en rédigeant, ou utilisez la barre d'outils de mise en forme pour les titres, le gras, l'italique, le barré, les citations, les liens, les listes, les listes à cocher, **Section repliable**, les mentions d'utilisateurs, les références de tensions et l'aide Markdown.
 
-- **Listes à cocher** : écrivez des éléments `- [ ]` et `- [x]` ; l'auteur peut cocher ou décocher les cases directement en lecture, sans ouvrir l'éditeur.
-- **Fichiers et images** : cliquez sur **Joindre** pour envoyer des fichiers, ou collez directement une image dans l'éditeur.
+- **Listes à cocher** : écrivez des éléments `- [ ]` et `- [x]` ; l'auteur peut cocher ou décocher les cases en lecture, sans ouvrir l'éditeur.
+- **Fichiers et images** : cliquez sur **Joindre** pour envoyer des fichiers, ou collez une image dans l'éditeur.
 
-Des raccourcis intelligents ouvrent des sélecteurs en ligne et transforment les références en liens cliquables :
+Des raccourcis ouvrent des sélecteurs en ligne et transforment les références en liens cliquables :
 
 | Saisie | Ce que cela fait |
 |---|---|
@@ -51,13 +51,13 @@ Des raccourcis intelligents ouvrent des sélecteurs en ligne et transforment les
 | `:mot` | Ouvre un sélecteur d'émojis |
 | `https://...` | Transforme les URL en liens cliquables (les liens externes s'ouvrent dans un nouvel onglet) |
 
-Dans les commentaires, vous pouvez réagir avec des émojis ou ouvrir le menu **...** pour **Copier le texte**, **Copier le lien**, **Editer** ou **Supprimer** un commentaire (**Ctrl**+double-clic sur l'un de vos commentaires pour l'éditer sur place). Vous pouvez aussi répondre directement par email depuis n'importe quelle notification – voir [Notifications et email](notifications.md).
+Dans les commentaires, vous pouvez réagir avec des émojis ou ouvrir le menu **...** pour **Copier le texte**, **Copier le lien**, **Editer** ou **Supprimer** un commentaire (**Ctrl**+double-clic sur l'un de vos commentaires pour l'éditer sur place). Vous pouvez aussi répondre par email depuis n'importe quelle notification – voir [Notifications et email](notifications.md).
 
 ### Attributs de liens et balises HTML { #formatting-extras }
 
-Vous pouvez attacher des attributs à un lien Markdown en ajoutant des accolades juste après : `[libellé](url){target="_blank" title="..."}`. Les attributs pris en charge sont `target`, `title` et `class`. Les liens externes s'ouvrant déjà dans un nouvel onglet par défaut, `target="_blank"` sert surtout aux liens internes.
+Vous pouvez attacher des attributs à un lien Markdown en ajoutant des accolades juste après : `[libellé](url){target="_blank" title="..."}`. Les attributs pris en charge sont `target`, `title` et `class`. Les liens externes s'ouvrent dans un nouvel onglet par défaut : vous n'avez besoin de `target="_blank"` que pour les liens internes.
 
-Un petit ensemble de balises HTML est également pris en charge : `<details>` et `<summary>` (sections repliables), `<u>` (souligné), `<span>`, `<div>`, `<a href="...">` et `<i class="...">`. Par exemple :
+Vous pouvez aussi utiliser ces balises HTML : `<details>` et `<summary>` (sections repliables), `<u>` (souligné), `<span>`, `<div>`, `<a href="...">` et `<i class="...">`. Par exemple :
 
 ```markdown
 <details>
@@ -87,13 +87,13 @@ Les assignés sont les personnes chargées du suivi d'une tension. Choisissez-le
 
 ### Abonnements { #subscriptions }
 
-Vous êtes automatiquement abonné à une tension quand vous la créez, la commentez, la fermez ou la rouvrez. Cliquez sur **S’abonner** ou **Se désabonner** à tout moment dans l'encadré **Notifications** à droite, ou sur **unsubscribe** au bas d'un email de notification.
+Fractale vous abonne à une tension quand vous la créez, la commentez, la fermez ou la rouvrez. Cliquez sur **S’abonner** ou **Se désabonner** à tout moment dans l'encadré **Notifications** à droite, ou sur **unsubscribe** au bas d'un email de notification.
 
 Les notifications liées à un rôle – comme référent, assigné ou coordinateur – suivent ce rôle plutôt que votre abonnement. Voir [Notifications et email](notifications.md) pour les ajuster.
 
 ### Statut, épinglage, déplacement et projets { #lifecycle }
 
-- **Fermer / Réouvrir** : l'auteur, les assignés et les coordinateurs peuvent **Fermer** une tension une fois résolue et la **Réouvrir** plus tard si besoin. Les tensions fermées sont masquées par défaut, mais restent recherchables et visibles avec le filtre **Statut**.
+- **Fermer / Réouvrir** : l'auteur, les assignés et les coordinateurs peuvent **Fermer** une tension une fois résolue et la **Réouvrir** plus tard. Les tensions fermées sont masquées par défaut, mais restent recherchables et visibles avec le filtre **Statut**.
 - **Epingler / Désépingler** : les coordinateurs peuvent **Epingler** les tensions importantes pour les garder en haut de la liste du cercle, et les **Désépingler** par la suite.
 - **Déplacer** : ouvrez **Déplacer** dans le panneau de droite pour transférer une tension vers un autre cercle ou un autre rôle.
 - **Projets** : utilisez l'encadré **Projets** dans le panneau de droite pour ajouter la tension comme carte dans un ou plusieurs tableaux kanban. Voir [Projets et tableaux kanban](projects.md).
@@ -113,7 +113,7 @@ La barre de recherche parcourt les titres des tensions, leurs messages d'ouvertu
 - **Les mots sans guillemets** trouvent les tensions qui contiennent *au moins un* des mots saisis.
 - **Le texte entre guillemets** (`"..."` ou `'...'`) exige que *tous* les mots entre guillemets figurent dans la même tension.
 
-Les guillemets sont particulièrement utiles pour les adresses email ou les expressions de plusieurs mots : rechercher `"name@example.com"` ne renvoie que les tensions contenant cette adresse complète, tandis que `name@example.com` sans guillemets renvoie aussi les tensions mentionnant `name` ou `example.com` séparément. Vous pouvez combiner les deux dans une même requête, par exemple `"name@example.com" facture`.
+Utilisez les guillemets pour les adresses email ou les expressions de plusieurs mots : rechercher `"name@example.com"` ne renvoie que les tensions contenant cette adresse complète, tandis que `name@example.com` sans guillemets renvoie aussi les tensions mentionnant `name` ou `example.com` séparément. Vous pouvez combiner les deux dans une même requête, par exemple `"name@example.com" facture`.
 
 ### Exporter des tensions { #export }
 
@@ -127,7 +127,7 @@ Le fichier reprend toutes les tensions correspondantes sur l'ensemble des pages 
 « Je modifie le mandat d'un rôle dans sa tension de gouvernance pour proposer un changement. Nous vérifions les différences ensemble, un coordinateur clique sur Publier, et le rôle se met à jour sur la carte. »
 { .f6a-story }
 
-Chaque cercle et chaque rôle dans Fractale repose sur sa propre tension de **Gouvernance** : son mandat, ses révisions, ses discussions et son historique vivent ensemble dans un même fil.
+Chaque cercle et chaque rôle dans Fractale a sa propre tension de **Gouvernance** : un même fil réunit son mandat, ses révisions, ses discussions et son historique.
 
 Ouvrez-en une depuis la carte **Vue d’ensemble** (menu **...** du cercle ou du rôle → **Editer** ou **Révisions**), ou depuis l'onglet **Tensions** (**Type** → **Gouvernance**, ou **Plus de filtres** → **Rôles** / **Cercles**).
 
@@ -137,14 +137,14 @@ Aux côtés de **Conversation**, une tension de gouvernance comporte des onglets
 - **Révisions** : l'historique de chaque modification, avec comparaisons côte à côte.
 - **Contrats** : affiché lorsqu'un changement demande l'accord de deux parties (voir ci-dessous).
 
-Les cercles et les rôles créés directement par un coordinateur sont publiés immédiatement et leur tension de gouvernance se ferme automatiquement ; vous pouvez la rouvrir ou la réviser à tout moment.
+Quand un coordinateur crée un cercle ou un rôle, Fractale le publie aussitôt et ferme sa tension de gouvernance ; vous pouvez la rouvrir ou la réviser à tout moment.
 
 - **Proposer un changement** : tout membre peut modifier **Document** pour enregistrer une révision non publiée, en discuter dans **Conversation** et comparer les différences dans **Révisions**.
 - **Le publier** : un coordinateur (ou un assigné ou un propriétaire) clique sur **Publier** pour appliquer la révision en ligne.
 
 ### Contrats : quand deux parties doivent s'accorder { #contracts }
 
-Lorsqu'une action demande le consentement de deux parties, Fractale ouvre un **[contrat](glossary.md#contract)** sur la tension plutôt que d'appliquer le changement unilatéralement :
+Lorsqu'une action demande le consentement de deux parties, Fractale ouvre un **[contrat](glossary.md#contract)** sur la tension et applique le changement une fois que les deux ont accepté :
 
 - Inviter une personne dans l'organisation ou sur un rôle (coordinateur et personne invitée – voir [Invitations et adhésion](invitations.md)).
 - Demander à rejoindre une organisation (personne candidate et coordinateur).

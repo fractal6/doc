@@ -9,7 +9,7 @@ description: "Pilotez vos projets d'équipe sur un tableau kanban avec Fractale 
 --8<-- "g-project.html"
 </div>
 
-Dans Fractale, un projet est un tableau kanban pour projets d'équipe : des colonnes de cartes, où chaque carte est un fil de discussion, appelé [tension](../glossary.md#tension), ou un draft rapide.
+Un projet Fractale est le tableau kanban de votre équipe : des colonnes de cartes, où chaque carte est un fil de discussion, appelé [tension](../glossary.md#tension), ou un draft rapide.
 
 --8<-- "board.html"
 « Je prends une carte dans À faire, je la glisse dans En cours, puis dans Terminé. La note rapide que j'avais laissée en draft devient une tension le jour où elle demande une discussion. »
@@ -30,13 +30,13 @@ graph LR
 
 ## Mener le projet
 
-1. **Créez-le dans un cercle.** Cliquez sur le cercle **Web** de la carte, ouvrez l'onglet **Projets** et cliquez sur **Nouveau projet** (il faut être coordinateur de ce cercle, ou propriétaire). Donnez-lui un **Nom** et une **Description**.
+1. **Créez-le dans un cercle.** Cliquez sur le cercle **Web** de la carte, ouvrez l'onglet **Projets** et cliquez sur **Nouveau projet** (vous devez être coordinateur de ce cercle, ou propriétaire). Donnez-lui un **Nom** et une **Description**.
 2. **Choisissez les colonnes.** Sous **Colonnes**, la valeur par défaut est **Kanban simple** (**À faire**, **En cours**, **Terminé**) ; le même menu liste vos modèles de projet. Renommez, réordonnez ou supprimez des colonnes, ajoutez **Relecture** avec **Ajouter une colone**, puis cliquez sur **Créer**.
 3. **Ajoutez des tensions comme cartes.** Sur le tableau, cliquez sur **Ajouter des tensions au projet**, ou sur **Ajouter des tensions ici** dans le menu d'une colonne, et choisissez des tensions existantes.
 4. **Notez des drafts.** Cliquez sur **+** dans l'en-tête d'une colonne, tapez un titre et appuyez sur **Entrée**. Un draft est une carte sans fil de discussion ; quand il lui en faut un, ouvrez son menu (**...**) et choisissez **Convertir le draft en tension**.
 5. **Assignez et étiquetez.** Cliquez sur le titre d'une carte pour l'ouvrir dans un panneau latéral, puis renseignez ses **Assignés** et ses **Etiquettes**, commentez ou cliquez sur **S’abonner**. Pour retrouver des cartes, utilisez la barre **Tapez pour filter**.
 6. **Déplacez les cartes.** Faites glisser une carte vers une autre colonne. Pour en déplacer plusieurs, sélectionnez-les avec **Ctrl**+clic (**Cmd**+clic sous macOS) ou **Sélectionner toutes les cartes** dans le menu d'une colonne, puis faites glisser l'une d'elles. Les colonnes aussi se déplacent par glisser-déposer.
-7. **Fermez le projet.** Dans l'onglet **Projets**, ouvrez le menu du projet (**...**) et cliquez sur **Fermer**. **Réouvrir** le fait revenir depuis la liste **Fermé**.
+7. **Fermez le projet.** Dans l'onglet **Projets**, ouvrez le menu du projet (**...**) et cliquez sur **Fermer**. Rouvrez-le avec **Réouvrir**, depuis la liste **Fermé**.
 
 Le détail des colonnes, des cartes et des modèles est dans [Projets et tableaux](../projects.md).
 
@@ -63,7 +63,7 @@ Les deux cases sont décochées par défaut. Modifiez-les dans le formulaire du 
 | Étiquettes | Onglet **Paramètres**, **Etiquettes** | `design`, `contenu`, `bug` |
 
 !!! tip "Un tableau en feuille de route"
-    Les colonnes sont du texte libre : un second tableau avec une colonne par trimestre fait une feuille de route simple. Enregistrez ces colonnes dans **Paramètres**, **Modèles de Projets** pour les réutiliser dans les sous-cercles.
+    Les colonnes sont du texte libre : un second tableau avec une colonne par trimestre fait une feuille de route. Enregistrez ces colonnes dans **Paramètres**, **Modèles de Projets** pour les réutiliser dans les sous-cercles.
 
 ## Premiers pas
 

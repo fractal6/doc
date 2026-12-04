@@ -9,7 +9,7 @@ description: Build a living org chart with circles and roles in Fractale. When t
 --8<-- "g-layout.html"
 </div>
 
-A Fractale organisation is an org chart with circles and roles that stays alive: teams are [circles](../glossary.md#circle), responsibilities are [roles](../glossary.md#role), and both change as the organisation learns.
+A Fractale organisation is a living org chart with circles and roles: teams are [circles](../glossary.md#circle), responsibilities are [roles](../glossary.md#role), and you change both as the organisation learns.
 
 --8<-- "org-tree.html"
 “We start with one circle for the whole organisation. We add a circle for each team, then the roles inside, and each of us takes a role.”
@@ -17,13 +17,13 @@ A Fractale organisation is an org chart with circles and roles that stays alive:
 
 ## Do you need circles yet? { #when-to-add-circles }
 
-An organisation works from the start with a single circle, the root: it already has tensions, boards, labels and members. Circles add hierarchy, and hierarchy adds complexity: each tension has to be sent to the right circle, rights are given circle by circle, and people have to find their way on the map. This holds for a team as much as for someone working alone.
+An organisation works from the start with a single circle, the root: it already has tensions, boards, labels and members. Circles add hierarchy, and hierarchy adds complexity: you send each tension to the right circle, you give rights circle by circle, and people have to find their way on the map. This holds for a team as much as for someone working alone.
 
 Add a circle when one of these signs shows up:
 
 | Sign | What to do |
 |---|---|
-| The tension list mixes unrelated subjects | Try labels and the **By labels** view first; a circle if that is not enough |
+| The tension list mixes unrelated subjects | Labels and the **By labels** view first; a circle if that is not enough |
 | An area of work has its own people in charge | A circle with its own [Coordinator](../glossary.md#coordinator) |
 | Some discussions are not for everyone | A **Private** or **Secret** circle; see [Who sees what](#who-sees-what) |
 | A piece of work has an end | A board, not a circle; see [Run a project with a board](project-board.md) |
@@ -38,7 +38,7 @@ Take a 30-person organisation that builds a mobile app. It maps itself with thre
 
 Gold dots are Coordinator roles, white dots are Peer roles, and dashed borders mark Secret circles.
 
-Your organisation may work differently, as a pyramid, self-managing teams or sociocracy-style circles: [Organisation structures and hierarchies](organisation-types.md) gives a layout for each one.
+If your organisation works as a pyramid, as self-managing teams or as sociocracy-style circles, [Organisation structures and hierarchies](organisation-types.md) gives a starter kit for each.
 
 ## Rules of thumb
 
@@ -64,7 +64,7 @@ In the scenario, the organisation stays **Private** and **HR** is **Secret**, so
 
 ## Who can change what
 
-Each circle has a [governance](../glossary.md#governance) mode, set in the circle form and changed later with **Governance** in the same menu:
+Each circle has a [governance](../glossary.md#governance) mode. You set it in the circle form and change it later with **Governance** in the same menu:
 
 - **Coordinated**, the default: only Coordinator roles can edit the circle.
 - **Agile**: every role in the circle can edit it.
@@ -101,6 +101,6 @@ A circle with no Coordinator role is handled by the Coordinators of its parent c
 - **Step 5**: set the visibility of sensitive circles, such as **Secret** for HR.
 - **Step 6**: ask each role holder to write the **Purpose** and **Accountabilities** of their role.
 
-The layout keeps changing through tensions of type **Governance**; see [governance tensions](../tension.md#governance-tensions).
+You keep changing the layout through tensions of type **Governance**; see [governance tensions](../tension.md#governance-tensions).
 
 [Map your organisation on fractale.co](https://fractale.co/signup){:target="_blank"}

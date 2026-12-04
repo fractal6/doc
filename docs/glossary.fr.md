@@ -5,7 +5,7 @@ description: Glossaire de l'auto-organisation de Fractale. Définitions simples 
 
 # Glossaire de l'auto-organisation : cercles, rôles, tensions
 
-Ce glossaire de l'auto-organisation donne une définition simple de chaque terme de Fractale, avec un lien vers la page qui le détaille.
+Retrouvez chaque terme de Fractale dans ce glossaire de l'auto-organisation : une définition simple, et un lien vers la page qui le détaille.
 
 ### Cercle { #circle }
 
@@ -41,7 +41,7 @@ Une personne qui tient au moins un rôle dans l'organisation. Ses droits viennen
 
 ### Pair { #peer }
 
-Un rôle qui a l'autorité de base dans son cercle : créer des tensions et des commentaires, et modifier ses propres tensions ou celles qui lui sont assignées. Voir [Pair](circle.md#peer).
+Un rôle qui a l'autorité pour participer à son cercle : créer des tensions et des commentaires, et modifier ses propres tensions ou celles qui lui sont assignées. Voir [Pair](circle.md#peer).
 
 ### Propriétaire { #owner }
 

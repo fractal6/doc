@@ -1,6 +1,6 @@
 ---
 title: "Tensions: discussions, tasks and governance"
-description: "How tensions work in Fractale: types, Markdown, @mentions, 0x references, labels, assignees, subscriptions, search, export and governance."
+description: "Discuss, track tasks and run governance in Fractale tensions: types, Markdown, @mentions, labels, assignees, subscriptions, search and export."
 ---
 
 <style>
@@ -13,13 +13,13 @@ pr { color: #375a7f }
 
 # Tensions: discussions, tasks and governance
 
-A discussion thread sent to a [circle](glossary.md#circle) or a [role](glossary.md#role), called a [tension](glossary.md#tension), is the single building block Fractale uses for tasks, issues, questions, announcements – and even the [mandates](glossary.md#mandate) of circles and roles.
+A discussion thread sent to a [circle](glossary.md#circle) or a [role](glossary.md#role), called a [tension](glossary.md#tension), carries your tasks, issues, questions and announcements, and the [mandates](glossary.md#mandate) of circles and roles too.
 
 --8<-- "tension-life.html"
 “Something is blocking me, so I open a tension and send it to the circle in charge. Two colleagues reply, we agree on a fix, and the tension is closed.”
 { .f6a-story }
 
-In plain terms, a tension is the gap between where you are and where you want to be. To open one, click the **+** button on the **Overview** map, click **+ Tension** in the **Tensions** tab, or open any circle or role and send a tension directly to it. You can also open a tension by sending an email directly to a circle or role – see [Open a tension by email](notifications.md#email-to-circle). To save time on recurring topics, [Coordinators](circle.md#coordinator) can pre-fill the form with reusable **Tension templates** in **Settings** → **Tension templates** (with an optional recursive setting to share them with sub-circles).
+A tension is the gap between where you are and where you want to be. To open one, click the **+** button on the **Overview** map, click **+ Tension** in the **Tensions** tab, or open any circle or role and send it a tension. You can also open a tension by sending an email to a circle or role – see [Open a tension by email](notifications.md#email-to-circle). To save time on recurring topics, [Coordinators](circle.md#coordinator) can pre-fill the form with reusable **Tension templates** in **Settings** → **Tension templates** (with an optional recursive setting to share them with sub-circles).
 
 ## The five types { #types }
 
@@ -39,10 +39,10 @@ The author, assignees or [Coordinators](circle.md#coordinator) can change a tens
 
 Tension descriptions and comments support Markdown. Switch between the **Write** and **Preview** tabs as you compose, or use the formatting toolbar for headings, bold, italic, strikethrough, quotes, links, lists, checklists, **Collapsible section**, user mentions, tension references and Markdown help.
 
-- **Checklists**: write `- [ ]` and `- [x]` items; the author can tick or untick boxes directly while reading, without opening the editor.
+- **Checklists**: write `- [ ]` and `- [x]` items; the author can tick or untick boxes while reading, without opening the editor.
 - **Files and images**: click **Attach** to upload files, or paste an image straight into the editor.
 
-Smart shortcuts open inline pickers and turn references into clickable links:
+Shortcuts open inline pickers and turn references into clickable links:
 
 | Type | What it does |
 |---|---|
@@ -51,13 +51,13 @@ Smart shortcuts open inline pickers and turn references into clickable links:
 | `:word` | Opens an emoji picker |
 | `https://...` | Turns URLs into clickable links (external links open in a new tab) |
 
-In comments, you can react with emojis or open the **...** menu to **Copy text**, **Copy link**, **Edit** or **Delete** a comment (**Ctrl**+double-click your own comment to edit it in place). You can also reply directly by email from any notification – see [Notifications and email](notifications.md).
+In comments, you can react with emojis or open the **...** menu to **Copy text**, **Copy link**, **Edit** or **Delete** a comment (**Ctrl**+double-click your own comment to edit it in place). You can also reply by email from any notification – see [Notifications and email](notifications.md).
 
 ### Link attributes and HTML tags { #formatting-extras }
 
-You can attach attributes to a Markdown link by adding braces right after it: `[label](url){target="_blank" title="..."}`. Supported attributes are `target`, `title` and `class`. External links already open in a new tab by default, so `target="_blank"` is mainly useful for internal links.
+You can attach attributes to a Markdown link by adding braces right after it: `[label](url){target="_blank" title="..."}`. Supported attributes are `target`, `title` and `class`. External links open in a new tab by default, so you need `target="_blank"` for internal links only.
 
-A small set of HTML tags is also supported: `<details>` and `<summary>` (collapsible sections), `<u>` (underline), `<span>`, `<div>`, `<a href="...">` and `<i class="...">`. For example:
+You can also use these HTML tags: `<details>` and `<summary>` (collapsible sections), `<u>` (underline), `<span>`, `<div>`, `<a href="...">` and `<i class="...">`. For example:
 
 ```markdown
 <details>
@@ -87,13 +87,13 @@ Being assigned to a tension:
 
 ### Subscriptions { #subscriptions }
 
-You are automatically subscribed to a tension when you create, comment on, close or reopen it. Click **Subscribe** or **Unsubscribe** at any time in the **Notifications** box on the right, or click **unsubscribe** at the bottom of a notification email.
+Fractale subscribes you to a tension when you create, comment on, close or reopen it. Click **Subscribe** or **Unsubscribe** at any time in the **Notifications** box on the right, or click **unsubscribe** at the bottom of a notification email.
 
 Notifications tied to a role – as lead link, assignee or Coordinator – follow that role rather than your subscription. See [Notifications and email](notifications.md) for how to tune them.
 
 ### Status, pinning, moving and projects { #lifecycle }
 
-- **Close / Reopen**: the author, assignees and Coordinators can **Close** a tension once resolved and **Reopen** it later if needed. Closed tensions are hidden by default, but remain searchable and visible with the **Status** filter.
+- **Close / Reopen**: the author, assignees and Coordinators can **Close** a tension once resolved and **Reopen** it later. Closed tensions are hidden by default, but remain searchable and visible with the **Status** filter.
 - **Pin / Unpin**: Coordinators can **Pin** key tensions to keep them at the top of the circle's list, and **Unpin** them later.
 - **Move**: open **Move** in the right-hand pane to transfer a tension to another circle or role.
 - **Projects**: use the **Projects** box in the right-hand pane to add the tension as a card on one or more kanban boards. See [Projects and kanban boards](projects.md).
@@ -113,11 +113,11 @@ The search bar looks through tension titles, opening messages and labels.
 - **Unquoted words** match tensions containing *any* of the words you typed.
 - **Quoted text** (`"..."` or `'...'`) requires *all* of the words inside the quotes to appear in the same tension.
 
-Quotes are especially useful for email addresses or multi-word phrases: searching `"name@example.com"` only returns tensions that contain that full address, whereas unquoted `name@example.com` also matches tensions mentioning `name` or `example.com` on their own. You can combine both in one query, such as `"name@example.com" invoice`.
+Use quotes for email addresses or multi-word phrases: searching `"name@example.com"` only returns tensions that contain that full address, whereas unquoted `name@example.com` also matches tensions mentioning `name` or `example.com` on their own. You can combine both in one query, such as `"name@example.com" invoice`.
 
 ### Exporting tensions { #export }
 
-On desktop, click the export icon next to **+ Tension** in the **Tensions** tab to download the currently filtered tensions as an Excel spreadsheet (`.xlsx`).
+On desktop, click the export icon next to **+ Tension** in the **Tensions** tab to download the filtered tensions as an Excel spreadsheet (`.xlsx`).
 
 The file includes all matching tensions across every page (up to 10,000 rows), with ID, title, receiver, status, type, creation date, author, labels, assignees, projects, comment count and opening message – plus published mandate columns whenever governance tensions are included.
 
@@ -127,7 +127,7 @@ The file includes all matching tensions across every page (up to 10,000 rows), w
 “I edit a role's mandate in its governance tension to propose a change. We check the diff together, a coordinator clicks Publish, and the role updates on the map.”
 { .f6a-story }
 
-Every circle and every role in Fractale is backed by its own **Governance** tension: its mandate, revisions, discussions and history all live together in one thread.
+Each circle and each role in Fractale has its own **Governance** tension: one thread holds its mandate, revisions, discussions and history.
 
 Open one from the **Overview** map (circle or role menu **...** → **Edit** or **Revisions**), or from the **Tensions** tab (**Type** → **Governance**, or **More filters** → **Roles** / **Circles**).
 
@@ -137,14 +137,14 @@ Alongside **Conversation**, a governance tension carries extra tabs:
 - **Revisions**: the history of every edit, with side-by-side diffs.
 - **Contracts**: shown when a change needs agreement from two sides (see below).
 
-Circles and roles created directly by a Coordinator are published right away and their governance tension closes automatically; you can reopen or revise it at any time.
+When a Coordinator creates a circle or a role, Fractale publishes it right away and closes its governance tension; you can reopen or revise it at any time.
 
 - **Propose a change**: any member can edit **Document** to save an unpublished revision, discuss it in **Conversation** and compare diffs in **Revisions**.
 - **Publish it**: a Coordinator (or an assignee or Owner) clicks **Publish** to apply the revision live.
 
 ### Contracts: when two sides must agree { #contracts }
 
-When an action requires consent from two sides, Fractale opens a **[contract](glossary.md#contract)** on the tension rather than applying the change unilaterally:
+When an action requires consent from two sides, Fractale opens a **[contract](glossary.md#contract)** on the tension and applies the change once both agree:
 
 - Inviting someone to the organisation or to a role (Coordinator and invitee – see [Invitations and membership](invitations.md)).
 - Requesting to join an organisation (applicant and Coordinator).

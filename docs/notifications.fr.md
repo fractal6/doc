@@ -65,7 +65,7 @@ Ce qui n'est pas listé ne donne pas de notification. Par exemple, un coordinate
 
 ## Les emails de notification
 
-Répondez à un email de notification et votre réponse est publiée en commentaire sur la tension, sous votre nom. Envoyez-la depuis l'adresse de votre compte ; les pièces jointes sont ajoutées au commentaire.
+Répondez à un email de notification et Fractale publie votre réponse en commentaire sur la tension, sous votre nom. Envoyez-la depuis l'adresse de votre compte ; les pièces jointes sont ajoutées au commentaire.
 
 Les emails sont rédigés en anglais. Chacun se termine par des liens :
 
@@ -86,7 +86,7 @@ Vous pouvez ouvrir une nouvelle tension **Opérationnel** dans n'importe quel ce
 | Sous-cercle | `fractale.co/o/my-org/design` | `my-org/design@fractale.co` |
 | Rôle dans un sous-cercle | `fractale.co/o/my-org/design/ux` | `my-org/design/ux@fractale.co` |
 
-Fractale crée une tension **Opérationnel** ouverte dans ce cercle ou ce rôle, avec l'objet de l'email comme titre, le corps comme message d'ouverture, et les pièces jointes (images intégrées comprises) jointes à ce message. Vous êtes automatiquement abonné et les notifications de création habituelles s'appliquent.
+Fractale crée une tension **Opérationnel** ouverte dans ce cercle ou ce rôle, avec l'objet de l'email comme titre, le corps comme message d'ouverture, et les pièces jointes (images intégrées comprises) jointes à ce message. Fractale vous y abonne, et les notifications de création habituelles s'appliquent.
 
 ## Recevoir moins de notifications
 

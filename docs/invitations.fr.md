@@ -23,7 +23,7 @@ Invitez des membres dans votre organisation par nom d'utilisateur ou adresse ema
 3. Écrivez si vous le souhaitez un message d'invitation.
 4. Cliquez sur **Inviter**.
 
-La personne est notifiée, et reçoit un email si ses emails sont activés, avec un lien pour accepter ou décliner. Une personne sans compte s'inscrit depuis ce lien avec cette adresse email, et trouve l'invitation qui l'attend.
+Fractale notifie la personne, et lui envoie un email si ses emails sont activés, avec un lien pour accepter ou décliner. Une personne sans compte s'inscrit depuis ce lien avec cette adresse email, et trouve l'invitation qui l'attend.
 
 Voir aussi [Inviter un membre](_shorts/help.md#inviter-un-membre) dans l'Aide rapide.
 
@@ -32,11 +32,11 @@ Voir aussi [Inviter un membre](_shorts/help.md#inviter-un-membre) dans l'Aide ra
 - **En créant un rôle** : dans le formulaire du rôle, cliquez sur **+ Inviter une personne sur ce rôle**.
 - **Sur un rôle existant sans référent** : ouvrez le menu du rôle (**...**), cliquez sur **Référent**, remplissez **Invitez une personne à jouer ce rôle (ou reliez-vous vous-même)**, puis cliquez sur **Inviter**. Si vous vous choisissez vous-même, le bouton devient **Lier** et vous prenez le rôle aussitôt.
 
-La personne peut être un nom d'utilisateur ou une adresse email, dans l'organisation ou non.
+Saisissez un nom d'utilisateur ou une adresse email ; la personne peut faire partie de l'organisation ou non.
 
 ## Invitations en attente
 
-Une invitation reste en attente jusqu'à ce qu'on y réponde :
+Une invitation reste en attente jusqu'à la réponse de la personne invitée :
 
 - **La personne invitée** l'ouvre depuis la notification, l'email, ou le bouton **Invitation en attente** dans l'en-tête de l'organisation, puis clique sur **Accepter** ou **Décliner**.
 - **L'expéditeur et les coordinateurs** trouvent les personnes en attente dans la section **En attente** de l'onglet **Membres**, avec **Voir le contrat**. Sur la page de l'invitation, **Annuler l’invitation** la retire.
@@ -63,7 +63,7 @@ Voir aussi [Paramètres de l'organisation](settings.md) pour les autres options 
 ## Quitter un rôle ou l'organisation
 
 - **Quitter un rôle** : cliquez sur le bouton du rôle dans l'en-tête de l'organisation, ou ouvrez le menu du rôle (**...**) sur la carte, puis cliquez sur **Quitter ce rôle**. Voir [Quitter un rôle](_shorts/help.md#quitter-un-role).
-- **Quitter l'organisation** : quittez d'abord tous vos rôles. En tant qu'invité, cliquez sur votre bouton **Invité** dans l'en-tête de l'organisation, puis sur **Quitter cette organisation**. Vos assignations sur les tensions de l'organisation sont retirées.
+- **Quitter l'organisation** : quittez d'abord tous vos rôles. En tant qu'invité, cliquez sur votre bouton **Invité** dans l'en-tête de l'organisation, puis sur **Quitter cette organisation**. Fractale retire vos assignations sur les tensions de l'organisation.
 - **Propriétaires** : une organisation garde au moins un propriétaire, donc le dernier propriétaire ne peut pas partir.
 
 Un coordinateur peut aussi retirer quelqu'un : **Détacher** libère un rôle de son référent, et **Retirer l’utilisateur** retire un invité de l'organisation.

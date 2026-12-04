@@ -5,7 +5,7 @@ description: Self-organisation glossary for Fractale. Plain definitions of tensi
 
 # Self-organisation glossary: circles, roles, tensions
 
-This self-organisation glossary gives a plain definition of each Fractale term, with a link to the page that covers it.
+Look up each Fractale term in this self-organisation glossary: a plain definition, and a link to the page that covers it.
 
 ### Circle { #circle }
 
@@ -49,7 +49,7 @@ A person with Coordinator rights in every circle of the organisation, whatever t
 
 ### Peer { #peer }
 
-A role with the basic authority in its circle: create tensions and comments, and edit its own or assigned tensions. See [Peer](circle.md#peer).
+A role with the authority to take part in its circle: create tensions and comments, and edit its own or assigned tensions. See [Peer](circle.md#peer).
 
 ### Role { #role }
 

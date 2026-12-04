@@ -1,11 +1,11 @@
 ---
-title: "Que puis-je faire ? Droits par objectif et par statut"
+title: "Ce que vous pouvez faire dans Fractale : objectif et statut"
 description: Que puis-je faire dans une organisation Fractale ? Par où commencer selon votre objectif, et les droits d'un visiteur, invité, membre ou coordinateur.
 ---
 
-# Que puis-je faire ?
+# Ce que vous pouvez faire dans une organisation
 
-Cela dépend de votre objectif et de votre statut dans l'organisation.
+Trouvez par où commencer selon votre objectif, puis vérifiez ce que votre statut dans l'organisation vous permet.
 
 ## Par objectif
 

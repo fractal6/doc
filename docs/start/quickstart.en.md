@@ -5,7 +5,7 @@ description: Create your organisation in five minutes. Sign up, open your first 
 
 # Quick start: create your organisation in five minutes
 
-Four steps to start working, then three more to take when you need them.
+You start working in four steps, and take three more when you need them.
 
 ## 1. Sign up
 
@@ -19,9 +19,9 @@ You are now its [Owner](../glossary.md#owner), with every right. See [Create org
 
 ## 3. Open a first tension
 
-A [tension](../glossary.md#tension) is a discussion thread for a task, an issue or a question. In the **Overview** tab, click the **+** button (**New...**) on the map, stay on the **Tension** tab, write a title and a message, then click **Submit tension**. It goes to the focused circle, which is your organisation itself for now.
+A [tension](../glossary.md#tension) is a discussion thread for a task, an issue or a question. In the **Overview** tab, click the **+** button (**New...**) on the map, write a title and a message, then click **Submit tension**. It goes to the focused circle, which is your organisation itself for now.
 
-See [Create tension](../_shorts/help.md#create-tension) and [Tensions](../tension.md).
+See [Tensions](../tension.md).
 
 ## 4. Put it on a board
 
@@ -31,10 +31,7 @@ On the board, click **Add tensions to project** and pick your tension: it lands 
 
 See [Run a project with a board](../guides/project-board.md).
 
-!!! tip
-    When the focused circle is empty, the map also shows shortcuts: **Create tension**, **Create project**, **Add sub-circle** and **Add role**.
-
-!!! success "You can stop here"
+!!! success "Specify your need"
     Tensions and a board are enough to work, alone or in a small team. The next steps bring in people and structure: take them when you need them.
 
 ## 5. Invite someone
@@ -45,7 +42,10 @@ See [Run a project with a board](../guides/project-board.md).
 
 In the **Members** tab, click **Invite people**, or use the same button on the map. Enter a username or an email address, then click **Invite**. Once they accept, they are a [Guest](../glossary.md#guest), and a [Member](../glossary.md#member) once they hold a role.
 
-See [Invite member](../_shorts/help.md#invite-member) and [Invitations and membership](../invitations.md).
+!!! tip "Start with Guests, add roles when you are ready"
+    Guests can work with you as soon as they accept: they comment on tensions, open new ones, and edit a board once you add them to its **Collaborators**. Give them roles when you are ready to distribute or formalise [authority](../circle.md#authority).
+
+See [Invitations and membership](../invitations.md).
 
 ## 6. Add a role
 
@@ -57,7 +57,7 @@ See [Create role](../_shorts/help.md#create-role).
 
 ## 7. Add a circle
 
-A [circle](../glossary.md#circle) is a team or an area of work, with its own tensions, boards and roles. In the **Overview** tab, click **+**, open the **Circle** tab, fill in the form, then click **Create circle**. It is created inside the focused circle.
+A [circle](../glossary.md#circle) is a team or an area of work, with its own tensions, boards and roles. In the **Overview** tab, click **+**, open the **Circle** tab, fill in the form, then click **Create circle**. It goes inside the focused circle.
 
 Each circle adds a level to find your way through, so add one when you need it: see [Do you need circles yet?](../guides/organisation-layout.md#when-to-add-circles)
 
@@ -65,5 +65,5 @@ See [Create circle](../_shorts/help.md#create-circle).
 
 ## Next
 
-- [What can I do?](what-can-i-do.md): who can do what, by goal and by status.
+- [Who can do what](what-can-i-do.md): where to start for your goal, and your rights by status.
 - [Guides](../guides/index.md): layouts and recipes, from solo use to whole organisations.

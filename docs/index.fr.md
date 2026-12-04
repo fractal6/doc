@@ -7,7 +7,7 @@ hide:
 
 # Fractale, une plateforme d'auto-organisation
 
-Chaque équipe est un organisme vivant avec sa propre culture et son propre rythme – aucun modèle rigide ne convient à tous. **Fractale** ([fractale.co](https://fractale.co){:target="_blank"}) réunit discussions ([tensions](tension.md)), [tableaux kanban](projects.md) et carte vivante de [cercles et rôles](circle.md), pour que chacun voie qui fait quoi et agisse en autonomie. Commencez par un fil et un tableau, et laissez votre structure évoluer avec vous.
+**Fractale** ([fractale.co](https://fractale.co){:target="_blank"}) réunit discussions ([tensions](tension.md)), [tableaux kanban](projects.md) et carte vivante de [cercles et rôles](circle.md), pour que chacun voie qui fait quoi et agisse en autonomie. Votre équipe est un organisme vivant, avec sa culture et son rythme. Vous construisez la structure qui lui convient et la faites évoluer à mesure qu'elle grandit.
 
 [Démarrage rapide (5 min)](start/quickstart.md){ .md-button .md-button--primary }
 [Comment ça marche](start/how-it-works.md){ .md-button }
@@ -27,15 +27,6 @@ Chaque équipe est un organisme vivant avec sa propre culture et son propre ryth
 
     Ouvrez une tension : un fil pour en discuter, l'assigner et la fermer.
 
--   __[Comment gérer un projet ?](guides/project-board.md)__
-
-    /// html | div.f6n-img
-        markdown: html
-    --8<-- "q-project.html"
-    ///
-
-    Posez le travail sur un tableau et déplacez les cartes à mesure qu'il avance.
-
 -   __[Comment organiser mes propres idées ?](guides/solo.md)__
 
     /// html | div.f6n-img
@@ -44,6 +35,15 @@ Chaque équipe est un organisme vivant avec sa propre culture et son propre ryth
     ///
 
     Un espace privé avec un tableau et une boîte à idées.
+
+-   __[Comment gérer un projet ?](guides/project-board.md)__
+
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "q-project.html"
+    ///
+
+    Posez le travail sur un tableau et déplacez les cartes à mesure qu'il avance.
 
 -   __[Quelle structure pour mon organisation ?](guides/organisation-layout.md)__
 
@@ -61,7 +61,7 @@ Chaque équipe est un organisme vivant avec sa propre culture et son propre ryth
     --8<-- "q-types.html"
     ///
 
-    Huit structures d'organisation, de l'équipe à plat à la sociocratie, chacune expliquée et mise en carte, avec ses réglages à reprendre.
+    Huit structures d'organisation, de l'équipe à plat à l'holacratie : le problème résolu, le coût, et un kit de départ à reprendre.
 
 -   __[J'ai été invité : que puis-je faire ?](start/what-can-i-do.md)__
 

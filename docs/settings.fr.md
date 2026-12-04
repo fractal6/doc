@@ -5,7 +5,7 @@ description: "Configurez votre organisation Fractale : avatar, options d'accès 
 
 # Paramètres de l'organisation et personnalisation
 
-L'onglet **Paramètres** d'un [cercle](glossary.md#circle) regroupe les options de l'organisation, le vocabulaire personnalisé, ainsi que les étiquettes et modèles disponibles dans ce cercle.
+Dans l'onglet **Paramètres** d'un [cercle](glossary.md#circle), vous réglez les options de l'organisation et le vocabulaire personnalisé, et vous gérez les étiquettes et modèles disponibles dans ce cercle.
 
 Toute personne connectée peut ouvrir **Paramètres** sur un cercle pour consulter sa configuration ; modifier les réglages demande les droits suivants :
 
@@ -17,9 +17,9 @@ Toute personne connectée peut ouvrir **Paramètres** sur un cercle pour consult
 
 ## Organisation { #organisation }
 
-La section **Organisation** (**Paramètres de l’organisation**) contrôle les réglages qui s'appliquent à toute l'organisation.
+La section **Organisation** (**Paramètres de l’organisation**) réunit les réglages qui s'appliquent à toute l'organisation.
 
-- **Modifier l'organisation ou le cercle courant** : l'encart en haut propose les liens **Editer l’organisation (cercle racine)** – et **Editer le cercle courant** lorsque vous êtes sur un sous-cercle. Chaque lien ouvre la [tension de gouvernance](tension.md#governance-tensions) où se modifient le nom, la description, le [mandat](glossary.md#mandate), la visibilité et le mode de gouvernance du cercle.
+- **Modifier l'organisation ou le cercle courant** : l'encart en haut propose les liens **Editer l’organisation (cercle racine)** – et **Editer le cercle courant** lorsque vous êtes sur un sous-cercle. Chaque lien ouvre la [tension de gouvernance](tension.md#governance-tensions) où vous modifiez le nom, la description, le [mandat](glossary.md#mandate), la visibilité et le mode de gouvernance du cercle.
 - **Avatar** : cliquez sur **Modifier l'avatar** pour téléverser une image pour l'organisation, ou sur **Supprimer** pour revenir à ses initiales.
 
 Quatre options contrôlent l'adhésion, les [tensions](glossary.md#tension) et l'épinglage dans l'organisation :
@@ -38,13 +38,13 @@ Dans le bloc **Terminologie** en bas des **Paramètres de l’organisation**, un
 - **Tension** – par exemple *Ticket*, *Tâche*, *Proposition* ou *Sujet*.
 - **Mandat** – par exemple *Charte*, *Readme*, *Constitution* ou *Règlement*.
 
-La terminologie personnalisée aide les équipes qui n'utilisent pas le vocabulaire de l'[Holacratie](glossary.md#holacracy) à adopter Fractale avec des mots familiers, sans rien changer au fonctionnement. Le terme choisi pour **Tension** est aussi repris dans les exports tableur des tensions.
+Avec la terminologie personnalisée, une équipe qui n'utilise pas le vocabulaire de l'[Holacratie](glossary.md#holacracy) travaille dans Fractale avec les mots qu'elle connaît ; les fonctionnalités restent les mêmes. Les exports tableur des tensions reprennent aussi le terme choisi pour **Tension**.
 
 Saisissez un terme de remplacement et cliquez sur **Enregistrer**, puis rechargez la page pour l'appliquer partout. Pour revenir au mot par défaut, videz le champ et cliquez sur **Enregistrer**.
 
 ## Étiquettes et modèles { #templates }
 
-Les quatre autres onglets de **Paramètres** gèrent les éléments réutilisables définis sur le cercle courant. Chaque onglet affiche aussi les éléments hérités des cercles parents et ceux définis dans les sous-cercles pour voir où ils se trouvent.
+Dans les quatre autres onglets de **Paramètres**, vous gérez les étiquettes et modèles définis sur le cercle courant. Chaque onglet affiche aussi les éléments hérités des cercles parents et ceux définis dans les sous-cercles, pour que les coordinateurs voient où ils se trouvent.
 
 | Onglet | Ce qu'il définit | Héritage dans les sous-cercles | Référence |
 |---|---|---|---|

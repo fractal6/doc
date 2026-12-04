@@ -1,6 +1,6 @@
 ---
 title: Projects and kanban boards
-description: "Projects and kanban boards in Fractale: columns, cards made of tensions or drafts, templates, collaborators, edit permissions and closing a project."
+description: "Follow a circle's work on projects and kanban boards in Fractale: columns, cards made of tensions or drafts, templates, collaborators and permissions."
 ---
 
 # Projects and kanban boards
@@ -42,7 +42,7 @@ Drag a card to move it. Click a card to select it, **Ctrl**+click (**Cmd**+click
 
 In the project form, the **Column layout** menu starts on **Simple Kanban**: **Todo**, **In Progress** and **Done**. It also lists the project templates available in the circle and **Create a new project template**.
 
-Project templates are managed in the **Settings** tab, under **Project templates**. A template defined in a circle with the recursive option on is also available in its sub-circles. Creating and editing templates needs Coordinator rights on that circle.
+Manage project templates in the **Settings** tab, under **Project templates**. A template defined in a circle with the recursive option on is also available in its sub-circles. Creating and editing templates needs Coordinator rights on that circle.
 
 ## Who can edit a board
 

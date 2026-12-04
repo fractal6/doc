@@ -9,7 +9,7 @@ description: Import your circles, roles, mandates and policies from a HolaSpirit
 --8<-- "g-import.html"
 </div>
 
-Bring an existing HolaSpirit structure into Fractale in one step by uploading its spreadsheet export: your [circles](../glossary.md#circle), [roles](../glossary.md#role), [mandates](../glossary.md#mandate) and policies are recreated automatically.
+Upload the spreadsheet export of your HolaSpirit organisation, and Fractale recreates your [circles](../glossary.md#circle), [roles](../glossary.md#role), [mandates](../glossary.md#mandate) and policies in one import.
 
 ## Before you start { #before-you-start }
 
@@ -47,7 +47,7 @@ What is **not** imported:
 
 ## Using another tool { #other-formats }
 
-Moving from another platform or a custom file? Open the **Import an organisation** menu on the creation page and click **I have another format**. This opens a pre-filled request to the Fractale team so we can help you bring your structure over.
+To move from another platform or a custom file, open the **Import an organisation** menu on the creation page and click **I have another format**. This opens a pre-filled request to the Fractale team so we can help you bring your structure over.
 
 ## Next steps after import { #next-steps }
 

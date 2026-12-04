@@ -1,11 +1,11 @@
 ---
-title: "What can I do? Rights by goal and by status"
+title: "What you can do in Fractale: by goal and by status"
 description: What can I do in a Fractale organisation? Find where to start for each goal, and what a visitor, guest, member, coordinator or owner is allowed to do.
 ---
 
-# What can I do?
+# What you can do in an organisation
 
-It depends on your goal and on your status in the organisation.
+Find where to start for your goal, then check what your status in the organisation allows.
 
 ## By goal
 

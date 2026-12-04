@@ -9,7 +9,7 @@ description: Use Fractale alone as a personal kanban and mind map for ideas and 
 --8<-- "g-solo.html"
 </div>
 
-Fractale works alone too, as a personal kanban and mind map for ideas and projects: a private organisation with one board as your to-do list and, when it grows, branches as your map.
+Use Fractale on your own as a personal kanban and mind map for ideas and projects: a private organisation with one board as your to-do list and, when it grows, branches as your map.
 
 --8<-- "mindmap.html"
 “I start with one board and fill it with cards. When it gets crowded, I add branches as circles, and each subject goes to its branch.”
@@ -32,11 +32,11 @@ A board, called a project, holds cards in columns. The board, **Personal kanban*
 
 ## The idea inbox
 
-A thought goes to the board first, as a one-line draft. When an idea is worth tracking, convert the draft into a discussion thread, called a [tension](../glossary.md#tension), and tag it with a label: `idea` for things to try, `someday` for things to keep. Keep your notes on it as comments and close it when it is done.
+Put a thought on the board first, as a one-line draft. When an idea is worth tracking, convert the draft into a discussion thread, called a [tension](../glossary.md#tension), and tag it with a label: `idea` for things to try, `someday` for things to keep. Keep your notes on it as comments and close it when it is done.
 
 ## When it grows: the mind map { #mind-map }
 
-When one board mixes clients, ideas and paperwork, add branches, each one a space called a [circle](../glossary.md#circle): **Clients**, **Ideas** and **Admin**. Then sub-branches, which are sub-circles: one per client, one per kind of idea. The organisation map becomes your mind map.
+When one board mixes clients, ideas and paperwork, add branches, each one a space called a [circle](../glossary.md#circle): **Clients**, **Ideas** and **Admin**. Then add sub-branches, which are sub-circles: one per client, one per kind of idea. The organisation map becomes your mind map.
 
 ```mermaid
 graph TD
@@ -79,11 +79,11 @@ Each mandate keeps its **Revisions**, and the **Activity** panel of the **Overvi
 - **Step 2**: in the **Projects** tab, click **New project** and name it **Personal kanban**. Keep the **Simple Kanban** layout, rename **Todo** to **Inbox** and **In Progress** to **Doing**, add **Exploring** after **Inbox** with **Add a column**, then click **Create**.
 - **Step 3**: in **Settings**, **Labels**, create `idea` and `someday`. See [Create and edit labels](../_shorts/help.md#create-and-edit-labels).
 - **Step 4**: capture each idea as a draft with the **+** button of the **Inbox** column; type a title and press **Enter**.
-- **Step 5**: regularly, sort the drafts: open the menu (**...**) of each draft and choose **Convert draft to tension** or **Delete draft**. Drag the rest across columns.
+- **Step 5**: at a regular rhythm, for example once a week, sort the drafts: open the menu (**...**) of each draft and choose **Convert draft to tension** or **Delete draft**. Drag the rest across columns.
 - **Step 6**: when the board gets crowded, add the three circles, then one sub-circle per active client, and write the **Purpose** of each; one line is enough. See [Create circle](../_shorts/help.md#create-circle).
 
 ## Later: invite a collaborator
 
-When a client or a partner joins in, invite them from the **Members** tab with **Invite people**. They join as a [Guest](../glossary.md#guest), a member with no role. To let them work on your board, add them to the project **Collaborators**, or tick **Allow guests to edit** in the **Project settings**. See [Invitations and membership](../invitations.md).
+When a client or a partner joins in, invite them from the **Members** tab with **Invite people**. They join as a [Guest](../glossary.md#guest), with no role. To let them work on your board, add them to the project **Collaborators**, or tick **Allow guests to edit** in the **Project settings**. See [Invitations and membership](../invitations.md).
 
 [Create your organisation on fractale.co](https://fractale.co/signup){:target="_blank"}

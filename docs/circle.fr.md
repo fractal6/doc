@@ -1,6 +1,6 @@
 ---
 title: Cercles, rôles et permissions
-description: "Cercles, rôles et permissions dans Fractale : visibilité, mandats, rôles ouverts, modèles, pairs, coordinateurs, gouvernance et archivage."
+description: "Les cercles, rôles et permissions de Fractale fixent qui voit quoi et qui modifie quoi : visibilité, mandats, pairs, coordinateurs, modes de gouvernance."
 ---
 
 # Cercles, rôles et permissions
@@ -37,7 +37,7 @@ Un rôle est décrit par son [mandat](glossary.md#mandate) : un nom et jusqu'à 
 
 ### Rôles ouverts { #open-roles }
 
-Un rôle sans [référent](glossary.md#lead-link) est un **Rôle ouvert**. Retrouvez les rôles ouverts dans l'onglet **Tensions** via **Type** → **Plus de filtres** → **Rôles ouverts**, ou directement sur la carte **Vue d’ensemble**.
+Un rôle sans [référent](glossary.md#lead-link) est un **Rôle ouvert**. Retrouvez les rôles ouverts dans l'onglet **Tensions** via **Type** → **Plus de filtres** → **Rôles ouverts**, ou sur la carte **Vue d’ensemble**.
 
 Pour pourvoir un rôle ouvert, un [coordinateur](#coordinator) (ou un [propriétaire](#owner)) ouvre son menu **...** et clique sur **Référent** pour inviter quelqu'un ou se lier directement.
 
@@ -45,7 +45,7 @@ Pour pourvoir un rôle ouvert, un [coordinateur](#coordinator) (ou un [propriét
 
 Les [coordinateurs](#coordinator) et les [propriétaires](#owner) peuvent définir des rôles réutilisables dans **Paramètres** → **Modèles de Rôles** (nom, couleur, courte description, autorité et mandat).
 
-Les modèles définis dans un cercle sont automatiquement disponibles dans ce cercle et tous ses sous-cercles lors de la création d'un nouveau rôle. Voir [Paramètres de l'organisation](settings.md#templates).
+Les modèles définis dans un cercle sont disponibles dans ce cercle et tous ses sous-cercles quand vous créez un rôle. Voir [Paramètres de l'organisation](settings.md#templates).
 
 ## Adhésion
 
@@ -101,7 +101,7 @@ Ce que chacun peut faire dans un cercle, dans le mode par défaut **Coordinated*
 
 [^guest]: Quand le paramètre d'organisation **Les invités peuvent créer des tensions** est activé, ce qui est le cas par défaut.
 
-Voir [Que puis-je faire ?](start/what-can-i-do.md) pour les mêmes droits à l'échelle de toute l'organisation.
+Voir [Qui peut faire quoi](start/what-can-i-do.md) pour les mêmes droits à l'échelle de toute l'organisation.
 
 ## Portée de l'autorité
 
@@ -117,7 +117,7 @@ Chaque cercle a un mode de gouvernance, choisi à la création et modifiable ens
 
 ## Archivage { #archiving }
 
-Les cercles, les rôles et les organisations sont archivés plutôt que supprimés ; chaque changement d'état est enregistré sur la [tension de gouvernance](tension.md#governance-tensions) du cercle ou du rôle.
+Vous archivez les cercles, les rôles et les organisations au lieu de les supprimer ; Fractale enregistre chaque changement d'état sur la [tension de gouvernance](tension.md#governance-tensions) du cercle ou du rôle.
 
 - **Rôles et cercles** : ouvrez le menu **...** sur la carte **Vue d’ensemble** (ou cliquez sur **Document** dans la tension de gouvernance) et choisissez **Archiver** ou **Désarchiver**. Archiver un cercle archive aussi ses sous-cercles et ses rôles (et détache leurs référents), ce qui demande les droits de coordinateur sur le cercle et sur chaque sous-cercle actif qu'il contient, ou d'être propriétaire. Par défaut, une case à cocher permet aussi de fermer toutes les tensions ouvertes rattachées au cercle ou au rôle archivé (et à ses sous-cercles). Les éléments archivés restent accessibles via **Tensions** → **Type** → **Plus de filtres** (**Rôles archivés** / **Cercles archivés**) et peuvent être désarchivés plus tard, tant que leur cercle parent est actif.
 - **Organisations** : archiver l'organisation racine la masque des listes actives et d'**Explorer** sans supprimer ni archiver ses cercles internes, ses rôles, ses référents ou ses tensions. Elle apparaît dans l'onglet **Archivé** de votre profil et peut être désarchivée à tout moment.

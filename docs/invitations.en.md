@@ -23,7 +23,7 @@ Invite members to your organisation by username or email address: the person acc
 3. Optionally write an invitation message.
 4. Click **Invite**.
 
-The person is notified, and emailed if their emails are on, with a link to accept or decline. Someone without an account signs up from that link with that email address, and finds the invitation waiting.
+Fractale notifies the person, and emails them if their emails are on, with a link to accept or decline. Someone without an account signs up from that link with that email address, and finds the invitation waiting.
 
 See also [Invite member](_shorts/help.md#invite-member) in the Quick help.
 
@@ -32,11 +32,11 @@ See also [Invite member](_shorts/help.md#invite-member) in the Quick help.
 - **When creating a role**: in the role form, click **+ Invite someone to this role**.
 - **On an existing role without a lead link**: open the role menu (**...**), click **Lead link**, fill in **Invite someone to this role (or link yourself)**, then click **Invite**. If you pick yourself, the button reads **Link** and you take the role at once.
 
-The person can be a username or an email address, inside the organisation or not.
+Enter a username or an email address; the person can be inside the organisation or not.
 
 ## Pending invitations
 
-An invitation stays pending until it is answered:
+An invitation stays pending until the invitee answers:
 
 - **The invitee** opens it from the notification, the email, or the **Pending invitation** button in the organisation header, then clicks **Accept** or **Decline**.
 - **The sender and the Coordinators** find pending people in the **Pending** section of the **Members** tab, with **View the contract**. On the invitation page, **Cancel invitation** withdraws it.
@@ -63,7 +63,7 @@ See also [Organisation settings](settings.md) for the other organisation-wide sw
 ## Leave a role or the organisation
 
 - **Leave a role**: click the role button in the organisation header, or open the role menu (**...**) on the map, then click **Leave this role**. See [Leave role](_shorts/help.md#leave-role).
-- **Leave the organisation**: leave all your roles first. As a Guest, click your **Guest** button in the organisation header, then **Leave organisation**. Your assignments on the organisation's tensions are removed.
+- **Leave the organisation**: leave all your roles first. As a Guest, click your **Guest** button in the organisation header, then **Leave organisation**. Fractale removes your assignments on the organisation's tensions.
 - **Owners**: an organisation keeps at least one Owner, so the last Owner cannot leave.
 
 A Coordinator can also remove someone: **Unlink** frees a role from its lead link, and **Remove user** removes a Guest from the organisation.

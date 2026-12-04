@@ -45,7 +45,7 @@ Each guide takes a typical situation, shows its layout and gives the settings to
     --8<-- "g-types.html"
     ///
 
-    For companies, associations, cooperatives and open communities: eight organisation structures, from the flat team to sociocracy, each explained, with its map and settings.
+    For companies, associations, cooperatives and open communities: eight structures to mix and change, each with the problem it solves, its cost and a starter kit.
 
 -   __[Import an organisation](import.md)__
 
@@ -58,4 +58,4 @@ Each guide takes a typical situation, shows its layout and gives the settings to
 
 </div>
 
-New to Fractale? Start with [How it works](../start/how-it-works.md) and the [Quick start](../start/quickstart.md).
+If you are new to Fractale, start with [How it works](../start/how-it-works.md) and the [Quick start](../start/quickstart.md).

@@ -35,7 +35,7 @@ nav:
   - Get started:
     - How it works: start/how-it-works.md
     - Quick start: start/quickstart.md
-    - "What can I do?": start/what-can-i-do.md
+    - "Who can do what": start/what-can-i-do.md
   - Guides:
     - guides/index.md
     - Solo, ideas and projects: guides/solo.md
@@ -108,7 +108,7 @@ plugins:
             Get started: Démarrer
             How it works: Comment ça marche
             Quick start: Démarrage rapide
-            "What can I do?": "Que puis-je faire ?"
+            "Who can do what": "Qui peut faire quoi"
             Guides: Guides
             Solo, ideas and projects: Solo, idées et projets
             Run a project with a board: Piloter un projet avec un tableau

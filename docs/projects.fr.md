@@ -1,11 +1,11 @@
 ---
 title: Projets et tableaux kanban
-description: "Projets et tableaux kanban dans Fractale : colonnes, cartes faites de tensions ou de drafts, modèles, collaborateurs, droits de modification et clôture."
+description: "Suivez le travail d'un cercle avec les projets et tableaux kanban de Fractale : colonnes, cartes en tensions ou drafts, modèles, collaborateurs, droits."
 ---
 
 # Projets et tableaux kanban
 
-Les projets et les tableaux kanban permettent à un cercle de suivre son travail : un projet est un tableau de colonnes dont les cartes sont des [tensions](glossary.md#tension) ou des drafts.
+Avec les projets et les tableaux kanban, un cercle suit son travail : un projet est un tableau de colonnes dont les cartes sont des [tensions](glossary.md#tension) ou des drafts.
 
 --8<-- "board.html"
 « Je prends une carte dans À faire, je la glisse dans En cours, puis dans Terminé. La note rapide que j'avais laissée en draft devient une tension le jour où elle demande une discussion. »
@@ -42,7 +42,7 @@ Faites glisser une carte pour la déplacer. Cliquez sur une carte pour la sélec
 
 Dans le formulaire du projet, le menu **Colonnes** propose par défaut **Kanban simple** : **À faire**, **En cours** et **Terminé**. Il liste aussi les modèles de projet disponibles dans le cercle et **Créer un nouveau modèle de projet**.
 
-Les modèles de projet se gèrent dans l'onglet **Paramètres**, sous **Modèles de Projets**. Un modèle défini dans un cercle avec l'option **Récursif** activée est aussi disponible dans ses sous-cercles. Créer et modifier des modèles demande les droits de coordinateur sur ce cercle.
+Gérez les modèles de projet dans l'onglet **Paramètres**, sous **Modèles de Projets**. Un modèle défini dans un cercle avec l'option **Récursif** activée est aussi disponible dans ses sous-cercles. Créer et modifier des modèles demande les droits de coordinateur sur ce cercle.
 
 ## Qui peut modifier un tableau
 

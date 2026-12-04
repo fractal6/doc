@@ -45,7 +45,7 @@ Chaque guide part d'une situation type, montre comment l'organiser dans Fractale
     --8<-- "g-types.html"
     ///
 
-    Pour les entreprises, associations, coopératives et communautés ouvertes : huit structures d'organisation, de l'équipe à plat à la sociocratie, chacune expliquée, avec sa carte et ses réglages.
+    Pour les entreprises, associations, coopératives et communautés ouvertes : huit structures à mélanger et à faire évoluer, chacune avec le problème qu'elle résout, son coût et un kit de départ.
 
 -   __[Importer une organisation](import.md)__
 
@@ -58,4 +58,4 @@ Chaque guide part d'une situation type, montre comment l'organiser dans Fractale
 
 </div>
 
-Nouveau sur Fractale ? Commencez par [Comment ça marche](../start/how-it-works.md) et le [Démarrage rapide](../start/quickstart.md).
+Si vous découvrez Fractale, commencez par [Comment ça marche](../start/how-it-works.md) et le [Démarrage rapide](../start/quickstart.md).

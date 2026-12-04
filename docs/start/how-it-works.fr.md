@@ -1,6 +1,6 @@
 ---
 title: Tensions, tableaux et cercles expliqués
-description: "Tensions, tableaux et cercles expliqués simplement : par quoi commencer, comment une organisation Fractale est cartographiée, et un tour de l'application."
+description: "Tensions, tableaux et cercles en mots simples : par quoi commencer, comment cartographier votre organisation dans Fractale, et un tour de l'application."
 ---
 
 # Tensions, tableaux et cercles expliqués
@@ -36,14 +36,14 @@ Si vous venez d'autres outils :
 | Si vous connaissez | Dans Fractale |
 |---|---|
 | Un ticket, une issue ou un fil d'emails | Une tension |
-| Une équipe | Un cercle |
+| Une équipe, un groupe | Un cercle |
 | Une casquette que l'on porte | Un rôle |
 | Une fiche de poste | Un mandat |
 | Un responsable d'équipe | Un [coordinateur](../glossary.md#coordinator) |
 
 ## Les tensions
 
-Une tension, c'est l'écart entre là où vous êtes et là où vous voulez être. En pratique, c'est un fil adressé à un cercle ou à un rôle au sujet d'une tâche, d'un problème, d'une idée ou d'une question. Elle a un type (**Opérationnel**, **Gouvernance**, **Question / Aide**, **Alerte** ou **Annonce**), des commentaires, des étiquettes et des assignés. Elle est fermée une fois résolue.
+Une tension, c'est l'écart entre là où vous êtes et là où vous voulez être. En pratique, c'est un fil que vous adressez à un cercle ou à un rôle au sujet d'une tâche, d'un problème, d'une idée ou d'une question. Elle a un type prédéfini (**Opérationnel**, **Gouvernance**, **Question / Aide**, **Alerte** ou **Annonce**), des commentaires, des étiquettes et des assignés. Vous la fermez une fois résolue.
 
 --8<-- "tension-life.html"
 « Quelque chose me bloque : j'ouvre une tension et je l'adresse au cercle concerné. Deux collègues répondent, nous trouvons une solution, et la tension est fermée. »
@@ -65,7 +65,7 @@ Chaque organisation a cinq onglets :
 
 - **Transparence** : les membres voient qui fait quoi : [cercles, rôles et mandats](../circle.md), [tensions et journaux](../tension.md), selon leurs rôles.
 - **Décisions guidées par les tensions** : les membres soulèvent des tensions et en discutent ensemble jusqu'à leur résolution.
-- **Adaptation** : cercles, rôles et mandats changent [pas à pas](../_shorts/help.md) à mesure que l'organisation apprend.
+- **Adaptation** : les membres font évoluer cercles, rôles et mandats [pas à pas](../_shorts/help.md) à mesure que l'organisation apprend.
 
 ## D'où vient Fractale { #where-it-comes-from }
 
@@ -80,4 +80,4 @@ Fractale s'inspire de :
 - L'expérience de la vie réelle
 
 !!! tip "Pas besoin de connaître l'holacratie"
-    Ce sont des inspirations, pas des règles que Fractale suit. Commencez avec une première tension et un tableau ; le [Démarrage rapide](quickstart.md) prend cinq minutes.
+    Fractale emprunte des idées à ces sources sans en suivre les règles. Commencez avec une première tension et un tableau ; le [Démarrage rapide](quickstart.md) prend cinq minutes.

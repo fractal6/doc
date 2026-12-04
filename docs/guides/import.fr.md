@@ -9,7 +9,7 @@ description: Importez vos cercles, rôles, mandats et politiques depuis un table
 --8<-- "g-import.html"
 </div>
 
-Transférez une structure HolaSpirit existante dans Fractale en une étape à partir de son export tableur : vos [cercles](../glossary.md#circle), [rôles](../glossary.md#role), [mandats](../glossary.md#mandate) et politiques sont recréés automatiquement.
+Envoyez l'export tableur de votre organisation HolaSpirit, et Fractale recrée vos [cercles](../glossary.md#circle), [rôles](../glossary.md#role), [mandats](../glossary.md#mandate) et politiques en un seul import.
 
 ## Avant de commencer { #before-you-start }
 
@@ -47,10 +47,10 @@ Ce qui n'est **pas** importé :
 
 ## Vous utilisez un autre outil { #other-formats }
 
-Vous migrez depuis une autre plateforme ou un fichier personnalisé ? Ouvrez le menu **Importer une organisation** sur la page de création et cliquez sur **J’ai un autre format**. Une demande pré-remplie s'ouvre vers l'équipe Fractale afin de vous aider à importer vos données.
+Pour migrer depuis une autre plateforme ou un fichier personnalisé, ouvrez le menu **Importer une organisation** sur la page de création et cliquez sur **J’ai un autre format**. Une demande pré-remplie s'ouvre vers l'équipe Fractale afin de vous aider à importer vos données.
 
 ## Après l'import { #next-steps }
 
-1. **Vérifiez la carte** : parcourez vos cercles et mandats dans l'onglet **Vue d’ensemble** et ajustez la visibilité ou le mode de gouvernance d'un cercle si besoin. Voir [Cercles, rôles et permissions](../circle.md).
+1. **Vérifiez la carte** : parcourez vos cercles et mandats dans l'onglet **Vue d’ensemble** et ajustez la visibilité ou le mode de gouvernance d'un cercle. Voir [Cercles, rôles et permissions](../circle.md).
 2. **Invitez votre équipe** : invitez vos membres dans l'organisation et proposez-leur leurs rôles ouverts. Voir [Invitations et adhésion](../invitations.md).
 3. **Adaptez le vocabulaire (facultatif)** : si votre équipe préfère d'autres mots que *Tension* ou *Mandat*, renommez-les dans **Paramètres**. Voir [Terminologie](../settings.md#terminology).
