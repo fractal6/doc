@@ -45,23 +45,23 @@ hide:
 
     Posez le travail sur un tableau et déplacez les cartes à mesure qu'il avance.
 
--   __[Quelle structure pour mon organisation ?](guides/organisation-layout.md)__
+-   __[Comment concevoir mon organisation dans Fractale ?](guides/organisation-layout.md)__
 
     /// html | div.f6n-img
         markdown: html
     --8<-- "q-structure.html"
     ///
 
-    Quand ajouter un cercle, un rôle ou un tableau, et qui voit quoi.
+    Dessinez votre propre organigramme : quand utiliser un cercle, un rôle ou un tableau, et qui voit quoi.
 
--   __[Entreprise, association, coopérative : quel organigramme ?](guides/organisation-types.md)__
+-   __[De quels modèles d'organisation partir ?](guides/organisation-types.md)__
 
     /// html | div.f6n-img
         markdown: html
     --8<-- "q-types.html"
     ///
 
-    Huit structures d'organisation, de l'équipe à plat à l'holacratie : le problème résolu, le coût, et un kit de départ à reprendre.
+    Huit structures de référence, de l'équipe à plat à l'holacratie : le problème résolu, le coût, et un kit de départ à adapter.
 
 -   __[J'ai été invité : que puis-je faire ?](start/what-can-i-do.md)__
 

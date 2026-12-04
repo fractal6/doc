@@ -36,7 +36,7 @@ Each guide takes a typical situation, shows its layout and gives the settings to
     --8<-- "g-layout.html"
     ///
 
-    For whoever maps several teams: when to add a circle, a role or a project, and who sees what.
+    For shaping your own org chart: when to use a circle, a role or a project, and who sees what.
 
 -   __[Organisation structures and hierarchies](organisation-types.md)__
 
@@ -45,7 +45,7 @@ Each guide takes a typical situation, shows its layout and gives the settings to
     --8<-- "g-types.html"
     ///
 
-    For companies, associations, cooperatives and open communities: eight structures to mix and change, each with the problem it solves, its cost and a starter kit.
+    For building from reference models: eight structures to mix and adapt, with what each solves, its cost and a starter kit.
 
 -   __[Import an organisation](import.md)__
 

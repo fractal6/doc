@@ -45,23 +45,23 @@ hide:
 
     Put the work on a board and move the cards as it goes on.
 
--   __[What structure for my organisation?](guides/organisation-layout.md)__
+-   __[How do I design my organisation in Fractale?](guides/organisation-layout.md)__
 
     /// html | div.f6n-img
         markdown: html
     --8<-- "q-structure.html"
     ///
 
-    When to add a circle, a role or a board, and who sees what.
+    Shape your own org chart: when to use a circle, a role or a board, and who sees what.
 
--   __[Company, association, cooperative: which layout?](guides/organisation-types.md)__
+-   __[What organisation models can I build from?](guides/organisation-types.md)__
 
     /// html | div.f6n-img
         markdown: html
     --8<-- "q-types.html"
     ///
 
-    Eight organisation structures, from the flat team to holacracy: the problem each solves, what it costs, and a starter kit to copy.
+    Eight reference structures, from a flat team to holacracy: what each solves, what it costs, and a starter kit to adapt.
 
 -   __[I was invited: what can I do?](start/what-can-i-do.md)__
 

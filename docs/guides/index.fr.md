@@ -36,7 +36,7 @@ Chaque guide part d'une situation type, montre comment l'organiser dans Fractale
     --8<-- "g-layout.html"
     ///
 
-    Pour qui cartographie plusieurs équipes : quand ajouter un cercle, un rôle ou un projet, et qui voit quoi.
+    Pour dessiner votre propre organigramme : quand utiliser un cercle, un rôle ou un projet, et qui voit quoi.
 
 -   __[Structures d'organisation et hiérarchies](organisation-types.md)__
 
@@ -45,7 +45,7 @@ Chaque guide part d'une situation type, montre comment l'organiser dans Fractale
     --8<-- "g-types.html"
     ///
 
-    Pour les entreprises, associations, coopératives et communautés ouvertes : huit structures à mélanger et à faire évoluer, chacune avec le problème qu'elle résout, son coût et un kit de départ.
+    Pour partir de modèles de référence : huit structures à mélanger et adapter, avec ce que chacune résout, son coût et un kit de départ.
 
 -   __[Importer une organisation](import.md)__
 
