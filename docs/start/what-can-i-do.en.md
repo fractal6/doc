@@ -24,33 +24,17 @@ Find where to start for your goal, then check what your status in the organisati
 
 ## By status
 
-- **Visitor**: not part of the organisation.
-- **[Guest](../glossary.md#guest)**: invited, with no role.
-- **[Member](../glossary.md#member)**: holds at least one role; the table assumes a [Peer](../glossary.md#peer) role.
-- **[Coordinator](../glossary.md#coordinator)**: holds a Coordinator role in a circle.
-- **[Owner](../glossary.md#owner)**: created the organisation or was made Owner.
+Each status keeps the rights of the one above it and adds its own.
 
-| Action | Visitor | Guest | Member | Coordinator | Owner |
-|---|---|---|---|---|---|
-| See public circles and their tensions | Yes | Yes | Yes | Yes | Yes |
-| See private circles | No | Yes | Yes | Yes | Yes |
-| Create a tension | No | If allowed[^guest] | Yes | Yes | Yes |
-| Comment on a tension | No | Yes | Yes | Yes | Yes |
-| Edit, label, close or reopen a tension | No | Own or assigned | Own or assigned | In their circle | Yes |
-| Assign people to a tension | No | No | No | In their circle | Yes |
-| Create and edit circles, roles and mandates | No | No | No | In their circle | Yes |
-| Invite someone to the organisation | No | No | No | In the root circle | Yes |
-| Invite someone to a role | No | No | No | In their circle | Yes |
-| Create projects, labels and templates | No | No | No | In their circle | Yes |
-| Edit a project board | No | If allowed[^project] | If allowed[^project] | In linked circles | Yes |
-| Ask to join | If allowed[^join] | - | - | - | - |
-
-[^guest]: If the organisation setting **Guests can create tensions** is on (the default).
-[^project]: Project collaborators always can; otherwise the project settings decide.
-[^join]: In public organisations with **Users can join this organisation** on; a coordinator approves the request. See [Invitations and membership](../invitations.md).
-
-!!! note "Scope of a Coordinator"
-    "In their circle" also covers sub-circles that have no Coordinator role of their own. A secret circle is visible only to people who hold a role in it.
+| You are | Which means | What it adds |
+|---|---|---|
+| **Visitor** | You are not part of the organisation | See public circles and their tensions. Ask to join, if the organisation allows it. |
+| **[Guest](../glossary.md#guest)** | You were invited and hold no role | See private circles and comment. Create tensions, if the organisation allows it. Edit, label, close or reopen your own or assigned tensions. |
+| **[Member](../glossary.md#member)** | You hold at least one role | Create tensions in any case. See the secret circles where you hold a role. |
+| **[Coordinator](../glossary.md#coordinator)** | You hold a Coordinator role in a circle | In your circle: manage every tension, the roles and sub-circles, the invitations to roles, and the projects, labels and templates. In the root circle: invite people into the organisation. |
+| **[Owner](../glossary.md#owner)** | You created the organisation or were made Owner | Coordinator rights in every circle, and the **Terminology** setting. |
 
 !!! tip "Agile circles"
-    In an **Agile** circle, every role holder there has Coordinator rights, except for projects, labels and templates. See [Circles, roles and permissions](../circle.md).
+    In an **Agile** circle, every role holder there has Coordinator rights, except for projects, labels and templates. See [Governance](../circle.md#governance).
+
+The [rights matrix](../circle.md#rights-matrix) lists every action status by status, and says how far "your circle" reaches.

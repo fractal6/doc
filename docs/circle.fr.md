@@ -82,28 +82,38 @@ Un rôle **Coordinator** a les droits d'un pair et gère son cercle :
 
 Inviter quelqu'un dans l'organisation elle-même demande les droits de coordinateur sur le cercle racine, ou d'être propriétaire. Voir [Invitations et adhésion](invitations.md).
 
-### Matrice des droits
+### Matrice des droits { #rights-matrix }
 
-Ce que chacun peut faire dans un cercle, dans le mode par défaut **Coordinated** :
+Ce que chacun peut faire, dans le mode par défaut **Coordinated**. Un visiteur ne fait pas partie de l'organisation, et la colonne Pair correspond à un [membre](#member) qui ne tient que des rôles de pair.
 
-| Action | Invité | Pair | Coordinateur | Propriétaire |
-|---|---|---|---|---|
-| Créer une tension | Si autorisé[^guest] | Oui | Oui | Oui |
-| Commenter une tension | Oui | Oui | Oui | Oui |
-| Modifier, fermer ou rouvrir ses tensions ou celles qui lui sont assignées | Oui | Oui | Oui | Oui |
-| Modifier, étiqueter, fermer ou rouvrir toute tension du cercle | Non | Non | Oui | Oui |
-| Assigner des personnes à une tension | Non | Non | Oui | Oui |
-| Envoyer une **Alerte** au cercle | Non | Non | Oui | Oui |
-| Créer et modifier des rôles et des sous-cercles | Non | Non | Oui | Oui |
-| Publier les modifications de mandat | Non | Non | Oui | Oui |
-| Inviter quelqu'un sur un rôle | Non | Non | Oui | Oui |
-| Créer projets, étiquettes et modèles | Non | Non | Oui | Oui |
+| Action | Visiteur | Invité | Pair | Coordinateur | Propriétaire |
+|---|---|---|---|---|---|
+| Voir les cercles publics et leurs tensions | Oui | Oui | Oui | Oui | Oui |
+| Voir les cercles privés | Non | Oui | Oui | Oui | Oui |
+| Créer une tension | Non | Si autorisé[^guest] | Oui | Oui | Oui |
+| Commenter une tension | Non | Oui | Oui | Oui | Oui |
+| Modifier, étiqueter, fermer ou rouvrir une tension | Non | Les siennes ou assignées | Les siennes ou assignées | Dans son cercle | Oui |
+| Assigner des personnes à une tension | Non | Non | Non | Dans son cercle | Oui |
+| Envoyer une **Alerte** | Non | Non | Non | Dans son cercle | Oui |
+| Envoyer une **Annonce** | Non | Non | Non | Du cercle racine | Oui |
+| Créer et modifier des rôles et des sous-cercles | Non | Non | Non | Dans son cercle | Oui |
+| Publier les modifications de mandat | Non | Non | Non | Dans son cercle | Oui |
+| Inviter quelqu'un sur un rôle | Non | Non | Non | Dans son cercle | Oui |
+| Inviter quelqu'un dans l'organisation | Non | Non | Non | Du cercle racine | Oui |
+| Créer projets, étiquettes et modèles | Non | Non | Non | Dans son cercle | Oui |
+| Modifier un tableau de projet | Non | Si autorisé[^project] | Si autorisé[^project] | Dans les cercles liés[^linked] | Oui |
+| Demander à rejoindre | Si autorisé[^join] | - | - | - | - |
 
 [^guest]: Quand le paramètre d'organisation **Les invités peuvent créer des tensions** est activé, ce qui est le cas par défaut.
+[^project]: Les collaborateurs du projet le peuvent toujours ; sinon, les paramètres du projet décident. Voir [Projets et tableaux](projects.md).
+[^linked]: Les cercles auxquels le projet est lié : un projet peut être partagé entre plusieurs cercles.
+[^join]: Dans les organisations publiques où **Les utilisateurs peuvent rejoindre cette organisation** est activé ; un coordinateur valide la demande. Voir [Invitations et adhésion](invitations.md).
 
-Voir [Qui peut faire quoi](start/what-can-i-do.md) pour les mêmes droits à l'échelle de toute l'organisation.
+///Footnotes Go Here///
 
-## Portée de l'autorité
+« Dans son cercle » va aussi loin que la [portée de l'autorité](#scope) ci-dessous, et le mode [Agile](#governance) l'élargit. Pour un résumé par statut, voir [Qui peut faire quoi](start/what-can-i-do.md).
+
+## Portée de l'autorité { #scope }
 
 - Si un cercle a des rôles coordinateur, seuls leurs référents et les propriétaires ont les droits de coordinateur sur lui.
 - S'il n'en a aucun, ce sont les coordinateurs du cercle parent le plus proche qui en a un.

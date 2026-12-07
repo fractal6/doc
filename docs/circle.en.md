@@ -82,28 +82,38 @@ A Coordinator role has the rights of a Peer and manages its circle:
 
 Inviting someone into the organisation itself needs Coordinator rights on the root circle, or to be an Owner. See [Invitations and membership](invitations.md).
 
-### Rights matrix
+### Rights matrix { #rights-matrix }
 
-What each person can do in one circle, in the default **Coordinated** mode:
+What each person can do, in the default **Coordinated** mode. A Visitor is not part of the organisation, and the Peer column is a [Member](#member) who holds Peer roles only.
 
-| Action | Guest | Peer | Coordinator | Owner |
-|---|---|---|---|---|
-| Create a tension | If allowed[^guest] | Yes | Yes | Yes |
-| Comment on a tension | Yes | Yes | Yes | Yes |
-| Edit, close or reopen own or assigned tensions | Yes | Yes | Yes | Yes |
-| Edit, label, close or reopen any tension of the circle | No | No | Yes | Yes |
-| Assign people to a tension | No | No | Yes | Yes |
-| Send an **Alert** to the circle | No | No | Yes | Yes |
-| Create and edit roles and sub-circles | No | No | Yes | Yes |
-| Publish mandate changes | No | No | Yes | Yes |
-| Invite someone to a role | No | No | Yes | Yes |
-| Create projects, labels and templates | No | No | Yes | Yes |
+| Action | Visitor | Guest | Peer | Coordinator | Owner |
+|---|---|---|---|---|---|
+| See public circles and their tensions | Yes | Yes | Yes | Yes | Yes |
+| See private circles | No | Yes | Yes | Yes | Yes |
+| Create a tension | No | If allowed[^guest] | Yes | Yes | Yes |
+| Comment on a tension | No | Yes | Yes | Yes | Yes |
+| Edit, label, close or reopen a tension | No | Own or assigned | Own or assigned | In their circle | Yes |
+| Assign people to a tension | No | No | No | In their circle | Yes |
+| Send an **Alert** | No | No | No | In their circle | Yes |
+| Send an **Announcement** | No | No | No | Of the root circle | Yes |
+| Create and edit roles and sub-circles | No | No | No | In their circle | Yes |
+| Publish mandate changes | No | No | No | In their circle | Yes |
+| Invite someone to a role | No | No | No | In their circle | Yes |
+| Invite someone to the organisation | No | No | No | Of the root circle | Yes |
+| Create projects, labels and templates | No | No | No | In their circle | Yes |
+| Edit a project board | No | If allowed[^project] | If allowed[^project] | In linked circles[^linked] | Yes |
+| Ask to join | If allowed[^join] | - | - | - | - |
 
 [^guest]: When the organisation setting **Guests can create tensions** is on, which is the default.
+[^project]: Project collaborators always can; otherwise the project settings decide. See [Projects and boards](projects.md).
+[^linked]: The circles the project is linked to: a project can be shared between several circles.
+[^join]: In public organisations with **Users can join this organisation** on; a Coordinator approves the request. See [Invitations and membership](invitations.md).
 
-See [Who can do what](start/what-can-i-do.md) for the same rights across the whole organisation.
+///Footnotes Go Here///
 
-## Scope of authority
+"In their circle" reaches as far as the [scope of authority](#scope) below, and the [Agile](#governance) mode widens it. For a summary by status, see [Who can do what](start/what-can-i-do.md).
+
+## Scope of authority { #scope }
 
 - If a circle has Coordinator roles, only their lead links and the Owners have Coordinator rights on it.
 - If it has none, the Coordinators of the closest parent circle that has one do.

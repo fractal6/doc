@@ -24,33 +24,17 @@ Trouvez par où commencer selon votre objectif, puis vérifiez ce que votre stat
 
 ## Par statut
 
-- **Visiteur** : ne fait pas partie de l'organisation.
-- **[Invité](../glossary.md#guest)** : a été invité, sans rôle.
-- **[Membre](../glossary.md#member)** : tient au moins un rôle ; le tableau suppose un rôle de [pair](../glossary.md#peer).
-- **[Coordinateur](../glossary.md#coordinator)** : tient un rôle de coordinateur dans un cercle.
-- **[Propriétaire](../glossary.md#owner)** : a créé l'organisation ou en a été nommé propriétaire.
+Chaque statut garde les droits du précédent et ajoute les siens.
 
-| Action | Visiteur | Invité | Membre | Coordinateur | Propriétaire |
-|---|---|---|---|---|---|
-| Voir les cercles publics et leurs tensions | Oui | Oui | Oui | Oui | Oui |
-| Voir les cercles privés | Non | Oui | Oui | Oui | Oui |
-| Créer une tension | Non | Si autorisé[^guest] | Oui | Oui | Oui |
-| Commenter une tension | Non | Oui | Oui | Oui | Oui |
-| Modifier, étiqueter, fermer ou rouvrir une tension | Non | Les siennes ou assignées | Les siennes ou assignées | Dans son cercle | Oui |
-| Assigner des personnes à une tension | Non | Non | Non | Dans son cercle | Oui |
-| Créer et modifier cercles, rôles et mandats | Non | Non | Non | Dans son cercle | Oui |
-| Inviter quelqu'un dans l'organisation | Non | Non | Non | Dans le cercle racine | Oui |
-| Inviter quelqu'un sur un rôle | Non | Non | Non | Dans son cercle | Oui |
-| Créer projets, étiquettes et modèles | Non | Non | Non | Dans son cercle | Oui |
-| Modifier un tableau de projet | Non | Si autorisé[^project] | Si autorisé[^project] | Dans les cercles liés | Oui |
-| Demander à rejoindre | Si autorisé[^join] | - | - | - | - |
-
-[^guest]: Si le paramètre d'organisation **Les invités peuvent créer des tensions** est activé (par défaut).
-[^project]: Les collaborateurs du projet le peuvent toujours ; sinon, les paramètres du projet décident.
-[^join]: Dans les organisations publiques où **Les utilisateurs peuvent rejoindre cette organisation** est activé ; un coordinateur valide la demande. Voir [Invitations et adhésion](../invitations.md).
-
-!!! note "Portée d'un coordinateur"
-    « Dans son cercle » couvre aussi les sous-cercles qui n'ont pas de rôle de coordinateur propre. Un cercle secret n'est visible que par les personnes qui y tiennent un rôle.
+| Vous êtes | C'est-à-dire | Ce que cela ajoute |
+|---|---|---|
+| **Visiteur** | Vous ne faites pas partie de l'organisation | Voir les cercles publics et leurs tensions. Demander à rejoindre, si l'organisation l'autorise. |
+| **[Invité](../glossary.md#guest)** | Vous avez été invité et ne tenez aucun rôle | Voir les cercles privés et commenter. Créer des tensions, si l'organisation l'autorise. Modifier, étiqueter, fermer ou rouvrir vos tensions ou celles qui vous sont assignées. |
+| **[Membre](../glossary.md#member)** | Vous tenez au moins un rôle | Créer des tensions dans tous les cas. Voir les cercles secrets où vous tenez un rôle. |
+| **[Coordinateur](../glossary.md#coordinator)** | Vous tenez un rôle de coordinateur dans un cercle | Dans votre cercle : gérer toutes les tensions, les rôles et sous-cercles, les invitations sur les rôles, et les projets, étiquettes et modèles. Dans le cercle racine : inviter des personnes dans l'organisation. |
+| **[Propriétaire](../glossary.md#owner)** | Vous avez créé l'organisation ou en avez été nommé propriétaire | Les droits de coordinateur dans tous les cercles, et le réglage **Terminologie**. |
 
 !!! tip "Cercles agiles"
-    Dans un cercle **Agile**, chaque personne qui y tient un rôle a les droits d'un coordinateur, sauf pour les projets, les étiquettes et les modèles. Voir [Cercles, rôles et permissions](../circle.md).
+    Dans un cercle **Agile**, chaque personne qui y tient un rôle a les droits d'un coordinateur, sauf pour les projets, les étiquettes et les modèles. Voir [Gouvernance](../circle.md#governance).
+
+La [matrice des droits](../circle.md#rights-matrix) détaille chaque action statut par statut, et précise jusqu'où va « votre cercle ».
