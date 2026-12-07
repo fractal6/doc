@@ -67,7 +67,7 @@ Ce qui n'est pas listé ne donne pas de notification. Par exemple, un coordinate
 
 Répondez à un email de notification et Fractale publie votre réponse en commentaire sur la tension, sous votre nom. Envoyez-la depuis l'adresse de votre compte ; les pièces jointes sont ajoutées au commentaire.
 
-Les emails sont rédigés en anglais. Chacun se termine par des liens :
+Chacun email contient un pied de page qui avec les liens suivants :
 
 - **View it on Fractale** ouvre la tension et marque la notification comme lue.
 - **unsubscribe** arrête les notifications de cette tension, ou de toutes les annonces de l'organisation s'il s'agit d'une annonce.

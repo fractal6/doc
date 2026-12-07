@@ -30,6 +30,8 @@ Ajoutez un cercle quand l'un de ces signes apparaît :
 
 Rien n'est figé : une tension, un projet, un rôle ou un cercle peut changer de cercle plus tard avec **Déplacer**.
 
+Besoin d’exemples ? [Comparez les modèles d’organisation et leurs kits de départ](organisation-types.md#eight-shapes).
+
 ## Le scénario
 
 Prenons une organisation de 30 personnes qui développe une application mobile. Elle se cartographie avec trois cercles sous la racine : **Produit**, **Communauté** et **Opérations**, plus un cercle **RH** secret à l'intérieur d'**Opérations**.
@@ -37,8 +39,6 @@ Prenons une organisation de 30 personnes qui développe une application mobile. 
 --8<-- "s-layout.html"
 
 Les points dorés sont des rôles Coordinateurs, les points blancs des rôles Pairs, et les pointillés marquent un cercle Secret.
-
-Si votre organisation fonctionne en pyramide, en équipes autonomes ou en cercles à la manière de la sociocratie, [Structures d'organisation et hiérarchies](organisation-types.md) donne un kit de départ pour chacune de ces structures.
 
 ## Règles de base
 

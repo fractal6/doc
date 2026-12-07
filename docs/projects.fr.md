@@ -23,7 +23,7 @@ Créer un projet demande les droits de coordinateur sur le cercle, ou d'être [p
 
 ## Colonnes
 
-Chaque colonne a un nom, une description et une couleur. Sur le tableau, la case **Add column** (libellé en anglais), après la dernière colonne, en ajoute une, et le menu de la colonne (**...**) propose **Editer**, **Ajouter des tensions ici**, **Sélectionner toutes les cartes**, **Supprimer la colonne** et **Retirer les éléments de cette colonne**. Faites glisser l'en-tête d'une colonne pour réordonner les colonnes.
+Chaque colonne a un nom, une description et une couleur. Sur le tableau, la case **Add column**, après la dernière colonne, en ajoute une, et le menu de la colonne (**...**) propose **Editer**, **Ajouter des tensions ici**, **Sélectionner toutes les cartes**, **Supprimer la colonne** et **Retirer les éléments de cette colonne**. Faites glisser l'en-tête d'une colonne pour réordonner les colonnes.
 
 Les tensions ajoutées avec **Ajouter des tensions au projet** arrivent dans une colonne **Triage** au début du tableau, masquée tant qu'elle est vide.
 

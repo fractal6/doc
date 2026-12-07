@@ -24,6 +24,11 @@
  *   f6s-title        circle name (bold)
  *   f6s-sub          small governance-mode tag under a circle name
  *   f6s-note         annotation text beside arrows or dots
+ *
+ * Clickable overview tiles (s-typologies.html):
+ *   f6s-tile         <a> wrapper around one shape silhouette + title
+ *   f6s-tile-bg      rounded hit-area rect (transparent at rest, tinted on hover/focus)
+ *   f6s-tile-title   shape name under a tile silhouette
  */
 
 .md-typeset figure.f6s,
@@ -203,6 +208,48 @@ html:not(:lang(fr)) .f6s [data-l=fr] {
 
 .f6s-note-l { text-anchor: start; }
 .f6s-note-r { text-anchor: end; }
+
+/* Clickable overview tiles (s-typologies.html) */
+.f6s-tile {
+    cursor: pointer;
+    text-decoration: none;
+    outline: none;
+}
+
+.f6s-tile-bg {
+    fill: var(--f6s-ink);
+    fill-opacity: 0;
+    stroke: transparent;
+    stroke-width: 1.5;
+    transition: fill-opacity 0.15s ease, stroke 0.15s ease;
+}
+
+.f6s-tile:hover .f6s-tile-bg,
+.f6s-tile:focus-visible .f6s-tile-bg {
+    fill-opacity: 0.05;
+    stroke: var(--f6s-border);
+}
+
+.f6s-tile:focus-visible .f6s-tile-bg {
+    stroke: var(--f6s-flow);
+    stroke-width: 1.75;
+}
+
+.f6s-tile-title {
+    fill: var(--f6s-ink);
+    font-size: 12px;
+    font-weight: 700;
+    text-anchor: middle;
+}
+
+.f6s-tile .f6s-c          { stroke-width: 1.4; }
+.f6s-tile .f6s-band       { stroke-width: 1.2; stroke-dasharray: 3 2.5; }
+.f6s-tile .f6s-card       { stroke-width: 1.2; }
+.f6s-tile .f6s-coord      { stroke-width: 1.5; }
+.f6s-tile .f6s-coord-ring { stroke-width: 1; }
+.f6s-tile .f6s-peer       { stroke-width: 1.3; }
+.f6s-tile .f6s-flow       { stroke-width: 1.3; stroke-dasharray: 3.5 3; }
+.f6s-tile .f6s-loop       { stroke-width: 1.6; stroke-dasharray: 3.5 3.5; }
 
 /* Inline legend bar in how-to-read */
 .f6s-legend {

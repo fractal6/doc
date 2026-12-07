@@ -30,6 +30,8 @@ Add a circle when one of these signs shows up:
 
 Nothing is locked in: a tension, a project, a role or a circle can go to another circle later with **Move**.
 
+Need examples? [Compare organisation models and their starter kits](organisation-types.md#eight-shapes).
+
 ## The scenario
 
 Take a 30-person organisation that builds a mobile app. It maps itself with three circles under the root: **Product**, **Community** and **Operations**, plus a secret **HR** circle inside **Operations**.
@@ -37,8 +39,6 @@ Take a 30-person organisation that builds a mobile app. It maps itself with thre
 --8<-- "s-layout.html"
 
 Gold dots are Coordinator roles, white dots are Peer roles, and dashed borders mark Secret circles.
-
-If your organisation works as a pyramid, as self-managing teams or as sociocracy-style circles, [Organisation structures and hierarchies](organisation-types.md) gives a starter kit for each.
 
 ## Rules of thumb
 
