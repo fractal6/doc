@@ -65,7 +65,7 @@ Each organisation has five tabs:
 
 - **Transparency**: members see who does what: [circles, roles and mandates](../circle.md), [tensions and journals](../tension.md), according to their roles.
 - **Tension-driven decisions**: members raise tensions and discuss them together until they are solved.
-- **Adaptation**: members change circles, roles and mandates [step by step](../_shorts/help.md) as the organisation learns.
+- **Adaptation**: members change circles, roles and mandates [step by step](../quick-help.md) as the organisation learns.
 
 ## Where it comes from { #where-it-comes-from }
 

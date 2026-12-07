@@ -94,7 +94,7 @@ Fractale creates an open **Operational** tension in that circle or role, using t
 - **On an organisation**: click **Unwatch** in the organisation header to stop its announcements.
 - **By email**: turn off **Enable email notifications.**; notifications stay in the app.
 
-As a lead link, assignee or Coordinator, you are notified as long as you hold that place: ask to be unassigned, or [leave the role](_shorts/help.md#leave-role).
+As a lead link, assignee or Coordinator, you are notified as long as you hold that place: ask to be unassigned, or [leave the role](quick-help.md#role-leave).
 
 ## Invitations and votes
 

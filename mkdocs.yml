@@ -50,7 +50,7 @@ nav:
     - Invitations and membership: invitations.md
     - Notifications and email: notifications.md
     - Organisation settings: settings.md
-  - Quick help: _shorts/help.md
+  - Quick help: quick-help.md
   - Glossary: glossary.md
   - Developers: faq_dev.md
 

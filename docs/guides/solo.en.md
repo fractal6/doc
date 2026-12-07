@@ -77,10 +77,10 @@ Each mandate keeps its **Revisions**, and the **Activity** panel of the **Overvi
 
 - **Step 1**: sign up, then create a **Private** organisation, with the name of your choice, from **New Organisation** in the menu under your username. See the [Quick start](../start/quickstart.md).
 - **Step 2**: in the **Projects** tab, click **New project** and name it **Personal kanban**. Keep the **Simple Kanban** layout, rename **Todo** to **Inbox** and **In Progress** to **Doing**, add **Exploring** after **Inbox** with **Add a column**, then click **Create**.
-- **Step 3**: in **Settings**, **Labels**, create `idea` and `someday`. See [Create and edit labels](../_shorts/help.md#create-and-edit-labels).
+- **Step 3**: in **Settings**, **Labels**, create `idea` and `someday`. See [Create and edit labels](../quick-help.md#org-label).
 - **Step 4**: capture each idea as a draft with the **+** button of the **Inbox** column; type a title and press **Enter**.
 - **Step 5**: at a regular rhythm, for example once a week, sort the drafts: open the menu (**...**) of each draft and choose **Convert draft to tension** or **Delete draft**. Drag the rest across columns.
-- **Step 6**: when the board gets crowded, add the three circles, then one sub-circle per active client, and write the **Purpose** of each; one line is enough. See [Create circle](../_shorts/help.md#create-circle).
+- **Step 6**: when the board gets crowded, add the three circles, then one sub-circle per active client, and write the **Purpose** of each; one line is enough. See [Create circle](../quick-help.md#circle-create).
 
 ## Later: invite a collaborator
 

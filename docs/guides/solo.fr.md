@@ -77,10 +77,10 @@ Chaque mandat garde ses **Révisions**, et le panneau **Activité** de l'onglet 
 
 - **Étape 1** : inscrivez-vous, puis créez une organisation **Private**, avec le nom de votre choix, depuis **Nouvelle Organisation**, dans le menu sous votre nom d'utilisateur. Voir le [Démarrage rapide](../start/quickstart.md).
 - **Étape 2** : dans l'onglet **Projets**, cliquez sur **Nouveau projet** et nommez-le **Kanban personnel**. Gardez les colonnes **Kanban simple**, renommez **À faire** en **À trier**, ajoutez **En exploration** après **À trier** avec **Ajouter une colone**, puis cliquez sur **Créer**.
-- **Étape 3** : dans **Paramètres**, **Etiquettes**, créez `idée` et `plus-tard`. Voir [Créer et éditer des labels](../_shorts/help.md#creer-et-editer-des-labels).
+- **Étape 3** : dans **Paramètres**, **Etiquettes**, créez `idée` et `plus-tard`. Voir [Créer et éditer des labels](../quick-help.md#org-label).
 - **Étape 4** : notez chaque idée comme draft avec le bouton **+** de la colonne **À trier** ; tapez un titre et appuyez sur **Entrée**.
 - **Étape 5** : à un rythme régulier, par exemple une fois par semaine, triez les drafts : ouvrez le menu (**...**) de chaque draft et choisissez **Convertir le draft en tension** ou **Supprimer le draft**. Faites glisser le reste d'une colonne à l'autre.
-- **Étape 6** : quand le tableau devient trop chargé, ajoutez les trois cercles, puis un sous-cercle par client actif, et rédigez la **Raison d’être** de chacun ; une ligne suffit. Voir [Créer un cercle](../_shorts/help.md#creer-un-cercle).
+- **Étape 6** : quand le tableau devient trop chargé, ajoutez les trois cercles, puis un sous-cercle par client actif, et rédigez la **Raison d’être** de chacun ; une ligne suffit. Voir [Créer un cercle](../quick-help.md#circle-create).
 
 ## Plus tard : inviter un collaborateur
 

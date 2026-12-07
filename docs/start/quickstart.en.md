@@ -15,7 +15,7 @@ Go to [fractale.co/signup](https://fractale.co/signup){:target="_blank"}, fill i
 
 Open the menu under your username, top right, and click **New Organisation**. Choose a visibility, give the organisation a **Name** and a **Purpose**, then click **Create**.
 
-You are now its [Owner](../glossary.md#owner), with every right. See [Create organisation](../_shorts/help.md#create-organisation).
+You are now its [Owner](../glossary.md#owner), with every right. See [Create organisation](../quick-help.md#org-create).
 
 ## 3. Open a first tension
 
@@ -53,7 +53,7 @@ A [role](../glossary.md#role) is a responsibility one person holds. Click a circ
 
 The role's [authority](../circle.md#authority), Peer or Coordinator, sets what its holder can do.
 
-See [Create role](../_shorts/help.md#create-role).
+See [Create role](../quick-help.md#role-create).
 
 ## 7. Add a circle
 
@@ -61,7 +61,7 @@ A [circle](../glossary.md#circle) is a team or an area of work, with its own ten
 
 Each circle adds a level to find your way through, so add one when you need it: see [Do you need circles yet?](../guides/organisation-layout.md#when-to-add-circles)
 
-See [Create circle](../_shorts/help.md#create-circle).
+See [Create circle](../quick-help.md#circle-create).
 
 ## Next
 

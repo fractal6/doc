@@ -15,7 +15,7 @@ Allez sur [fractale.co/signup](https://fractale.co/signup){:target="_blank"}, re
 
 Ouvrez le menu sous votre nom d'utilisateur, en haut à droite, et cliquez sur **Nouvelle Organisation**. Choisissez une visibilité, donnez à l'organisation un **Nom** et une **Raison d’être**, puis cliquez sur **Créer**.
 
-Vous en êtes maintenant le [propriétaire](../glossary.md#owner), avec tous les droits. Voir [Créer une organisation](../_shorts/help.md#creer-une-organisation).
+Vous en êtes maintenant le [propriétaire](../glossary.md#owner), avec tous les droits. Voir [Créer une organisation](../quick-help.md#org-create).
 
 ## 3. Ouvrez une première tension
 
@@ -53,7 +53,7 @@ Un [rôle](../glossary.md#role) est une responsabilité tenue par une personne. 
 
 L'[autorité](../circle.md#authority) du rôle, pair (**Peer**) ou coordinateur (**Coordinator**), détermine ce que peut faire la personne qui le tient.
 
-Voir [Créer un rôle](../_shorts/help.md#creer-un-role).
+Voir [Créer un rôle](../quick-help.md#role-create).
 
 ## 7. Ajoutez un cercle
 
@@ -61,7 +61,7 @@ Un [cercle](../glossary.md#circle) est une équipe ou un domaine d'activité, av
 
 Chaque cercle ajoute un niveau dans lequel se repérer : créez-en un quand vous en avez besoin. Voir [Avez-vous déjà besoin de cercles ?](../guides/organisation-layout.md#when-to-add-circles)
 
-Voir [Créer un cercle](../_shorts/help.md#creer-un-cercle).
+Voir [Créer un cercle](../quick-help.md#circle-create).
 
 ## Et ensuite
 

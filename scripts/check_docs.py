@@ -122,7 +122,7 @@ def check_snippets(pages: list[Path], scenes_dir: Path) -> list[str]:
 
 
 def run(docs: Path = DOCS, scenes_dir: Path = SCENES) -> list[str]:
-    pages = sorted(p for p in docs.rglob("*.md") if "_shorts" not in p.relative_to(docs).parts)
+    pages = sorted(docs.rglob("*.md"))
     errors = []
     for path in pages:
         errors += check_front_matter(path)

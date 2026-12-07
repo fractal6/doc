@@ -74,7 +74,7 @@ Each circle has a [governance](../glossary.md#governance) mode. You set it in th
 A circle with no Coordinator role is handled by the Coordinators of its parent circles. See [Circles, roles and permissions](../circle.md#authority) for the full rules.
 
 !!! tip "Repeated roles"
-    If several circles need the same role, such as a facilitator, define it once in **Settings**, **Role templates**; sub-circles can use it too. See [Create and edit template roles](../_shorts/help.md#create-and-edit-template-roles).
+    If several circles need the same role, such as a facilitator, define it once in **Settings**, **Role templates**; sub-circles can use it too. See [Create and edit template roles](../quick-help.md#org-role).
 
 ## Settings recipe
 
@@ -96,9 +96,9 @@ A circle with no Coordinator role is handled by the Coordinators of its parent c
 
 ## First steps
 
-- **Step 1**: create the organisation and write its **Purpose**. See [Create organisation](../_shorts/help.md#create-organisation).
-- **Step 2**: add the first two to four circles. See [Create circle](../_shorts/help.md#create-circle).
-- **Step 3**: add one Coordinator role per circle, then the Peer roles. See [Create role](../_shorts/help.md#create-role).
+- **Step 1**: create the organisation and write its **Purpose**. See [Create organisation](../quick-help.md#org-create).
+- **Step 2**: add the first two to four circles. See [Create circle](../quick-help.md#circle-create).
+- **Step 3**: add one Coordinator role per circle, then the Peer roles. See [Create role](../quick-help.md#role-create).
 - **Step 4**: invite people to their roles. See [Invitations and membership](../invitations.md).
 - **Step 5**: set the visibility of sensitive circles, such as **Secret** for HR.
 - **Step 6**: ask each role holder to write the **Purpose** and **Accountabilities** of their role.

@@ -74,7 +74,7 @@ Chaque cercle a un mode de [gouvernance](../glossary.md#governance). Vous le cho
 Un cercle sans rôle de coordinateur est géré par les coordinateurs de ses cercles parents. Voir [Cercles, rôles et permissions](../circle.md#authority) pour les règles complètes.
 
 !!! tip "Rôles répétés"
-    Si plusieurs cercles ont besoin du même rôle, par exemple un facilitateur, définissez-le une fois dans **Paramètres**, **Modèles de Rôles** ; les sous-cercles peuvent aussi l'utiliser. Voir [Créer et éditer des rôles modèles](../_shorts/help.md#creer-et-editer-des-roles-modeles).
+    Si plusieurs cercles ont besoin du même rôle, par exemple un facilitateur, définissez-le une fois dans **Paramètres**, **Modèles de Rôles** ; les sous-cercles peuvent aussi l'utiliser. Voir [Créer et éditer des rôles modèles](../quick-help.md#org-role).
 
 ## Recette de réglages
 
@@ -96,9 +96,9 @@ Un cercle sans rôle de coordinateur est géré par les coordinateurs de ses cer
 
 ## Premiers pas
 
-- **Étape 1** : créez l'organisation et rédigez sa **Raison d’être**. Voir [Créer une organisation](../_shorts/help.md#creer-une-organisation).
-- **Étape 2** : ajoutez les deux à quatre premiers cercles. Voir [Créer un cercle](../_shorts/help.md#creer-un-cercle).
-- **Étape 3** : ajoutez un rôle de coordinateur par cercle, puis les rôles de pair. Voir [Créer un rôle](../_shorts/help.md#creer-un-role).
+- **Étape 1** : créez l'organisation et rédigez sa **Raison d’être**. Voir [Créer une organisation](../quick-help.md#org-create).
+- **Étape 2** : ajoutez les deux à quatre premiers cercles. Voir [Créer un cercle](../quick-help.md#circle-create).
+- **Étape 3** : ajoutez un rôle de coordinateur par cercle, puis les rôles de pair. Voir [Créer un rôle](../quick-help.md#role-create).
 - **Étape 4** : invitez les personnes sur leurs rôles. Voir [Invitations et adhésion](../invitations.md).
 - **Étape 5** : réglez la visibilité des cercles sensibles, par exemple **Secret** pour RH.
 - **Étape 6** : demandez à chaque titulaire de rôle de rédiger la **Raison d’être** et les **Responsabilités** de son rôle.

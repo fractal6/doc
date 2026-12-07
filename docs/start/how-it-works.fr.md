@@ -65,7 +65,7 @@ Chaque organisation a cinq onglets :
 
 - **Transparence** : les membres voient qui fait quoi : [cercles, rôles et mandats](../circle.md), [tensions et journaux](../tension.md), selon leurs rôles.
 - **Décisions guidées par les tensions** : les membres soulèvent des tensions et en discutent ensemble jusqu'à leur résolution.
-- **Adaptation** : les membres font évoluer cercles, rôles et mandats [pas à pas](../_shorts/help.md) à mesure que l'organisation apprend.
+- **Adaptation** : les membres font évoluer cercles, rôles et mandats [pas à pas](../quick-help.md) à mesure que l'organisation apprend.
 
 ## D'où vient Fractale { #where-it-comes-from }
 

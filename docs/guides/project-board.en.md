@@ -68,12 +68,12 @@ Both boxes are off by default. Change them in the project form, or in **Project 
 ## First steps
 
 - **Step 1**: the Coordinator creates the project and the **Review** column, adds the copywriter as a collaborator and ticks **Allow peers to edit**.
-- **Step 2**: the Coordinator creates the labels. See [Create and edit labels](../_shorts/help.md#create-and-edit-labels).
+- **Step 2**: the Coordinator creates the labels. See [Create and edit labels](../quick-help.md#org-label).
 - **Step 3**: everyone dumps tasks as drafts in **Todo**.
 - **Step 4**: the team converts the drafts worth discussing into tensions and assigns them.
 - **Step 5**: then, at a regular rhythm, for example once a week, review the board:
     1. Filter by assignee and check that each person has one or two cards in **In Progress**.
-    2. Move what is finished to **Done** and close those tensions. See [Close/Reopen tension](../_shorts/help.md#closereopen-tension).
+    2. Move what is finished to **Done** and close those tensions. See [Close/Reopen tension](../quick-help.md#tension-close).
     3. Convert or delete the remaining drafts.
     4. Pick the next cards from **Todo**.
 

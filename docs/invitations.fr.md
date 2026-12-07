@@ -25,7 +25,7 @@ Invitez des membres dans votre organisation par nom d'utilisateur ou adresse ema
 
 Fractale notifie la personne, et lui envoie un email si ses emails sont activés, avec un lien pour accepter ou décliner. Une personne sans compte s'inscrit depuis ce lien avec cette adresse email, et trouve l'invitation qui l'attend.
 
-Voir aussi [Inviter un membre](_shorts/help.md#inviter-un-membre) dans l'Aide rapide.
+Voir aussi [Inviter un membre](quick-help.md#org-invite) dans l'Aide rapide.
 
 ## Inviter quelqu'un sur un rôle
 
@@ -62,7 +62,7 @@ Voir aussi [Paramètres de l'organisation](settings.md) pour les autres options 
 
 ## Quitter un rôle ou l'organisation
 
-- **Quitter un rôle** : cliquez sur le bouton du rôle dans l'en-tête de l'organisation, ou ouvrez le menu du rôle (**...**) sur la carte, puis cliquez sur **Quitter ce rôle**. Voir [Quitter un rôle](_shorts/help.md#quitter-un-role).
+- **Quitter un rôle** : cliquez sur le bouton du rôle dans l'en-tête de l'organisation, ou ouvrez le menu du rôle (**...**) sur la carte, puis cliquez sur **Quitter ce rôle**. Voir [Quitter un rôle](quick-help.md#role-leave).
 - **Quitter l'organisation** : quittez d'abord tous vos rôles. En tant qu'invité, cliquez sur votre bouton **Invité** dans l'en-tête de l'organisation, puis sur **Quitter cette organisation**. Fractale retire vos assignations sur les tensions de l'organisation.
 - **Propriétaires** : une organisation garde au moins un propriétaire, donc le dernier propriétaire ne peut pas partir.
 

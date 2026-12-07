@@ -114,7 +114,7 @@ hide:
 
     Avatar, options d'accès et de tensions, vocabulaire personnalisé, étiquettes et modèles.
 
--   :material-lightning-bolt-outline:{ .lg .middle } __[Aide rapide](_shorts/help.md)__
+-   :material-lightning-bolt-outline:{ .lg .middle } __[Aide rapide](quick-help.md)__
 
     ---
 

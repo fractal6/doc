@@ -25,7 +25,7 @@ Invite members to your organisation by username or email address: the person acc
 
 Fractale notifies the person, and emails them if their emails are on, with a link to accept or decline. Someone without an account signs up from that link with that email address, and finds the invitation waiting.
 
-See also [Invite member](_shorts/help.md#invite-member) in the Quick help.
+See also [Invite member](quick-help.md#org-invite) in the Quick help.
 
 ## Invite someone to a role
 
@@ -62,7 +62,7 @@ See also [Organisation settings](settings.md) for the other organisation-wide sw
 
 ## Leave a role or the organisation
 
-- **Leave a role**: click the role button in the organisation header, or open the role menu (**...**) on the map, then click **Leave this role**. See [Leave role](_shorts/help.md#leave-role).
+- **Leave a role**: click the role button in the organisation header, or open the role menu (**...**) on the map, then click **Leave this role**. See [Leave role](quick-help.md#role-leave).
 - **Leave the organisation**: leave all your roles first. As a Guest, click your **Guest** button in the organisation header, then **Leave organisation**. Fractale removes your assignments on the organisation's tensions.
 - **Owners**: an organisation keeps at least one Owner, so the last Owner cannot leave.
 

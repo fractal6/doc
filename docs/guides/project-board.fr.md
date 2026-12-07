@@ -68,12 +68,12 @@ Les deux cases sont décochées par défaut. Modifiez-les dans le formulaire du 
 ## Premiers pas
 
 - **Étape 1** : le coordinateur crée le projet et la colonne **Relecture**, ajoute le rédacteur comme collaborateur et coche **Autoriser les pairs à modifier**.
-- **Étape 2** : le coordinateur crée les étiquettes. Voir [Créer et éditer des labels](../_shorts/help.md#creer-et-editer-des-labels).
+- **Étape 2** : le coordinateur crée les étiquettes. Voir [Créer et éditer des labels](../quick-help.md#org-label).
 - **Étape 3** : chacun vide sa tête en drafts dans **À faire**.
 - **Étape 4** : l'équipe convertit en tensions les drafts qui méritent une discussion et les assigne.
 - **Étape 5** : ensuite, à un rythme régulier, par exemple une fois par semaine, passez le tableau en revue :
     1. Filtrez par assigné et vérifiez que chacun a une ou deux cartes dans **En cours**.
-    2. Déplacez ce qui est fini dans **Terminé** et fermez ces tensions. Voir [Fermer/Rouvrir une tension](../_shorts/help.md#fermerrouvrir-une-tension).
+    2. Déplacez ce qui est fini dans **Terminé** et fermez ces tensions. Voir [Fermer/Rouvrir une tension](../quick-help.md#tension-close).
     3. Convertissez ou supprimez les drafts restants.
     4. Prenez les cartes suivantes dans **À faire**.
 

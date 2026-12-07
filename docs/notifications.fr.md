@@ -94,7 +94,7 @@ Fractale crée une tension **Opérationnel** ouverte dans ce cercle ou ce rôle,
 - **Sur une organisation** : cliquez sur **Ne plus suivre** dans l'en-tête de l'organisation pour ne plus recevoir ses annonces.
 - **Par email** : désactivez **Activer les notifications par e-mail.** ; les notifications restent dans l'application.
 
-En tant que référent, assigné ou coordinateur, vous êtes notifié tant que vous occupez cette place : demandez à être désassigné, ou [quittez le rôle](_shorts/help.md#quitter-un-role).
+En tant que référent, assigné ou coordinateur, vous êtes notifié tant que vous occupez cette place : demandez à être désassigné, ou [quittez le rôle](quick-help.md#role-leave).
 
 ## Invitations et votes
 
