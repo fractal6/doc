@@ -19,7 +19,7 @@ Vous savez déjà comment vous voulez travailler ? [Représentez votre organisat
 
 ## Huit formes en un coup d'œil { #eight-shapes }
 
-Chaque forme est un agencement de cercles, de rôles et d'autorité, indépendant de votre statut juridique. Elles sont classées de la plus simple et centralisée à la plus distribuée.
+Chaque forme est un agencement de cercles, de rôles et d'autorité. Elles sont classées de la plus simple et centralisée à la plus distribuée.
 
 | Forme | Principe | Elle résout | Elle convient à |
 |---|---|---|---|
@@ -51,8 +51,6 @@ Vous gardez la main sur la structure :
 - **Réarranger** : depuis le menu **...** d'un cercle sur la carte **Vue d’ensemble**, vous modifiez son mode et son mandat ou vous l'archivez, et **Déplacer** envoie un rôle ou un cercle sous un autre parent. Voir [Gouvernance](../circle.md#governance) et [Archivage](../circle.md#archiving).
 - **Garder l'historique** : chaque cercle et chaque rôle possède sa [tension de gouvernance](../tension.md#governance-tensions). Tout membre y propose un changement, et un coordinateur clique sur **Publier**.
 
-Chaque structure ci-dessous se termine par un **kit de départ** : les paramètres, cercles, rôles, étiquettes et modèles à créer. [Monter un kit de départ à la main](#first-steps) donne les étapes.
-
 <div class="f6s-legend" aria-label="Légende des schémas">
   <span><i class="f6s-dot f6s-dot-circle"></i> Cercle</span>
   <span><i class="f6s-dot f6s-dot-coord"></i> Rôle Coordinateur</span>
@@ -61,11 +59,11 @@ Chaque structure ci-dessous se termine par un **kit de départ** : les paramètr
 </div>
 
 !!! note "La visibilité est un second choix, à part"
-    Une structure règle la façon dont vos cercles décident. Qui peut voir chaque cercle relève d'un autre réglage : vous pouvez monter chaque structure ci-dessous dans une organisation publique ou privée, et masquer un seul cercle pour les sujets sensibles. Voir [Qui voit quoi](organisation-layout.md#who-sees-what). L'option **Les utilisateurs peuvent rejoindre cette organisation** concerne les organisations publiques.
+    Une structure règle la façon dont vos cercles décident. Qui peut voir chaque cercle relève d'un autre réglage : vous pouvez monter chaque structure ci-dessous dans une organisation publique ou privée, et masquer un seul cercle pour les sujets sensibles. L'option **Les utilisateurs peuvent rejoindre cette organisation** concerne les organisations publiques. Voir [Qui voit quoi](organisation-layout.md#who-sees-what).
 
 ## Les huit formes { #shapes }
 
-Chaque forme ci-dessous montre sa carte de cercles, son principe, le problème qu'elle résout, son coût, sa mise en place dans Fractale et un kit de départ.
+Chaque forme ci-dessous montre sa carte de cercles, son principe, le problème qu'elle résout, son coût et sa mise en place dans Fractale. Elle se termine par un **kit de départ** : les paramètres, cercles, rôles, étiquettes et modèles à créer. [Monter un kit de départ à la main](#first-steps) donne les étapes.
 
 ### Organisation horizontale { #flat }
 
@@ -301,7 +299,7 @@ Des cercles à autorité égale décident par consentement et partagent des memb
 
 - **Résout** : les décisions imposées à ceux qui les appliquent. Une proposition passe dès qu'aucun membre du cercle n'a d'objection argumentée.
 - **Coûte** : chaque décision de politique demande un tour avec tout le cercle, et chaque tour demande un facilitateur.
-- **Changez quand** : un cercle a besoin d'une personne pour trancher les priorités du quotidien. Donnez à ce rôle l'autorité de coordinateur, ou passez le cercle en **Coordinated**.
+- **Changez quand** : un cercle a besoin d'une personne pour trancher les priorités du quotidien. Donnez à un rôle l'autorité de coordinateur et passez le cercle en **Coordinated**.
 
 **Dans Fractale** : chaque cercle fonctionne en **Agile** et chaque rôle est un pair. Fractale n'a pas encore de rôle de lien ou de délégué : pour relier deux cercles, donnez à un membre un rôle de pair dans chacun. Dans un cercle **Agile**, chaque rôle peut publier : convenez de cliquer sur **Publier** après le tour de consentement.
 
@@ -341,7 +339,7 @@ Des contributeurs extérieurs entrent comme invités et gagnent des rôles dans 
 - **Coûte** : une proposition attend les objections avant de passer, et le travail entre groupes « implique une certaine surcharge », selon la seconde référence ci-dessus.
 - **Changez quand** : les mainteneurs d'un groupe ne peuvent plus suivre chaque contribution. Créez un second cercle de groupe et déplacez-y une partie des tensions.
 
-**Dans Fractale** : les membres du comité de pilotage tiennent des rôles de coordinateur dans le cercle racine ; chaque groupe thématique est un cercle **Coordinated** avec un mainteneur coordinateur et des relecteurs pairs. Un coordinateur invite un invité actif sur un rôle : Fractale ne promeut personne de lui-même. Menez un groupe de travail transverse sur un tableau du cercle racine, avec des **Collaborateurs**.
+**Dans Fractale** : les membres du comité de pilotage tiennent des rôles de coordinateur dans le cercle racine ; chaque groupe thématique est un cercle **Coordinated** avec un mainteneur coordinateur et des relecteurs pairs. L'organisation est publique, avec **Les utilisateurs peuvent rejoindre cette organisation** activé : un visiteur clique sur **Rejoindre cette organisation** et arrive comme invité une fois sa demande acceptée par un coordinateur. Un coordinateur invite un invité actif sur un rôle : Fractale ne promeut personne de lui-même. Menez un groupe de travail transverse sur un tableau du cercle racine, avec des **Collaborateurs**.
 
 ??? abstract "Kit de départ : paramètres, cercles et modèles"
 
@@ -384,14 +382,12 @@ Les changements courants, un cercle à la fois :
 | Vous constatez | Vous changez | Détails |
 |---|---|---|
 | Un cercle attend son coordinateur à chaque modification | Passez ce cercle en **Agile** | [Gouvernance](../circle.md#governance) |
-| Une équipe a besoin d'une personne pour trancher les priorités | Donnez à un rôle l'autorité de coordinateur, ou repassez le cercle en **Coordinated** | [Autorité](../circle.md#authority) |
+| Une équipe a besoin d'une personne pour trancher les priorités | Passez le cercle en **Coordinated** et vérifiez qu'un de ses rôles a l'autorité de coordinateur | [Autorité](../circle.md#authority) |
 | Un tableau ne se vide jamais | Créez un cercle pour ce travail et déplacez-y ses tensions | [Avez-vous déjà besoin de cercles ?](organisation-layout.md#when-to-add-circles) |
 | Un cercle abrite deux équipes | Créez un second cercle et envoyez-y une partie des rôles avec **Déplacer** | [Contrats](../tension.md#contracts) |
 | Les personnes d'un même métier sont réparties dans plusieurs équipes | Ajoutez un cercle pour ce métier et donnez-y un second rôle à chacune | [Squads et chapitres](#squads-and-chapters) |
 | Plusieurs cercles ont besoin du même rôle | Définissez-le une fois comme **Modèle de Rôle** | [Modèles de rôles](../circle.md#role-templates) |
 | Un cercle n'a plus de travail | Archivez-le avec **Archiver** ; son historique reste consultable | [Archivage](../circle.md#archiving) |
-
-Fractale consigne chacun de ces changements dans la tension de gouvernance du cercle ou du rôle.
 
 ## Autres structures { #other-structures }
 

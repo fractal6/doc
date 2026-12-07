@@ -60,6 +60,8 @@ Each circle has a visibility:
 
 You choose it when you create a circle. To change it later, right-click the circle on the map and choose **Visibility**; its sub-circles keep their own.
 
+One organisation setting changes it for you: turning **Users can join this organisation** on makes the root circle **Public**. See [Invitations and membership](../invitations.md).
+
 In the scenario, the organisation stays **Private** and **HR** is **Secret**, so salary discussions stay with the people who hold a role in it.
 
 ## Who can change what

@@ -60,6 +60,8 @@ Chaque cercle a une visibilité :
 
 Vous la choisissez à la création du cercle. Pour la changer ensuite, faites un clic droit sur le cercle dans la carte et choisissez **Visibilité** ; ses sous-cercles gardent la leur.
 
+Un paramètre de l'organisation la change pour vous : activer **Les utilisateurs peuvent rejoindre cette organisation** rend le cercle racine **Public**. Voir [Invitations et adhésion](../invitations.md).
+
 Dans le scénario, l'organisation reste **Private** et **RH** est **Secret** : les discussions sur les salaires restent entre les personnes qui y tiennent un rôle.
 
 ## Qui peut modifier quoi

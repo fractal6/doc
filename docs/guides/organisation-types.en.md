@@ -19,7 +19,7 @@ Already know how you want to work? [Map it in Fractale](organisation-layout.md#w
 
 ## Eight shapes at a glance { #eight-shapes }
 
-Each shape is an arrangement of circles, roles and authority, independent of your legal form. They are ordered from the simplest and most centralised to the most distributed.
+Each shape is an arrangement of circles, roles and authority. They are ordered from the simplest and most centralised to the most distributed.
 
 | Shape | How it works | Solves | It fits |
 |---|---|---|---|
@@ -51,8 +51,6 @@ The structure stays yours to change:
 - **Rearrange**: from a circle's **...** menu on the **Overview** map you edit its mode and mandate or archive it, and **Move** sends a role or a circle to another parent. See [Governance](../circle.md#governance) and [Archiving](../circle.md#archiving).
 - **Keep the history**: each circle and each role has its own [governance tension](../tension.md#governance-tensions). Any member proposes a change there, and a Coordinator clicks **Publish**.
 
-Each structure below ends with a **starter kit**: the settings, circles, roles, labels and templates to create. [Build a starter kit by hand](#first-steps) lists the steps.
-
 <div class="f6s-legend" aria-label="Diagram legend">
   <span><i class="f6s-dot f6s-dot-circle"></i> Circle</span>
   <span><i class="f6s-dot f6s-dot-coord"></i> Coordinator role</span>
@@ -61,11 +59,11 @@ Each structure below ends with a **starter kit**: the settings, circles, roles, 
 </div>
 
 !!! note "Visibility is a second, separate choice"
-    A structure sets how your circles decide. Who can see each circle is another setting: you can build any structure below in a public or a private organisation, and hide a single circle for sensitive topics. See [Who sees what](organisation-layout.md#who-sees-what). The **Users can join this organisation** switch applies to public organisations.
+    A structure sets how your circles decide. Who can see each circle is another setting: you can build any structure below in a public or a private organisation, and hide a single circle for sensitive topics. The **Users can join this organisation** switch applies to public organisations. See [Who sees what](organisation-layout.md#who-sees-what).
 
 ## The eight shapes { #shapes }
 
-Each shape below shows its circle map, how it works, the problem it solves, what it costs, how it maps to Fractale, and a starter kit to build it.
+Each shape below shows its circle map, how it works, the problem it solves, what it costs and how it maps to Fractale. It ends with a **starter kit**: the settings, circles, roles, labels and templates to create. [Build a starter kit by hand](#first-steps) lists the steps.
 
 ### Flat organisation { #flat }
 
@@ -301,7 +299,7 @@ Circles with equal authority decide by consent and share members to keep feedbac
 
 - **Solves**: decisions imposed on the people who carry them out. A proposal passes once no member of the circle holds a reasoned objection.
 - **Costs**: each policy decision takes a round with the whole circle, and each round needs a facilitator.
-- **Change it when**: a circle needs one person to settle daily priorities. Give that role Coordinator authority, or switch the circle to **Coordinated**.
+- **Change it when**: a circle needs one person to settle daily priorities. Give one role Coordinator authority and switch the circle to **Coordinated**.
 
 **In Fractale**: each circle runs in **Agile** and each role is a Peer. Fractale has no linking or delegate role yet: to link two circles, give one member a Peer role in both. In an **Agile** circle every role can publish, so agree to click **Publish** after the consent round.
 
@@ -341,7 +339,7 @@ Outside contributors come in as guests and earn roles in topic groups led by a c
 - **Costs**: a proposal waits for objections before it passes, and work across groups "implies a certain amount of overhead", in the words of the second reference above.
 - **Change it when**: the maintainers of a group cannot follow each contribution. Create a second group circle and move part of the tensions there.
 
-**In Fractale**: steering members hold Coordinator roles in the root circle; each topic group is a **Coordinated** circle with a Maintainer as Coordinator and Reviewers as Peers. A Coordinator invites an active Guest onto a role, since Fractale promotes nobody on its own. Run a working group across several groups as a board in the root circle with **Collaborators**.
+**In Fractale**: steering members hold Coordinator roles in the root circle; each topic group is a **Coordinated** circle with a Maintainer as Coordinator and Reviewers as Peers. The organisation is public, with **Users can join this organisation** on: a visitor clicks **Join this organisation** and comes in as a Guest once a Coordinator accepts. A Coordinator invites an active Guest onto a role, since Fractale promotes nobody on its own. Run a working group across several groups as a board in the root circle with **Collaborators**.
 
 ??? abstract "Starter kit: settings, circles and templates"
 
@@ -384,14 +382,12 @@ Typical moves, one circle at a time:
 | You notice | You change | Details |
 |---|---|---|
 | A circle waits on its Coordinator for each edit | Switch that circle to **Agile** | [Governance](../circle.md#governance) |
-| A team needs one person to settle priorities | Give one role Coordinator authority, or switch the circle back to **Coordinated** | [Authority](../circle.md#authority) |
+| A team needs one person to settle priorities | Switch the circle to **Coordinated** and make sure one role in it has Coordinator authority | [Authority](../circle.md#authority) |
 | A board never empties | Create a circle for that work and move its tensions there | [Do you need circles yet?](organisation-layout.md#when-to-add-circles) |
 | A circle holds two teams | Create a second circle and **Move** part of the roles into it | [Contracts](../tension.md#contracts) |
 | People of one craft sit in several teams | Add a circle for the craft and give each person a second role there | [Squads & chapters](#squads-and-chapters) |
 | Several circles need the same role | Define it once as a **Role template** | [Role templates](../circle.md#role-templates) |
 | A circle has no work left | **Archive** it; its history stays readable | [Archiving](../circle.md#archiving) |
-
-Fractale records each of these changes on the governance tension of the circle or role.
 
 ## Other structures { #other-structures }
 
