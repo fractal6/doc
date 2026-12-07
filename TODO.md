@@ -34,5 +34,6 @@ If you want it honoured, the usual fix on a static site is a small script in `ov
 - `llms.txt` for AI assistants.
 - Use `docs/stylesheets/f6-anim.css` in the app welcome page.
 
+- The CRM like exemple ? Or into a blog article from Alice usecase ?
 - where to add simplified view "?v=embed" exist, useful for iframe integration for exemple.
 - improve faq_dev -> introduce a compose and docker file to be able to make the project ready for yunohost and cloudron.

@@ -43,15 +43,15 @@ nav:
     - Design your organisation layout: guides/organisation-layout.md
     - Organisation structures and hierarchies: guides/organisation-types.md
     - Import an organisation: guides/import.md
-  - Features:
+  - Reference:
     - Tensions: tension.md
     - Projects and boards: projects.md
     - Circles, roles and permissions: circle.md
     - Invitations and membership: invitations.md
     - Notifications and email: notifications.md
     - Organisation settings: settings.md
-    - Quick help: _shorts/help.md
-    - Glossary: glossary.md
+  - Quick help: _shorts/help.md
+  - Glossary: glossary.md
   - Developers: faq_dev.md
 
 theme:
@@ -112,10 +112,10 @@ plugins:
             Guides: Guides
             Solo, ideas and projects: Solo, idées et projets
             Run a project with a board: Piloter un projet avec un tableau
-            Design your organisation layout: Concevoir la structure de votre organisation
+            Design your organisation layout: Dessiner votre organisation
             Organisation structures and hierarchies: Structures d'organisation et hiérarchies
             Import an organisation: Importer une organisation
-            Features: Fonctionnalités
+            Reference: Référence
             Tensions: Tensions
             Circles, roles and permissions: Cercles, rôles et permissions
             Projects and boards: Projets et tableaux

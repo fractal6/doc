@@ -1,6 +1,6 @@
 ---
 title: "Developer FAQ: self-hosting backup and troubleshooting"
-description: Developer FAQ for self-hosted Fractale. Back up and import the Dgraph database, free a port already in use, and fix a Webpack syntax error.
+description: Developer FAQ for self-hosted Fractale. Back up and import the Dgraph database, and free a port already in use.
 ---
 
 ## **Backup your data**
@@ -34,9 +34,3 @@ To change the default ports used by [Dgraph](https://dgraph.io/docs/deploy/secur
 - Add the same offset to the port values of `my` and `zero` (in both Dgraph configuration files) and to `port_graphql` and `port_grpc` in the [backend](https://github.com/fractal6/fractal6.go) configuration file `config.toml`.
 
 Note: if you change the port after Dgraph has already run, you may need to remove or change the data path (`_data`).
-
-
-## **Webpack error 'SyntaxError: Unexpected token ;' ?**
-
-Update node to version v14.15 or newer (required by [webpack-cli](https://webpack.js.org/api/cli/)).
-

@@ -95,8 +95,8 @@
         color: var(--md-default-fg-color);
         font-weight: 700;
     }
-    /* Section label (Get started, Guides, Features) */
-    .md-nav--primary .md-nav__item--section { margin: 1.4rem 0 0; }
+    /* Section label (Get started, Guides, Reference) */
+    .md-nav--primary .md-nav__item--section { margin: 1.3rem 0 0; }
     .md-nav--primary .md-nav__item--section > .md-nav__link {
         padding-bottom: 0.3rem;
         font-size: 0.6rem;
@@ -106,6 +106,13 @@
         color: var(--md-default-fg-color--light);
         background: none;
         box-shadow: none;
+    }
+    /* Loose links after the last section (Quick help, Glossary, Developers): a rule and a gap,
+       so they read as their own block and not as the tail of the section above */
+    .md-nav--primary > .md-nav__list > .md-nav__item--section + .md-nav__item:not(.md-nav__item--section) {
+        margin-top: 0.7rem;
+        padding-top: 0.4rem;
+        border-top: 1px solid var(--f6-border);
     }
     /* A section with an index page (Guides) wraps its label link in a container: the link alone
        carries the row (padding, hover, active), so the label stays aligned with the other ones */

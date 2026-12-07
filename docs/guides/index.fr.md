@@ -29,14 +29,14 @@ Chaque guide part d'une situation type, montre comment l'organiser dans Fractale
 
     Pour une équipe qui mène un projet : colonnes, cartes, drafts et revue régulière.
 
--   __[Concevoir la structure de votre organisation](organisation-layout.md)__
+-   __[Dessiner votre organisation](organisation-layout.md)__
 
     /// html | div.f6n-img
         markdown: html
     --8<-- "g-layout.html"
     ///
 
-    Pour dessiner votre propre organigramme : quand utiliser un cercle, un rôle ou un projet, et qui voit quoi.
+    Pour bâtir votre propre organigramme : quand utiliser un cercle, un rôle ou un projet, et qui voit quoi.
 
 -   __[Structures d'organisation et hiérarchies](organisation-types.md)__
 

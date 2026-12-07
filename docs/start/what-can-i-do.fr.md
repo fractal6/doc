@@ -16,7 +16,7 @@ Trouvez par où commencer selon votre objectif, puis vérifiez ce que votre stat
 | Organiser mes propres idées et projets | Une organisation privée | [Solo, idées et projets](../guides/solo.md) |
 | Faire entrer des personnes | Onglet **Membres**, **Inviter des personnes** | [Invitations et adhésion](../invitations.md) |
 | Recevoir moins de notifications | Se désabonner d'une tension, ne plus suivre une organisation | [Notifications et email](../notifications.md) |
-| Cartographier mes équipes et qui fait quoi | Onglet **Vue d’ensemble**, bouton **+** | [Concevoir la structure de votre organisation](../guides/organisation-layout.md) |
+| Cartographier mes équipes et qui fait quoi | Onglet **Vue d’ensemble**, bouton **+** | [Dessiner votre organisation](../guides/organisation-layout.md) |
 | Décider qui voit un cercle | Visibilité du cercle | [Cercles, rôles et permissions](../circle.md) |
 | Décider qui peut modifier un cercle | Autorité du rôle et mode de gouvernance du cercle | [Autorité](../circle.md#authority) |
 | Personnaliser la terminologie ou les paramètres | Onglet **Paramètres** | [Paramètres de l'organisation](../settings.md) |
