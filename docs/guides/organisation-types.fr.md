@@ -107,7 +107,7 @@ Des services sous un même cercle de direction, avec un responsable par service.
 
 --8<-- "s-pyramid.html"
 
-**Principe** : chaque service regroupe les personnes d'un même métier (opérations, commerce, finance, RH) et a un responsable qui assure le lien unique avec la direction et valide les décisions de son périmètre. Références : [Organizational structure](https://en.wikipedia.org/wiki/Organizational_structure) · [Fayolisme](https://en.wikipedia.org/wiki/Fayolism).
+**Principe** : chaque service regroupe les personnes d'un même métier (opérations, commerce, finance, RH) et a un responsable qui assure le lien unique avec la direction et valide les décisions de son périmètre. Références : [Organizational structure](https://en.wikipedia.org/wiki/Organizational_structure) · [Fayolisme](https://en.wikipedia.org/wiki/Fayolism) · [Fayol, 1917](https://fr.wikisource.org/wiki/Administration_industrielle_et_g%C3%A9n%C3%A9rale).
 
 - **Résout** : le doute sur qui décide. Chaque service a un responsable, et chaque demande suit un seul chemin vers le haut.
 - **Coûte** : la première référence ci-dessus nomme le problème typique : une communication « plutôt rigide, qui rend l'organisation lente et peu flexible ».
@@ -143,7 +143,7 @@ Les membres élisent un conseil qui pilote l'organisation, et des cercles d'acti
 
 --8<-- "s-assembly.html"
 
-**Principe** : tous les membres réunis en assemblée générale (un membre, une voix) votent les orientations, les comptes et le conseil d'administration ; le conseil gère les affaires courantes et soutient les équipes d'activité. Références : [Identité coopérative](https://ica.coop/en/cooperatives/cooperative-identity) · [Instances dirigeantes d'une association](https://www.service-public.gouv.fr/particuliers/vosdroits/F1121).
+**Principe** : tous les membres réunis en assemblée générale (un membre, une voix) votent les orientations, les comptes et le conseil d'administration ; le conseil gère les affaires courantes et soutient les équipes d'activité. Références : [Identité coopérative](https://ica.coop/en/cooperatives/cooperative-identity) · [Assemblée générale annuelle](https://en.wikipedia.org/wiki/Annual_general_meeting).
 
 - **Résout** : une organisation qui a plus de membres propriétaires que de personnes pour la gérer. Ils élisent un conseil et votent les grands choix en assemblée.
 - **Coûte** : entre deux assemblées, le conseil décide pour tous les membres, qui dépendent de ses comptes rendus pour suivre.
@@ -182,7 +182,7 @@ Des squads produit livrent en autonomie, et des chapitres métier gardent des pr
 
 --8<-- "s-squads.html"
 
-**Principe** : chaque **Squad** est une petite équipe pluridisciplinaire qui possède une partie du produit (son Product owner ordonne les priorités ; la squad choisit comment construire). Chaque **Chapitre** réunit les personnes d'un même métier entre squads pour harmoniser les pratiques et accompagner les progressions. Références : [Scaling Agile @ Spotify](https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf) · [The Spotify model](https://www.atlassian.com/agile/agile-at-scale/spotify) · [Le Guide Scrum](https://scrumguides.org/scrum-guide.html) · [Matrix management](https://en.wikipedia.org/wiki/Matrix_management).
+**Principe** : chaque **Squad** est une petite équipe pluridisciplinaire qui possède une partie du produit (son Product owner ordonne les priorités ; la squad choisit comment construire). Chaque **Chapitre** réunit les personnes d'un même métier entre squads pour harmoniser les pratiques et accompagner les progressions. Références : [Scaling Agile @ Spotify](https://blog.crisp.se/2012/11/14/henrikkniberg/scaling-agile-at-spotify) · [Le Guide Scrum](https://scrumguides.org/scrum-guide.html) · [Matrix management](https://en.wikipedia.org/wiki/Matrix_management) · [Autonomie à grande échelle chez Spotify](https://doi.org/10.1016/j.jss.2023.111649).
 
 - **Résout** : les équipes produit qui attendent les services spécialisés. Chaque squad réunit les compétences nécessaires pour livrer.
 - **Coûte** : chaque personne appartient à deux groupes et suit deux responsables : le product owner pour le quoi, le responsable de chapitre pour le comment.
@@ -222,7 +222,7 @@ Des équipes de terrain gèrent leur propre travail, et un petit centre de servi
 
 --8<-- "s-teams.html"
 
-**Principe** : la périphérie dirige et le centre sert la périphérie. Chaque équipe locale gère elle-même son planning, ses recrutements et ses clients sans chef, sollicite un centre léger pour l'administratif et s'appuie sur un coach qui conseille sans décider. Références : [Buurtzorg – Our story](https://www.buurtzorg.com/our-story) · [Peach Organization (S3)](https://patterns.sociocracy30.org/peach-organization.html) · [Cell Structure Design](https://betacodex.org/the-betacodex/laws-and-concepts/cell-structure-design) · [Entreprise libérée](https://fr.wikipedia.org/wiki/Entreprise_lib%C3%A9r%C3%A9e).
+**Principe** : la périphérie dirige et le centre sert la périphérie. Chaque équipe locale gère elle-même son planning, ses recrutements et ses clients sans chef, sollicite un centre léger pour l'administratif et s'appuie sur un coach qui conseille sans décider. Références : [Buurtzorg – Our story](https://www.buurtzorg.com/our-story) · [Peach Organization (S3)](https://patterns.sociocracy30.org/peach-organization.html) · [Étude de cas Buurtzorg](https://doi.org/10.1007/s41469-024-00184-y) · [Entreprise libérée](https://fr.wikipedia.org/wiki/Entreprise_lib%C3%A9r%C3%A9e).
 
 - **Résout** : les décisions prises au siège, loin des personnes que les équipes servent. Chaque équipe planifie, recrute et organise son propre travail.
 - **Coûte** : les équipes doivent se ressembler et partager quelques règles. Un membre qui cumule les tâches de gestion devient un chef que personne n'a choisi.
@@ -335,7 +335,7 @@ Des contributeurs extérieurs entrent comme invités et gagnent des rôles dans 
 
 --8<-- "s-community.html"
 
-**Principe** : le travail se fait en public. Chacun peut entrer comme invité pour signaler un bug ou poser une question ; les contributeurs gagnent les rôles de relecteur puis de mainteneur dans les groupes thématiques, la plupart des choix passent par consensus paresseux (`+1` / `0` / `-1`), et seuls les blocages remontent au comité de pilotage. Références : [How the ASF works](https://www.apache.org/foundation/how-it-works/) · [Gouvernance de Kubernetes](https://github.com/kubernetes/community/blob/master/governance.md).
+**Principe** : le travail se fait en public. Chacun peut entrer comme invité pour signaler un bug ou poser une question ; les contributeurs gagnent les rôles de relecteur puis de mainteneur dans les groupes thématiques, la plupart des choix passent par consensus paresseux (`+1` / `0` / `-1`), et seuls les blocages remontent au comité de pilotage. Références : [How the ASF works](https://www.apache.org/foundation/how-it-works/) · [Gouvernance de Kubernetes](https://github.com/kubernetes/community/blob/main/governance.md).
 
 - **Résout** : les personnes qui veulent contribuer sans être recrutées. Elles entrent comme [invités](../glossary.md#guest), puis gagnent un rôle de relecteur ou de mainteneur dans un groupe thématique.
 - **Coûte** : une proposition attend les objections avant de passer, et le travail entre groupes « implique une certaine surcharge », selon la seconde référence ci-dessus.
@@ -402,7 +402,7 @@ Quatre autres structures que vous pouvez rencontrer, avec la structure ci-dessus
 | Matrice | Chaque personne répond à deux responsables, en général fonction et projet | [Squads et chapitres](#squads-and-chapters) : des cercles pour les fonctions, un tableau avec **Collaborateurs** par projet | [Matrix management](https://en.wikipedia.org/wiki/Matrix_management) |
 | Équipe d'équipes | Plusieurs petites équipes construisent un même produit avec un seul product owner et un backlog partagé | [Squads et chapitres](#squads-and-chapters) : un cercle produit contenant des cercles d'équipe **Agile** et un tableau backlog partagé | [LeSS](https://less.works/less/framework) |
 | Team Topologies | Des équipes produit soutenues par des équipes plateforme, facilitation et spécialistes | [Équipes autonomes](#self-managing-teams) : les équipes produit sont les cercles d'équipe, l'équipe plateforme le centre de services et l'équipe de facilitation le cercle Coaching ; une équipe de spécialistes a son propre cercle | [Team Topologies](https://teamtopologies.com/key-concepts) |
-| Fédération | Des organisations indépendantes envoient des délégués dans une instance commune à périmètre limité | [Façon sociocratie](#sociocracy) : un cercle par organisation membre plus un cercle des délégués | [Delegate Circle](https://patterns.sociocracy30.org/delegate-circle.html) |
+| Fédération | Des organisations indépendantes envoient des délégués dans une instance commune à périmètre limité | [Façon sociocratie](#sociocracy) : un cercle par organisation membre plus un cercle des délégués | [Delegate Circle](https://patterns.sociocracy30.org/delegate-circle.html) · [Fractal Organization](https://patterns.sociocracy30.org/fractal-organization.html) |
 
 ## Monter un kit de départ à la main { #first-steps }
 

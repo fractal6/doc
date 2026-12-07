@@ -75,6 +75,7 @@ Fractale draws on:
 - [Sociocracy](https://en.wikipedia.org/wiki/Sociocracy){:target="_blank"}
 - [Teal organisations](https://reinventingorganisationswiki.com){:target="_blank"}
 - [Stigmergy](https://wiki.p2pfoundation.net/Stigmergy){:target="_blank"}
+- The [Agile Manifesto](https://agilemanifesto.org/){:target="_blank"} and its [principles](https://agilemanifesto.org/principles.html){:target="_blank"}, such as self-organising teams
 - Collaborative developer tools such as [GitLab](https://en.wikipedia.org/wiki/GitLab){:target="_blank"} and [GitHub](https://github.com){:target="_blank"}
 - Living organisms: autonomous yet interdependent organs that serve a common purpose and adapt to tensions
 - Real-life experience

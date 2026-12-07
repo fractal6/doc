@@ -107,7 +107,7 @@ Departments under one leadership circle, with one manager per department.
 
 --8<-- "s-pyramid.html"
 
-**How it works**: each department groups the people of one speciality (operations, sales, finance, HR) and has one head who links it to leadership and approves decisions inside the unit. Reference: [Organizational structure](https://en.wikipedia.org/wiki/Organizational_structure) · [Fayolism](https://en.wikipedia.org/wiki/Fayolism).
+**How it works**: each department groups the people of one speciality (operations, sales, finance, HR) and has one head who links it to leadership and approves decisions inside the unit. References: [Organizational structure](https://en.wikipedia.org/wiki/Organizational_structure) · [Fayolism](https://en.wikipedia.org/wiki/Fayolism) · [Fayol, 1917 (in French)](https://fr.wikisource.org/wiki/Administration_industrielle_et_g%C3%A9n%C3%A9rale).
 
 - **Solves**: doubt about who decides. Each department has one head, and each request follows one path up.
 - **Costs**: the first reference above names the typical problem: communication "can be rather rigid, making the organization slow and inflexible".
@@ -143,7 +143,7 @@ Members elect a board that steers the organisation, and activity circles run the
 
 --8<-- "s-assembly.html"
 
-**How it works**: all members meet in a general assembly (one member, one vote) to approve accounts, bylaws and the elected board; the board handles ongoing decisions and coordinates activity teams. References: [Cooperative Identity](https://ica.coop/en/cooperatives/cooperative-identity) · [Associations – governing bodies](https://www.service-public.gouv.fr/particuliers/vosdroits/F1121).
+**How it works**: all members meet in a general assembly (one member, one vote) to approve accounts, bylaws and the elected board; the board handles ongoing decisions and coordinates activity teams. References: [Cooperative Identity](https://ica.coop/en/cooperatives/cooperative-identity) · [Annual general meeting](https://en.wikipedia.org/wiki/Annual_general_meeting).
 
 - **Solves**: an organisation owned by more members than can run it. They elect a board and vote on the main choices in assembly.
 - **Costs**: between two assemblies the board decides for all members, who depend on its reports to follow.
@@ -182,7 +182,7 @@ Product squads ship on their own, and craft chapters keep standards shared acros
 
 --8<-- "s-squads.html"
 
-**How it works**: each **Squad** is a small multidisciplinary team owning a product area (its Product owner orders priorities; the squad decides how to build). Each **Chapter** groups people of the same craft across squads to share practices, tooling and mentoring. References: [Scaling Agile @ Spotify](https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf) · [The Spotify model](https://www.atlassian.com/agile/agile-at-scale/spotify) · [The Scrum Guide](https://scrumguides.org/scrum-guide.html) · [Matrix management](https://en.wikipedia.org/wiki/Matrix_management).
+**How it works**: each **Squad** is a small multidisciplinary team owning a product area (its Product owner orders priorities; the squad decides how to build). Each **Chapter** groups people of the same craft across squads to share practices, tooling and mentoring. References: [Scaling Agile @ Spotify](https://blog.crisp.se/2012/11/14/henrikkniberg/scaling-agile-at-spotify) · [The Scrum Guide](https://scrumguides.org/scrum-guide.html) · [Matrix management](https://en.wikipedia.org/wiki/Matrix_management) · [Scaled autonomy at Spotify](https://doi.org/10.1016/j.jss.2023.111649).
 
 - **Solves**: product teams that wait on specialist departments. Each squad holds the skills it needs to ship.
 - **Costs**: each person sits in two groups and follows two leads: the product owner for what to build, the chapter lead for how.
@@ -222,7 +222,7 @@ Frontline teams run their own work, and a small service centre supports them on 
 
 --8<-- "s-teams.html"
 
-**How it works**: the periphery leads and the centre serves. Each local team runs its own planning, hiring and operations without a manager, asks a lean service centre for shared admin, and calls on a coach who advises without authority. References: [Buurtzorg – Our story](https://www.buurtzorg.com/our-story) · [Peach Organization (S3)](https://patterns.sociocracy30.org/peach-organization.html) · [Cell Structure Design](https://betacodex.org/the-betacodex/laws-and-concepts/cell-structure-design).
+**How it works**: the periphery leads and the centre serves. Each local team runs its own planning, hiring and operations without a manager, asks a lean service centre for shared admin, and calls on a coach who advises without authority. References: [Buurtzorg – Our story](https://www.buurtzorg.com/our-story) · [Peach Organization (S3)](https://patterns.sociocracy30.org/peach-organization.html) · [Buurtzorg case study](https://doi.org/10.1007/s41469-024-00184-y).
 
 - **Solves**: decisions taken at head office, far from the people the teams serve. Each team plans, hires and organises its own work.
 - **Costs**: the teams need to look alike and to share a few rules. A member who collects the admin duties turns into a manager nobody chose.
@@ -335,7 +335,7 @@ Outside contributors come in as guests and earn roles in topic groups led by a c
 
 --8<-- "s-community.html"
 
-**How it works**: work happens in the open. Anyone can join as a Guest to report issues or ask questions; contributors earn Reviewer and Maintainer roles inside topic working groups, most choices pass by lazy consensus (`+1` / `0` / `-1`), and only deadlocks escalate to the steering committee. References: [How the ASF works](https://www.apache.org/foundation/how-it-works/) · [Kubernetes governance](https://github.com/kubernetes/community/blob/master/governance.md).
+**How it works**: work happens in the open. Anyone can join as a Guest to report issues or ask questions; contributors earn Reviewer and Maintainer roles inside topic working groups, most choices pass by lazy consensus (`+1` / `0` / `-1`), and only deadlocks escalate to the steering committee. References: [How the ASF works](https://www.apache.org/foundation/how-it-works/) · [Kubernetes governance](https://github.com/kubernetes/community/blob/main/governance.md).
 
 - **Solves**: people who want to contribute without being hired. They enter as [Guests](../glossary.md#guest), then earn a Reviewer or a Maintainer role in a topic group.
 - **Costs**: a proposal waits for objections before it passes, and work across groups "implies a certain amount of overhead", in the words of the second reference above.
@@ -402,7 +402,7 @@ Four more structures you may hear about, with the closest structure above for ea
 | Matrix | Each person answers to two managers, usually a functional head and a project lead | [Squads & chapters](#squads-and-chapters): circles for functions, one board with **Collaborators** per project | [Matrix management](https://en.wikipedia.org/wiki/Matrix_management) |
 | Team of teams | Several small teams build one product with one product owner and one shared backlog | [Squads & chapters](#squads-and-chapters): one product circle holding **Agile** team circles and one shared backlog board | [LeSS](https://less.works/less/framework) |
 | Team Topologies | Delivery teams supported by platform, enabling and specialist teams with fixed interaction modes | [Self-managing teams](#self-managing-teams): the delivery teams are the team circles, the platform team is the service centre and the enabling team is the Coaching circle; a specialist team gets a circle of its own | [Team Topologies](https://teamtopologies.com/key-concepts) |
-| Federation | Independent organisations send delegates to a shared body with limited scope | [Sociocracy-style](#sociocracy): one circle per member organisation plus a delegate circle | [Delegate Circle](https://patterns.sociocracy30.org/delegate-circle.html) |
+| Federation | Independent organisations send delegates to a shared body with limited scope | [Sociocracy-style](#sociocracy): one circle per member organisation plus a delegate circle | [Delegate Circle](https://patterns.sociocracy30.org/delegate-circle.html) · [Fractal Organization](https://patterns.sociocracy30.org/fractal-organization.html) |
 
 ## Build a starter kit by hand { #first-steps }
 

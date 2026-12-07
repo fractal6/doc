@@ -75,6 +75,7 @@ Fractale s'inspire de :
 - La [sociocratie](https://fr.wikipedia.org/wiki/Sociocratie){:target="_blank"}
 - L'[organisation opale](https://reinventingorganisationswiki.com){:target="_blank"} (ou « sarcelle »)
 - La [stigmergie](https://wiki.p2pfoundation.net/Stigmergy){:target="_blank"}
+- Le [Manifeste agile](https://agilemanifesto.org/iso/fr/manifesto.html){:target="_blank"} et ses [principes](https://agilemanifesto.org/iso/fr/principles.html){:target="_blank"}, comme les équipes auto-organisées
 - Les outils collaboratifs pour développeurs tels que [GitLab](https://fr.wikipedia.org/wiki/GitLab){:target="_blank"} et [GitHub](https://github.com){:target="_blank"}
 - Les organismes vivants : des organes autonomes mais interdépendants, qui servent un but commun et s'adaptent aux tensions
 - L'expérience de la vie réelle
