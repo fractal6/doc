@@ -17,7 +17,7 @@ Un projet Fractale est le tableau kanban de votre équipe : des colonnes de cart
 
 ## Le scénario
 
-Une petite agence web travaille dans un cercle **Web** qui compte trois rôles : un [coordinateur](../glossary.md#coordinator) et deux [pairs](../glossary.md#peer). Un rédacteur indépendant travaille avec eux comme [invité](../glossary.md#guest). L'équipe mène le projet **Refonte du site** sur un seul tableau, avec une colonne **Relecture** ajoutée aux colonnes par défaut.
+Une petite agence web travaille dans un cercle **Web** qui compte trois rôles : un [coordinateur](../glossary.md#coordinator) et deux [pairs](../glossary.md#peer). Un rédacteur indépendant travaille avec eux comme [invité](../glossary.md#guest). L'équipe mène le projet **Refonte du site** sur un seul tableau, en quatre colonnes : **À faire**, **En cours**, **Relecture** et **Terminé**.
 
 ```mermaid
 graph LR
@@ -30,7 +30,7 @@ graph LR
 
 ## Mener le projet
 
-1. **Créez-le dans un cercle.** Cliquez sur le cercle **Web** de la carte, ouvrez l'onglet **Projets** et cliquez sur **Nouveau projet** (vous devez être coordinateur de ce cercle, ou propriétaire). Donnez-lui un **Nom** et une **Description**.
+1. **Créez-le dans un cercle.** Dans l'onglet **Vue d’ensemble**, cliquez sur le cercle **Web**, ouvrez l'onglet **Projets** et cliquez sur **Nouveau projet** (vous devez être coordinateur de ce cercle, ou propriétaire). Donnez-lui un **Nom** et une **Description**.
 2. **Choisissez les colonnes.** Sous **Colonnes**, la valeur par défaut est **Kanban simple** (**À faire**, **En cours**, **Terminé**) ; le même menu liste vos modèles de projet. Renommez, réordonnez ou supprimez des colonnes, ajoutez **Relecture** avec **Ajouter une colone**, puis cliquez sur **Créer**.
 3. **Ajoutez des tensions comme cartes.** Sur le tableau, cliquez sur **Ajouter des tensions au projet**, ou sur **Ajouter des tensions ici** dans le menu d'une colonne, et choisissez des tensions existantes.
 4. **Notez des drafts.** Cliquez sur **+** dans l'en-tête d'une colonne, tapez un titre et appuyez sur **Entrée**. Un draft est une carte sans fil de discussion ; quand il lui en faut un, ouvrez son menu (**...**) et choisissez **Convertir le draft en tension**.
@@ -42,9 +42,9 @@ Le détail des colonnes, des cartes et des modèles est dans [Projets et tableau
 
 ## Qui peut modifier le tableau
 
-| Qui | Comment elles obtiennent l'accès |
+| Qui | Comment ils obtiennent l'accès |
 |---|---|
-| Les coordinateurs des cercles liés, et le [propriétaire](../glossary.md#owner) | Toujours |
+| Les coordinateurs du cercle du projet, et le [propriétaire](../glossary.md#owner) | Toujours |
 | Les **Collaborateurs** | Ajoutés par leur nom dans le formulaire du projet ou les **Paramètres du projet** |
 | Les membres qui tiennent un rôle | **Autoriser les pairs à modifier** est coché |
 | Les [invités](../glossary.md#guest) | **Autoriser les invités à modifier** est coché |
@@ -55,7 +55,7 @@ Les deux cases sont décochées par défaut. Modifiez-les dans le formulaire du 
 
 | Réglage | Où | Valeur |
 |---|---|---|
-| Cercle | Onglet **Vue d’ensemble** | **Web**, gouvernance **Coordinated** |
+| Cercle | Onglet **Vue d’ensemble** | **Web**, avec un rôle de coordinateur et deux rôles de pair |
 | Colonnes | Formulaire **Nouveau projet** | **Kanban simple** plus **Relecture** |
 | Collaborateurs | Formulaire **Nouveau projet** | Le rédacteur indépendant |
 | **Autoriser les pairs à modifier** | **Permissions** | Coché, pour que les deux pairs puissent déplacer les cartes |
@@ -63,7 +63,7 @@ Les deux cases sont décochées par défaut. Modifiez-les dans le formulaire du 
 | Étiquettes | Onglet **Paramètres**, **Etiquettes** | `design`, `contenu`, `bug` |
 
 !!! tip "Un tableau en feuille de route"
-    Les colonnes sont du texte libre : un second tableau avec une colonne par trimestre fait une feuille de route. Enregistrez ces colonnes dans **Paramètres**, **Modèles de Projets** pour les réutiliser dans les sous-cercles.
+    Les colonnes portent le nom que vous voulez : un second tableau avec une colonne par trimestre fait une feuille de route. Pour retrouver ces colonnes à la création d'un autre projet, enregistrez-les comme modèle dans l'onglet **Paramètres**, **Modèles de Projets**.
 
 ## Premiers pas
 

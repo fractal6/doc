@@ -17,7 +17,7 @@ A Fractale project is your team's kanban board: columns of cards, where each car
 
 ## The scenario
 
-A small web agency works in a **Web** circle that holds three roles: one [Coordinator](../glossary.md#coordinator) and two [Peers](../glossary.md#peer). A freelance copywriter works with them as a [Guest](../glossary.md#guest). The team runs the **Website redesign** project on one board, with a **Review** column added to the default layout.
+A small web agency works in a **Web** circle that holds three roles: one [Coordinator](../glossary.md#coordinator) and two [Peers](../glossary.md#peer). A freelance copywriter works with them as a [Guest](../glossary.md#guest). The team runs the **Website redesign** project on one board, in four columns: **Todo**, **In Progress**, **Review** and **Done**.
 
 ```mermaid
 graph LR
@@ -30,7 +30,7 @@ graph LR
 
 ## Run the project
 
-1. **Create it in a circle.** Click the **Web** circle on the map, open the **Projects** tab and click **New project** (you must be a Coordinator of that circle, or the Owner). Give it a **Name** and a **Description**.
+1. **Create it in a circle.** In the **Overview** tab, click the **Web** circle, open the **Projects** tab and click **New project** (you must be a Coordinator of that circle, or the Owner). Give it a **Name** and a **Description**.
 2. **Pick the columns.** Under **Column layout**, the default is **Simple Kanban** (**Todo**, **In Progress**, **Done**); the same menu lists your project templates. Rename, reorder or remove columns, add **Review** with **Add a column**, then click **Create**.
 3. **Add tensions as cards.** On the board, click **Add tensions to project**, or **Add tensions here** in a column menu, and pick existing tensions.
 4. **Capture drafts.** Click **+** in a column header, type a title and press **Enter**. A draft is a card without a thread; when it needs one, open its menu (**...**) and choose **Convert draft to tension**.
@@ -44,7 +44,7 @@ Details on columns, cards and templates are in [Projects and boards](../projects
 
 | Who | How they get access |
 |---|---|
-| Coordinators of the linked circles, and the [Owner](../glossary.md#owner) | Always |
+| Coordinators of the project's circle, and the [Owner](../glossary.md#owner) | Always |
 | **Collaborators** | Added by name in the project form or the **Project settings** |
 | Members who hold a role | **Allow peers to edit** is ticked |
 | [Guests](../glossary.md#guest) | **Allow guests to edit** is ticked |
@@ -55,7 +55,7 @@ Both boxes are off by default. Change them in the project form, or in **Project 
 
 | Setting | Where | Value |
 |---|---|---|
-| Circle | **Overview** tab | **Web**, governance **Coordinated** |
+| Circle | **Overview** tab | **Web**, with one Coordinator role and two Peer roles |
 | Column layout | **New project** form | **Simple Kanban** plus **Review** |
 | Collaborators | **New project** form | The freelance copywriter |
 | **Allow peers to edit** | **Permissions** | On, so the two Peers can move cards |
@@ -63,7 +63,7 @@ Both boxes are off by default. Change them in the project form, or in **Project 
 | Labels | **Settings** tab, **Labels** | `design`, `content`, `bug` |
 
 !!! tip "A roadmap board"
-    Columns are free text, so a second board with one column per quarter makes a roadmap. Save the layout in **Settings**, **Project templates** to reuse it in the sub-circles.
+    Columns take any name, so a second board with one column per quarter makes a roadmap. To get these columns back when you create another project, save them as a template in the **Settings** tab, **Project templates**.
 
 ## First steps
 
