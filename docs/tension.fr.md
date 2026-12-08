@@ -19,7 +19,12 @@ Un fil de discussion adressé à un [cercle](glossary.md#circle) ou à un [rôle
 « Quelque chose me bloque : j'ouvre une tension et je l'adresse au cercle concerné. Deux collègues répondent, nous trouvons une solution, et la tension est fermée. »
 { .f6a-story }
 
-Une tension désigne l'écart entre là où vous êtes et là où vous voulez être. Pour en ouvrir une, cliquez sur le bouton **+** de la carte **Vue d’ensemble**, cliquez sur **+ Tension** dans l'onglet **Tensions**, ou ouvrez n'importe quel cercle ou rôle et adressez-lui une tension. Vous pouvez aussi ouvrir une tension en envoyant un email à un cercle ou à un rôle – voir [Ouvrir une tension par email](notifications.md#email-to-circle). Pour gagner du temps sur les sujets récurrents, les [coordinateurs](circle.md#coordinator) peuvent préremplir le formulaire avec des **Modèles de Tensions** réutilisables dans **Paramètres** → **Modèles de Tensions** (et [les partager avec les sous-cercles](settings.md#templates)).
+!!! tip "Le mot « tension »"
+    Une tension désigne l'écart entre là où vous êtes et là où vous voulez être : quelque chose à améliorer. Si le mot ne convient pas à votre équipe, un [propriétaire](circle.md#owner) peut le renommer dans toute l'organisation (*Ticket*, *Sujet*, *Proposition*…) : voir [Terminologie](settings.md#terminology).
+
+    Le mot vient de l'[holacratie](glossary.md#holacracy), dont la [constitution](https://www.holacracy.org/constitution/5-0/){:target="_blank"} appelle « Tension » chaque écart entre la réalité d'un rôle et son potentiel. Fractale a repris le mot pour son sens physique : une force entre deux points, qui met les choses en mouvement. L'image vaut pour une tâche comme pour une question ou une annonce, et Fractale s'en sert pour tous ses fils de discussion, sans autre affiliation à l'holacratie.
+
+Pour ouvrir une tension, cliquez sur le bouton **+** de la carte **Vue d’ensemble**, cliquez sur **+ Tension** dans l'onglet **Tensions**, ou ouvrez n'importe quel cercle ou rôle et adressez-lui une tension. Vous pouvez aussi ouvrir une tension en envoyant un email à un cercle ou à un rôle – voir [Ouvrir une tension par email](notifications.md#email-to-circle). Pour gagner du temps sur les sujets récurrents, les [coordinateurs](circle.md#coordinator) peuvent préremplir le formulaire avec des **Modèles de Tensions** réutilisables dans **Paramètres** → **Modèles de Tensions** (et [les partager avec les sous-cercles](settings.md#templates)).
 
 ## Les cinq types { #types }
 

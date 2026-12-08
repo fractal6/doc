@@ -19,7 +19,12 @@ A discussion thread sent to a [circle](glossary.md#circle) or a [role](glossary.
 “Something is blocking me, so I open a tension and send it to the circle in charge. Two colleagues reply, we agree on a fix, and the tension is closed.”
 { .f6a-story }
 
-A tension is the gap between where you are and where you want to be. To open one, click the **+** button on the **Overview** map, click **+ Tension** in the **Tensions** tab, or open any circle or role and send it a tension. You can also open a tension by sending an email to a circle or role – see [Open a tension by email](notifications.md#email-to-circle). To save time on recurring topics, [Coordinators](circle.md#coordinator) can pre-fill the form with reusable **Tension templates** in **Settings** → **Tension templates** (and [share them with sub-circles](settings.md#templates)).
+!!! tip "The word “tension”"
+    A tension is the gap between where you are and where you want to be: something to improve. If the word does not suit your team, an [Owner](circle.md#owner) can rename it across the organisation (*Ticket*, *Topic*, *Proposal*…): see [Terminology](settings.md#terminology).
+
+    The word comes from [Holacracy](glossary.md#holacracy), whose [constitution](https://www.holacracy.org/constitution/5-0/){:target="_blank"} calls each gap between a role's current reality and its potential a “Tension”. Fractale took up the word for its physical meaning: a force between two points that sets things in motion. The image fits a task as well as a question or an announcement, so Fractale uses it for all its discussion threads, with no other affiliation to Holacracy.
+
+To open a tension, click the **+** button on the **Overview** map, click **+ Tension** in the **Tensions** tab, or open any circle or role and send it a tension. You can also open a tension by sending an email to a circle or role – see [Open a tension by email](notifications.md#email-to-circle). To save time on recurring topics, [Coordinators](circle.md#coordinator) can pre-fill the form with reusable **Tension templates** in **Settings** → **Tension templates** (and [share them with sub-circles](settings.md#templates)).
 
 ## The five types { #types }
 
