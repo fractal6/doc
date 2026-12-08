@@ -37,7 +37,7 @@ Une personne qui a rejoint l'organisation mais ne tient aucun rôle. Un invité 
 
 ### Mandat { #mandate }
 
-La fiche de poste d'un cercle ou d'un rôle, appelée *mandat* : sa raison d'être, ses responsabilités, les domaines qu'il contrôle et ses politiques. Voir [Rôles](circle.md#roles).
+La page de présentation d'un cercle ou d'un rôle, appelée *mandat* : à quoi il sert et ce que l'on peut en attendre. Voir [Mandat](circle.md#mandate).
 
 ### Membre { #member }
 

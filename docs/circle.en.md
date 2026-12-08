@@ -13,7 +13,7 @@ Circles, roles and permissions decide who sees what and who can change what: a [
 
 ## Circles { #circles }
 
-A circle is a space that organises roles, policies and sub-circles around a common purpose.
+A circle is a space that organises roles, policies and sub-circles around a common purpose. That purpose is set out in its [mandate](#mandate).
 
 A circle and all its sub-circles form a [branch](glossary.md#branch). Some things apply to a whole branch: an [**Alert**](tension.md#types), [archiving](#archiving), and the [labels and templates](settings.md#templates) shared with sub-circles.
 
@@ -29,13 +29,7 @@ The visibility of a circle also applies to the roles directly inside it, but not
 
 A ***role*** is a responsibility a person holds on behalf of the organisation, as defined by [Holacracy](https://github.com/holacracyone){:target="_blank"}. Whoever holds a role is its [lead link](glossary.md#lead-link).
 
-A role is described by its [mandate](glossary.md#mandate): a name and up to five sections (a circle uses the same sections):
-
-1. **Purpose**: what the role is for.
-2. **Domains**: things the role alone controls, such as assets, resources or processes.
-3. **Accountabilities**: ongoing activities the role takes care of, for other roles or for its purpose.
-4. **Policies**: principles and guidelines that govern the role, including grants and limits of authority on its domains.
-5. **Rules**: concrete conditions that translate policies into what is allowed, forbidden or required, adjustable without changing the policy itself.
+What a role does is set out in its [mandate](#mandate).
 
 ### Open roles { #open-roles }
 
@@ -45,9 +39,27 @@ To fill an open role, a [Coordinator](#coordinator) (or [Owner](#owner)) opens i
 
 ### Role templates { #role-templates }
 
-[Coordinators](#coordinator) and [Owners](#owner) can define reusable roles in **Settings** → **Role templates** (name, colour, short description, authority and mandate).
+[Coordinators](#coordinator) and [Owners](#owner) can define reusable roles in **Settings** → **Role templates** (name, colour, short description, authority and [mandate](#mandate)).
 
 Templates defined in a circle are available in that circle and all of its sub-circles when you create a role. See [Organisation settings](settings.md#templates).
+
+## Mandate { #mandate }
+
+A mandate is the page that introduces a circle or a role, its “README”: what a newcomer reads to know what it is for and what to expect from it.
+
+One sentence is enough to start: the **Purpose**. The other sections are optional; add one (**Add accountabilities**, **Add domains**…) when the same question keeps coming back.
+
+| Section | The question it answers |
+|---|---|
+| **Purpose** | What is this circle or role for? |
+| **Accountabilities** | What can we expect from it, on an ongoing basis? |
+| **Domains** | What does it alone control, and what should we ask it about first? |
+| **Policies** | Which principles guide it, and how may others use its domains? |
+| **Rules** | In practice, what is allowed, forbidden or required? |
+
+These sections make the organisation readable: everyone finds the answer in the same place, without asking around. And the mandate belongs to the group: a member [proposes a change](tension.md#governance-tensions), a Coordinator publishes it, and every revision stays available.
+
+To read a mandate, click the circle or role on the **Overview** map. Your organisation can give it another name (*Charter*, *Readme*…): see [Terminology](settings.md#terminology).
 
 ## Membership
 

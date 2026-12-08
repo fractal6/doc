@@ -27,7 +27,7 @@ Circles add hierarchy, and hierarchy adds complexity, for a team as much as for 
 “We start with one circle for the whole organisation. We add a circle for each team, then the roles inside, and each of us takes a role.”
 { .f6a-story }
 
-The organisation is the root circle. It holds sub-circles and roles, and each sub-circle can hold its own. Each circle and role has a [mandate](../glossary.md#mandate): its purpose, its accountabilities and what it controls.
+The organisation is the root circle. It holds sub-circles and roles, and each sub-circle can hold its own. Each circle and role has a [mandate](../glossary.md#mandate): the page that introduces it, saying what it is for and what to expect from it.
 
 A circle is **Public**, **Private** or **Secret**, which sets who can see it; see [Circles, roles and permissions](../circle.md).
 
@@ -38,7 +38,7 @@ Coming from other tools:
 | An issue, a ticket or an email thread | A tension |
 | A team, a group | A circle |
 | A hat someone wears | A role |
-| A job description | A mandate |
+| A README, a job description | A mandate |
 | A team admin | A [coordinator](../glossary.md#coordinator) |
 
 ## Tensions

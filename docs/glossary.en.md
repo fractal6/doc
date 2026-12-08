@@ -41,7 +41,7 @@ The person who holds a role and carries its mandate, called a *lead link* (on a 
 
 ### Mandate { #mandate }
 
-The job description of a circle or a role, called a *mandate*: its purpose, its accountabilities, the domains it controls and its policies. See [Roles](circle.md#roles).
+The page that introduces a circle or a role, called a *mandate*: what it is for and what to expect from it. See [Mandate](circle.md#mandate).
 
 ### Member { #member }
 

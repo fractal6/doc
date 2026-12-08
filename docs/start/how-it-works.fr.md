@@ -27,7 +27,7 @@ Les cercles ajoutent de la hiérarchie, et la hiérarchie ajoute de la complexit
 « Nous partons d'un seul cercle pour toute l'organisation. Nous ajoutons un cercle par équipe, puis les rôles à l'intérieur, et chacun prend un rôle. »
 { .f6a-story }
 
-L'organisation est le cercle racine. Elle contient des sous-cercles et des rôles, et chaque sous-cercle peut avoir les siens. Chaque cercle et chaque rôle a un [mandat](../glossary.md#mandate) : sa raison d'être, ses responsabilités et ce qu'il contrôle.
+L'organisation est le cercle racine. Elle contient des sous-cercles et des rôles, et chaque sous-cercle peut avoir les siens. Chaque cercle et chaque rôle a un [mandat](../glossary.md#mandate) : sa page de présentation, qui dit à quoi il sert et ce que l'on peut en attendre.
 
 Un cercle est **Public**, **Private** ou **Secret**, ce qui détermine qui peut le voir ; voir [Cercles, rôles et permissions](../circle.md).
 
@@ -38,7 +38,7 @@ Si vous venez d'autres outils :
 | Un ticket, une issue ou un fil d'emails | Une tension |
 | Une équipe, un groupe | Un cercle |
 | Une casquette que l'on porte | Un rôle |
-| Une fiche de poste | Un mandat |
+| Un README, une fiche de poste | Un mandat |
 | Un responsable d'équipe | Un [coordinateur](../glossary.md#coordinator) |
 
 ## Les tensions

@@ -13,7 +13,7 @@ Les cercles, les rôles et les permissions décident qui voit quoi et qui peut m
 
 ## Cercles { #circles }
 
-Un cercle est un espace qui organise des rôles, des politiques et des sous-cercles autour d'une raison d'être commune.
+Un cercle est un espace qui organise des rôles, des politiques et des sous-cercles autour d'une raison d'être commune. Cette raison d'être s'inscrit dans son [mandat](#mandate).
 
 Un cercle et tous ses sous-cercles forment une [branche](glossary.md#branch). Certaines choses s'appliquent à toute une branche : une [**Alerte**](tension.md#types), l'[archivage](#archiving), ainsi que les [étiquettes et modèles](settings.md#templates) partagés avec les sous-cercles.
 
@@ -29,13 +29,7 @@ La visibilité d'un cercle s'applique aussi aux rôles qui sont directement deda
 
 Un ***rôle*** est une responsabilité qu'une personne tient au nom de l'organisation, selon la définition d'[Holacracy](https://github.com/holacracyone){:target="_blank"}. La personne qui tient un rôle en est le [référent](glossary.md#lead-link).
 
-Un rôle est décrit par son [mandat](glossary.md#mandate) : un nom et jusqu'à cinq rubriques (un cercle utilise les mêmes rubriques) :
-
-1. **Raison d’être** : ce à quoi sert le rôle.
-2. **Domaines** : ce que le rôle est seul à contrôler, comme des biens, des ressources ou des processus.
-3. **Responsabilités** : des activités continues dont le rôle s'occupe, pour d'autres rôles ou pour sa raison d'être.
-4. **Politiques** : les principes et directives qui gouvernent le rôle, y compris les délégations et limites d'autorité sur ses domaines.
-5. **Règles** : des conditions concrètes qui traduisent les politiques en ce qui est autorisé, interdit ou requis, ajustables sans modifier la politique elle-même.
+Ce qu'un rôle fait s'inscrit dans son [mandat](#mandate).
 
 ### Rôles ouverts { #open-roles }
 
@@ -45,9 +39,27 @@ Pour pourvoir un rôle ouvert, un [coordinateur](#coordinator) (ou un [propriét
 
 ### Modèles de rôles { #role-templates }
 
-Les [coordinateurs](#coordinator) et les [propriétaires](#owner) peuvent définir des rôles réutilisables dans **Paramètres** → **Modèles de Rôles** (nom, couleur, courte description, autorité et mandat).
+Les [coordinateurs](#coordinator) et les [propriétaires](#owner) peuvent définir des rôles réutilisables dans **Paramètres** → **Modèles de Rôles** (nom, couleur, courte description, autorité et [mandat](#mandate)).
 
 Les modèles définis dans un cercle sont disponibles dans ce cercle et tous ses sous-cercles quand vous créez un rôle. Voir [Paramètres de l'organisation](settings.md#templates).
+
+## Mandat { #mandate }
+
+Le mandat est la page de présentation d'un cercle ou d'un rôle, son « README » : ce qu'un nouveau venu lit pour savoir à quoi il sert et ce qu'il peut en attendre.
+
+Une phrase suffit pour commencer : la **Raison d’être**. Les autres rubriques sont facultatives ; ajoutez-en une (**Ajouter des responsabilités**, **Ajouter des domaines**…) quand la même question revient souvent.
+
+| Rubrique | La question à laquelle elle répond |
+|---|---|
+| **Raison d’être** | À quoi sert ce cercle ou ce rôle ? |
+| **Responsabilités** | Que peut-on en attendre, de façon continue ? |
+| **Domaines** | Qu'est-ce qu'il est seul à contrôler, et pour quoi faut-il lui demander d'abord ? |
+| **Politiques** | Quels principes le guident, et comment les autres peuvent-ils utiliser ses domaines ? |
+| **Règles** | Concrètement, qu'est-ce qui est autorisé, interdit ou requis ? |
+
+Ces rubriques rendent l'organisation lisible : chacun trouve la réponse au même endroit, sans demander autour de soi. Et le mandat appartient au groupe : un membre [propose une modification](tension.md#governance-tensions), un coordinateur la publie, et chaque révision reste consultable.
+
+Pour lire un mandat, cliquez sur le cercle ou le rôle dans la carte **Vue d’ensemble**. Votre organisation peut lui donner un autre nom (*Charte*, *Readme*…) : voir [Terminologie](settings.md#terminology).
 
 ## Adhésion
 

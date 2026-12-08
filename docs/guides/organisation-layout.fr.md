@@ -44,7 +44,7 @@ Les points dorés sont des rôles Coordinateurs, les points blancs des rôles Pa
 
 - **Un cercle est une raison d'être durable.** Créez-en un pour un domaine d'activité qui existera encore l'an prochain : Produit, Ventes, Finance.
 - **Un rôle est une responsabilité tenue par une personne.** Il répond à la question « qui fait quoi ». Une personne peut tenir plusieurs rôles, dans plusieurs cercles.
-- **Un mandat est la fiche du manuel de l'équipe.** Chaque cercle et chaque rôle a un [mandat](../glossary.md#mandate) avec une **Raison d’être**, des **Responsabilités**, des **Domaines** et des **Politiques**. Écrivez ce qu'un nouveau venu doit savoir.
+- **Un mandat est une page de présentation.** Chaque cercle et chaque rôle a un [mandat](../glossary.md#mandate) : commencez par sa **Raison d’être** en une phrase, puis écrivez ce qu'un nouveau venu doit savoir. Voir [Mandat](../circle.md#mandate).
 - **Un projet limité dans le temps est un tableau, pas un cercle.** Un lancement ou une refonte va sur un tableau de projet, dans le cercle qui en a la charge. Voir [Piloter un projet avec un tableau](project-board.md).
 - **Commencez petit.** Une petite équipe peut démarrer avec la racine seule ; une plus grande avec deux à quatre cercles. Ajoutez des sous-cercles quand un cercle devient trop chargé.
 

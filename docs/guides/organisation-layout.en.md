@@ -44,7 +44,7 @@ Gold dots are Coordinator roles, white dots are Peer roles, and dashed borders m
 
 - **A circle is a lasting purpose.** Make one for an area of work that will still exist next year: Product, Sales, Finance.
 - **A role is a responsibility one person holds.** It answers "who does what". One person can hold several roles, in several circles.
-- **A mandate is the team handbook entry.** Each circle and role has a [mandate](../glossary.md#mandate) with a **Purpose**, **Accountabilities**, **Domains** and **Policies**. Write what someone new needs to know.
+- **A mandate is an introduction page.** Each circle and role has a [mandate](../glossary.md#mandate): start with its **Purpose** in one sentence, then write what someone new needs to know. See [Mandate](../circle.md#mandate).
 - **A time-boxed project is a board, not a circle.** A launch or a redesign goes on a project board inside the circle that owns it. See [Run a project with a board](project-board.md).
 - **Start small.** A small team can begin with the root alone; a larger one with two to four circles. Add sub-circles when a circle gets too busy.
 
