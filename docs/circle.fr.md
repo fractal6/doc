@@ -15,13 +15,15 @@ Les cercles, les rôles et les permissions décident qui voit quoi et qui peut m
 
 Un cercle est un espace qui organise des rôles, des politiques et des sous-cercles autour d'une raison d'être commune.
 
+Un cercle et tous ses sous-cercles forment une [branche](glossary.md#branch). Certaines choses s'appliquent à toute une branche : une [**Alerte**](tension.md#types), l'[archivage](#archiving), ainsi que les [étiquettes et modèles](settings.md#templates) partagés avec les sous-cercles.
+
 Sa visibilité détermine qui peut accéder à son contenu :
 
 * **Public** : tout le monde.
 * **Private** : les membres de l'organisation seulement, [invités](#guest) compris.
 * **Secret** : seulement les personnes qui tiennent un rôle dans ce cercle.
 
-La visibilité d'un cercle s'applique aussi aux rôles qui sont directement dedans.
+La visibilité d'un cercle s'applique aussi aux rôles qui sont directement dedans, mais pas à ses sous-cercles : chaque cercle a sa propre visibilité.
 
 ## Rôles { #roles }
 

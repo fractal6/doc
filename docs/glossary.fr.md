@@ -7,6 +7,10 @@ description: Glossaire de l'auto-organisation de Fractale. Définitions simples 
 
 Retrouvez chaque terme de Fractale dans ce glossaire de l'auto-organisation : une définition simple, et un lien vers la page qui le détaille.
 
+### Branche { #branch }
+
+Un cercle avec tous ses sous-cercles. Une Alerte touche toute une branche, et un modèle peut être partagé avec elle. Voir [Cercles](circle.md#circles).
+
 ### Cercle { #circle }
 
 Une équipe, appelée *cercle* : un groupe de rôles et de sous-cercles autour d'une raison d'être commune. L'organisation elle-même est le cercle racine. Voir [Cercles](circle.md#circles).

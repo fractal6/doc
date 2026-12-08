@@ -63,7 +63,7 @@ The structure stays yours to change:
 
 ## The eight shapes { #shapes }
 
-Each shape below shows its circle map, how it works, the problem it solves, what it costs and how it maps to Fractale. It ends with a **starter kit**: the settings, circles, roles, labels and templates to create. [Build a starter kit by hand](#first-steps) lists the steps.
+Each shape below shows its circle map, how it works, the problem it solves, what it costs and how it maps to Fractale. It ends with a **starter kit**: the settings, circles, roles, labels and templates to create. [Build a starter kit by hand](#first-steps) lists the steps. In the kits, a template marked *shared* is [shared with sub-circles](../settings.md#templates).
 
 ### Flat organisation { #flat }
 
@@ -95,9 +95,9 @@ One circle and no management layer: you pitch work, join a board, and leave it o
     | Kind | Template | Details |
     |---|---|---|
     | **Role template** | **Team member** (`Peer`) | Purpose: pitch, join and ship work with peers. Accountabilities: update boards, share progress and blockers. |
-    | **Tension template** | **Project pitch** (`Operational`, recursive) | Sections: *Goal · Why now · Who wants to join · Rough scope* · Label: `Pitch` |
-    | **Tension template** | **Peer feedback** (`Question & help`, recursive) | Sections: *Context · What worked well · What to adjust* |
-    | **Project template** | **Project flow** (recursive) | Columns: `Pitch` → `Active` → `Shipped` (check **Allow peers to edit** on each board) |
+    | **Tension template** | **Project pitch** (`Operational`, shared) | Sections: *Goal · Why now · Who wants to join · Rough scope* · Label: `Pitch` |
+    | **Tension template** | **Peer feedback** (`Question & help`, shared) | Sections: *Context · What worked well · What to adjust* |
+    | **Project template** | **Project flow** (shared) | Columns: `Pitch` → `Active` → `Shipped` (check **Allow peers to edit** on each board) |
 
 ### Hierarchy (pyramid) { #pyramid }
 
@@ -130,10 +130,10 @@ Departments under one leadership circle, with one manager per department.
     |---|---|---|
     | **Role template** | **Department head** (`Coordinator`) | Purpose: plan, coordinate and deliver the department's objectives. Accountabilities: assign work, approve changes, escalate blockers. |
     | **Role template** | **Specialist** (`Peer`) | Purpose: deliver work within the department's scope. Accountabilities: execute tasks, flag risks and dependencies. |
-    | **Tension template** | **Decision / Escalation** (`Governance`, recursive) | Sections: *Context · Options considered · Recommendation · Approval needed* · Label: `Approval` |
-    | **Tension template** | **Cross-department request** (`Question & help`, recursive) | Sections: *Requesting department · Deliverable · Needed by · Priority* · Label: `Cross-team` |
-    | **Tension template** | **Incident report** (`Alert`, recursive) | Sections: *Impact · Owner · Immediate mitigation · Root cause* · Label: `Incident` |
-    | **Project template** | **Department workflow** (recursive) | Columns: `Inbox` → `Approved` → `In Progress` → `Review` → `Done` |
+    | **Tension template** | **Decision / Escalation** (`Governance`, shared) | Sections: *Context · Options considered · Recommendation · Approval needed* · Label: `Approval` |
+    | **Tension template** | **Cross-department request** (`Question & help`, shared) | Sections: *Requesting department · Deliverable · Needed by · Priority* · Label: `Cross-team` |
+    | **Tension template** | **Incident report** (`Alert`, shared) | Sections: *Impact · Owner · Immediate mitigation · Root cause* · Label: `Incident` |
+    | **Project template** | **Department workflow** (shared) | Columns: `Inbox` → `Approved` → `In Progress` → `Review` → `Done` |
 
 ### Association & cooperative { #assembly-and-board }
 
@@ -167,11 +167,11 @@ Members elect a board that steers the organisation, and activity circles run the
     | **Role template** | **Board member** (`Peer`) | Purpose: steer the organisation between assemblies and represent members. Accountabilities: prepare budget, oversee activities. |
     | **Role template** | **Team lead** (`Coordinator`) | Purpose: coordinate an activity circle and welcome volunteers. Accountabilities: organise tasks, keep the board updated. |
     | **Role template** | **Volunteer** (`Peer`) | Purpose: contribute to the activity circle. Accountabilities: pick tasks, share updates. |
-    | **Tension template** | **Assembly motion** (`Governance`, recursive) | Sections: *Motion · Rationale · Quorum · Vote tally (For / Against / Abstain) · Outcome* · Label: `Assembly` |
+    | **Tension template** | **Assembly motion** (`Governance`, shared) | Sections: *Motion · Rationale · Quorum · Vote tally (For / Against / Abstain) · Outcome* · Label: `Assembly` |
     | **Tension template** | **Board meeting** (`Operational`, on Board) | Sections: *Agenda · Budget & activity review · Decisions · Next meeting* |
-    | **Tension template** | **Volunteer call** (`Alert`, recursive) | Sections: *Activity · Roles needed · Date & place · How to join* · Label: `Volunteers` |
+    | **Tension template** | **Volunteer call** (`Alert`, shared) | Sections: *Activity · Roles needed · Date & place · How to join* · Label: `Volunteers` |
     | **Tension template** | **Organisation news** (`Announcement`, on root) | Sections: *Summary · Details · How to take part* |
-    | **Project template** | **Event & activity** (recursive) | Columns: `Ideas` → `Planned` → `Volunteers needed` → `Done` |
+    | **Project template** | **Event & activity** (shared) | Columns: `Ideas` → `Planned` → `Volunteers needed` → `Done` |
     | **Project template** | **Board decisions** (on Board) | Columns: `To discuss` → `Voted` → `In action` → `Closed` |
 
 ### Squads & chapters { #squads-and-chapters }
@@ -207,11 +207,11 @@ Product squads ship on their own, and craft chapters keep standards shared acros
     | **Role template** | **Chapter lead** (`Coordinator`) | Purpose: grow craft quality and support people across squads. Accountabilities: facilitate standards, mentor chapter members. |
     | **Role template** | **Squad member** (`Peer`) | Purpose: design, build, test and ship within the squad. Accountabilities: deliver stories, surface blockers. |
     | **Role template** | **Chapter member** (`Peer`) | Purpose: contribute to shared craft standards across squads. Accountabilities: review RFCs, share learnings. |
-    | **Tension template** | **Feature story** (`Operational`, recursive) | Sections: *User goal · Acceptance criteria · Dependencies · Links* · Label: `Feature` |
-    | **Tension template** | **Cross-squad blocker** (`Alert`, recursive) | Sections: *Blocked squad · Blocking squad · Impact · Proposed unblock* · Label: `Blocker` |
+    | **Tension template** | **Feature story** (`Operational`, shared) | Sections: *User goal · Acceptance criteria · Dependencies · Links* · Label: `Feature` |
+    | **Tension template** | **Cross-squad blocker** (`Alert`, shared) | Sections: *Blocked squad · Blocking squad · Impact · Proposed unblock* · Label: `Blocker` |
     | **Tension template** | **Chapter RFC** (`Governance`, on Chapters) | Sections: *Context · Proposal · Trade-offs · Rollout plan* · Label: `RFC` |
-    | **Tension template** | **Retrospective** (`Operational`, recursive) | Sections: *Keep · Stop · Try · Actions* |
-    | **Project template** | **Squad sprint** (recursive) | Columns: `Backlog` → `Ready` → `In Progress` → `In Review` → `Done` |
+    | **Tension template** | **Retrospective** (`Operational`, shared) | Sections: *Keep · Stop · Try · Actions* |
+    | **Project template** | **Squad sprint** (shared) | Columns: `Backlog` → `Ready` → `In Progress` → `In Review` → `Done` |
     | **Project template** | **Chapter roadmap** (on Chapters) | Columns: `Proposed` → `Trial` → `Adopted` |
 
 ### Self-managing teams { #self-managing-teams }
@@ -245,10 +245,10 @@ Frontline teams run their own work, and a small service centre supports them on 
     |---|---|---|
     | **Role template** | **Team member** (`Peer`) | Purpose: serve local clients and co-manage the team. Accountabilities: share planning, rotate admin duties, participate in team decisions. |
     | **Role template** | **Coach** (`Peer`) | Purpose: help teams solve conflicts and grow autonomy without deciding for them. Domains: coaching methods only (no operational authority). |
-    | **Tension template** | **Team decision** (`Governance`, recursive) | Sections: *Situation · Proposal · Peer input & objections · Agreed decision* · Label: `Team decision` |
-    | **Tension template** | **Support request** (`Question & help`, recursive) | Sections: *Team · What we need from Service centre · Urgency · Context* · Label: `Support` |
-    | **Tension template** | **Team retrospective** (`Operational`, recursive) | Sections: *What worked · Friction · Adjustments to try* |
-    | **Project template** | **Team operations** (recursive) | Columns: `New` → `Owned` → `In Progress` → `Done` |
+    | **Tension template** | **Team decision** (`Governance`, shared) | Sections: *Situation · Proposal · Peer input & objections · Agreed decision* · Label: `Team decision` |
+    | **Tension template** | **Support request** (`Question & help`, shared) | Sections: *Team · What we need from Service centre · Urgency · Context* · Label: `Support` |
+    | **Tension template** | **Team retrospective** (`Operational`, shared) | Sections: *What worked · Friction · Adjustments to try* |
+    | **Project template** | **Team operations** (shared) | Columns: `New` → `Owned` → `In Progress` → `Done` |
     | **Project template** | **Service desk** (on Service centre) | Columns: `Requested` → `In Progress` → `Waiting` → `Resolved` |
 
 ### Circles of roles, holacracy-style { #holacracy }
@@ -283,11 +283,11 @@ Authority sits in written roles inside nested circles, and the team updates thos
     | **Role template** | **Circle lead** (`Coordinator`) | Purpose: hold the circle's overall purpose. Accountabilities: assign people to roles, set priorities, allocate resources. |
     | **Role template** | **Facilitator** (`Peer`) | Purpose: keep governance and tactical meetings aligned with the rules. Accountabilities: facilitate rounds, test objections. |
     | **Role template** | **Secretary** (`Peer`) | Purpose: steward the circle's written records. Accountabilities: schedule meetings, capture outputs, interpret policies. |
-    | **Tension template** | **Governance proposal** (`Governance`, recursive) | Sections: *Tension · Proposal (role or policy change) · Clarifying questions · Reactions · Objections & integration* · Label: `Governance` |
-    | **Tension template** | **Tactical meeting** (`Operational`, recursive) | Sections: *Check-in · Checklists · Metrics · Project updates · Agenda & next actions · Closing* · Label: `Tactical` |
-    | **Tension template** | **Role request** (`Operational`, recursive) | Sections: *Requested role · Next action or project needed · Context* |
-    | **Project template** | **Tactical projects** (recursive) | Columns: `Waiting` → `Next action` → `In Progress` → `Done` |
-    | **Project template** | **Governance backlog** (recursive) | Columns: `Tensions` → `Proposal` → `In review` → `Adopted` |
+    | **Tension template** | **Governance proposal** (`Governance`, shared) | Sections: *Tension · Proposal (role or policy change) · Clarifying questions · Reactions · Objections & integration* · Label: `Governance` |
+    | **Tension template** | **Tactical meeting** (`Operational`, shared) | Sections: *Check-in · Checklists · Metrics · Project updates · Agenda & next actions · Closing* · Label: `Tactical` |
+    | **Tension template** | **Role request** (`Operational`, shared) | Sections: *Requested role · Next action or project needed · Context* |
+    | **Project template** | **Tactical projects** (shared) | Columns: `Waiting` → `Next action` → `In Progress` → `Done` |
+    | **Project template** | **Governance backlog** (shared) | Columns: `Tensions` → `Proposal` → `In review` → `Adopted` |
 
 ### Circles by consent, sociocracy-style { #sociocracy }
 
@@ -322,10 +322,10 @@ Circles with equal authority decide by consent and share members to keep feedbac
     | **Role template** | **Facilitator** (`Peer`) | Purpose: hold space for rounds and consent. Accountabilities: guide rounds, test and integrate objections. |
     | **Role template** | **Secretary** (`Peer`) | Purpose: keep circle memory accessible. Accountabilities: record decisions and review dates, maintain circle logbook. |
     | **Role template** | **Circle member** (`Peer`) | Purpose: contribute to the circle's aim and take part in consent decisions. Accountabilities: join rounds, review proposals. |
-    | **Tension template** | **Consent proposal** (`Governance`, recursive) | Sections: *Proposal · Clarifying questions · Quick reactions · Consent round & objections · Decision & review date* · Label: `Consent` |
-    | **Tension template** | **Circle meeting** (`Operational`, recursive) | Sections: *Opening round · Admin & minutes · Agenda consent · Topics · Backlog · Closing round* |
-    | **Tension template** | **Role selection** (`Governance`, recursive) | Sections: *Role & term · Criteria · Nominations & reasons · Change round · Consent* · Label: `Selection` |
-    | **Project template** | **Circle backlog** (recursive) | Columns: `Backlog` → `Proposal` → `Consent round` → `Active` → `Evaluated` |
+    | **Tension template** | **Consent proposal** (`Governance`, shared) | Sections: *Proposal · Clarifying questions · Quick reactions · Consent round & objections · Decision & review date* · Label: `Consent` |
+    | **Tension template** | **Circle meeting** (`Operational`, shared) | Sections: *Opening round · Admin & minutes · Agenda consent · Topics · Backlog · Closing round* |
+    | **Tension template** | **Role selection** (`Governance`, shared) | Sections: *Role & term · Criteria · Nominations & reasons · Change round · Consent* · Label: `Selection` |
+    | **Project template** | **Circle backlog** (shared) | Columns: `Backlog` → `Proposal` → `Consent round` → `Active` → `Evaluated` |
 
 ### Open community { #open-community }
 
@@ -359,11 +359,11 @@ Outside contributors come in as guests and earn roles in topic groups led by a c
     | **Role template** | **Steering member** (`Coordinator`) | Purpose: steward community health, assets and charter. Accountabilities: resolve escalations, oversee elections. |
     | **Role template** | **Maintainer** (`Coordinator`) | Purpose: own a topic group's roadmap and quality. Accountabilities: triage issues, sponsor new reviewers, approve releases. |
     | **Role template** | **Reviewer** (`Peer`) | Purpose: review contributions and help newcomers. Accountabilities: triage, give feedback, mentor contributors. |
-    | **Tension template** | **Bug report** (`Operational`, recursive) | Sections: *Steps to reproduce · Expected · Actual · Environment / version* · Label: `Bug` |
-    | **Tension template** | **Enhancement / RFC** (`Operational`, recursive) | Sections: *Problem · Proposal · Alternatives · Migration impact* · Label: `RFC` |
-    | **Tension template** | **Lazy consensus vote** (`Governance`, recursive) | Sections: *Proposal · Voting (+1 / 0 / -1 with rationale) · Closing date* · Label: `Vote` |
+    | **Tension template** | **Bug report** (`Operational`, shared) | Sections: *Steps to reproduce · Expected · Actual · Environment / version* · Label: `Bug` |
+    | **Tension template** | **Enhancement / RFC** (`Operational`, shared) | Sections: *Problem · Proposal · Alternatives · Migration impact* · Label: `RFC` |
+    | **Tension template** | **Lazy consensus vote** (`Governance`, shared) | Sections: *Proposal · Voting (+1 / 0 / -1 with rationale) · Closing date* · Label: `Vote` |
     | **Tension template** | **Release notes** (`Announcement`, on root) | Sections: *Highlights · Breaking changes · Contributors* · Label: `Release` |
-    | **Project template** | **Issue triage** (recursive) | Columns: `Triage` → `Accepted` → `In Progress` → `In Review` → `Released` |
+    | **Project template** | **Issue triage** (shared) | Columns: `Triage` → `Accepted` → `In Progress` → `In Review` → `Released` |
     | **Project template** | **Roadmap** (on root) | Columns: `RFC` → `Planned` → `In Progress` → `Shipped` |
 
 ## Mix and change { #mix-and-change }
@@ -404,7 +404,7 @@ Four more structures you may hear about, with the closest structure above for ea
 
 - **Step 1**: pick the closest structure above and create your organisation, public or private. See the [Quick start](../start/quickstart.md).
 - **Step 2**: in **Settings** → **Organisation**, set the access switches and optional **Terminology**.
-- **Step 3**: in **Settings**, create the kit's **Labels**, **Role templates**, **Tension templates** and **Project templates** on the root circle (check **Recursive** on tension and project templates).
+- **Step 3**: in **Settings**, create the kit's **Labels**, **Role templates**, **Tension templates** and **Project templates** on the root circle (check **Share with sub-circles** on tension and project templates).
 - **Step 4**: create the starter circles with their governance mode, then add roles from your **Role templates** and invite people. See [Invitations and membership](../invitations.md).
 - **Step 5**: open your first board from a **Project template** and your first tensions from the **Tension templates**. Adjust the structure later, step by step: [Mix and change](#mix-and-change).
 

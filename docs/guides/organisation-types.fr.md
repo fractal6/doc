@@ -63,7 +63,7 @@ Vous gardez la main sur la structure :
 
 ## Les huit formes { #shapes }
 
-Chaque forme ci-dessous montre sa carte de cercles, son principe, le problème qu'elle résout, son coût et sa mise en place dans Fractale. Elle se termine par un **kit de départ** : les paramètres, cercles, rôles, étiquettes et modèles à créer. [Monter un kit de départ à la main](#first-steps) donne les étapes.
+Chaque forme ci-dessous montre sa carte de cercles, son principe, le problème qu'elle résout, son coût et sa mise en place dans Fractale. Elle se termine par un **kit de départ** : les paramètres, cercles, rôles, étiquettes et modèles à créer. [Monter un kit de départ à la main](#first-steps) donne les étapes. Dans les kits, un modèle marqué *partagé* est [partagé avec les sous-cercles](../settings.md#templates).
 
 ### Organisation horizontale { #flat }
 
@@ -95,9 +95,9 @@ Un seul cercle, aucun niveau d'encadrement : vous proposez un projet, vous rejoi
     | Type | Modèle | Détails |
     |---|---|---|
     | **Modèle de Rôle** | **Membre de l'équipe** (`Pair`) | Raison d’être : proposer, rejoindre et livrer des projets entre pairs. Responsabilités : tenir les tableaux à jour, partager avancées et blocages. |
-    | **Modèle de Tension** | **Proposition de projet** (`Opérationnel`, récursif) | Rubriques : *Objectif · Pourquoi maintenant · Qui souhaite rejoindre · Périmètre* · Étiquette : `Proposition` |
-    | **Modèle de Tension** | **Retour entre pairs** (`Question / Aide`, récursif) | Rubriques : *Contexte · Ce qui a bien fonctionné · Ce qu'on ajuste* |
-    | **Modèle de Projet** | **Flux projet** (récursif) | Colonnes : `Proposition` → `Actif` → `Livré` (cocher **Autoriser les pairs à modifier** sur chaque tableau) |
+    | **Modèle de Tension** | **Proposition de projet** (`Opérationnel`, partagé) | Rubriques : *Objectif · Pourquoi maintenant · Qui souhaite rejoindre · Périmètre* · Étiquette : `Proposition` |
+    | **Modèle de Tension** | **Retour entre pairs** (`Question / Aide`, partagé) | Rubriques : *Contexte · Ce qui a bien fonctionné · Ce qu'on ajuste* |
+    | **Modèle de Projet** | **Flux projet** (partagé) | Colonnes : `Proposition` → `Actif` → `Livré` (cocher **Autoriser les pairs à modifier** sur chaque tableau) |
 
 ### Hiérarchie pyramidale { #pyramid }
 
@@ -130,10 +130,10 @@ Des services sous un même cercle de direction, avec un responsable par service.
     |---|---|---|
     | **Modèle de Rôle** | **Responsable de service** (`Coordinateur`) | Raison d’être : planifier, coordonner et atteindre les objectifs du service. Responsabilités : répartir la charge, valider les changements, escalader les blocages. |
     | **Modèle de Rôle** | **Spécialiste** (`Pair`) | Raison d’être : réaliser le travail dans le périmètre du service. Responsabilités : exécuter les tâches, signaler risques et dépendances. |
-    | **Modèle de Tension** | **Demande d'arbitrage** (`Gouvernance`, récursif) | Rubriques : *Contexte · Options étudiées · Recommandation · Validation attendue* · Étiquette : `Validation` |
-    | **Modèle de Tension** | **Demande inter-services** (`Question / Aide`, récursif) | Rubriques : *Service demandeur · Livrable attendu · Échéance · Priorité* · Étiquette : `Inter-services` |
-    | **Modèle de Tension** | **Déclaration d'incident** (`Alerte`, récursif) | Rubriques : *Impact · Pilote · Mesure immédiate · Cause racine* · Étiquette : `Incident` |
-    | **Modèle de Projet** | **Suivi de service** (récursif) | Colonnes : `Entrée` → `Validé` → `En cours` → `Revue` → `Terminé` |
+    | **Modèle de Tension** | **Demande d'arbitrage** (`Gouvernance`, partagé) | Rubriques : *Contexte · Options étudiées · Recommandation · Validation attendue* · Étiquette : `Validation` |
+    | **Modèle de Tension** | **Demande inter-services** (`Question / Aide`, partagé) | Rubriques : *Service demandeur · Livrable attendu · Échéance · Priorité* · Étiquette : `Inter-services` |
+    | **Modèle de Tension** | **Déclaration d'incident** (`Alerte`, partagé) | Rubriques : *Impact · Pilote · Mesure immédiate · Cause racine* · Étiquette : `Incident` |
+    | **Modèle de Projet** | **Suivi de service** (partagé) | Colonnes : `Entrée` → `Validé` → `En cours` → `Revue` → `Terminé` |
 
 ### Association et coopérative { #assembly-and-board }
 
@@ -167,11 +167,11 @@ Les membres élisent un conseil qui pilote l'organisation, et des cercles d'acti
     | **Modèle de Rôle** | **Membre du conseil** (`Pair`) | Raison d’être : piloter l'organisation entre deux assemblées et représenter les membres. Responsabilités : préparer le budget, suivre les activités. |
     | **Modèle de Rôle** | **Responsable d'équipe** (`Coordinateur`) | Raison d’être : animer un cercle d'activité et accueillir les bénévoles. Responsabilités : organiser les tâches, informer le conseil. |
     | **Modèle de Rôle** | **Bénévole** (`Pair`) | Raison d’être : contribuer à l'activité du cercle. Responsabilités : prendre des tâches, partager l'avancement. |
-    | **Modèle de Tension** | **Résolution d'AG** (`Gouvernance`, récursif) | Rubriques : *Résolution · Exposé · Quorum · Vote (Pour / Contre / Abstention) · Décision* · Étiquette : `Assemblée` |
+    | **Modèle de Tension** | **Résolution d'AG** (`Gouvernance`, partagé) | Rubriques : *Résolution · Exposé · Quorum · Vote (Pour / Contre / Abstention) · Décision* · Étiquette : `Assemblée` |
     | **Modèle de Tension** | **Réunion du conseil** (`Opérationnel`, sur le Conseil) | Rubriques : *Ordre du jour · Point budget et activités · Décisions · Prochaine séance* |
-    | **Modèle de Tension** | **Appel à bénévoles** (`Alerte`, récursif) | Rubriques : *Activité · Besoins · Date et lieu · Comment participer* · Étiquette : `Bénévoles` |
+    | **Modèle de Tension** | **Appel à bénévoles** (`Alerte`, partagé) | Rubriques : *Activité · Besoins · Date et lieu · Comment participer* · Étiquette : `Bénévoles` |
     | **Modèle de Tension** | **Actualité de l'organisation** (`Annonce`, sur la racine) | Rubriques : *Résumé · Détails · Comment s'impliquer* |
-    | **Modèle de Projet** | **Événement et activité** (récursif) | Colonnes : `Idées` → `Planifié` → `Besoin bénévoles` → `Terminé` |
+    | **Modèle de Projet** | **Événement et activité** (partagé) | Colonnes : `Idées` → `Planifié` → `Besoin bénévoles` → `Terminé` |
     | **Modèle de Projet** | **Décisions du conseil** (sur le Conseil) | Colonnes : `À discuter` → `Voté` → `En action` → `Clôturé` |
 
 ### Squads et chapitres { #squads-and-chapters }
@@ -207,11 +207,11 @@ Des squads produit livrent en autonomie, et des chapitres métier gardent des pr
     | **Modèle de Rôle** | **Responsable de chapitre** (`Coordinateur`) | Raison d’être : faire progresser le métier et accompagner les membres entre squads. Responsabilités : animer les standards, accompagner les parcours. |
     | **Modèle de Rôle** | **Membre de la squad** (`Pair`) | Raison d’être : concevoir, développer, tester et livrer dans la squad. Responsabilités : livrer les stories, signaler les blocages. |
     | **Modèle de Rôle** | **Membre du chapitre** (`Pair`) | Raison d’être : contribuer aux pratiques métier communes. Responsabilités : relire les RFC, partager les retours d'expérience. |
-    | **Modèle de Tension** | **Story produit** (`Opérationnel`, récursif) | Rubriques : *Objectif utilisateur · Critères d'acceptation · Dépendances · Liens* · Étiquette : `Fonctionnalité` |
-    | **Modèle de Tension** | **Blocage inter-squads** (`Alerte`, récursif) | Rubriques : *Squad bloquée · Squad bloquante · Impact · Piste de déblocage* · Étiquette : `Blocage` |
+    | **Modèle de Tension** | **Story produit** (`Opérationnel`, partagé) | Rubriques : *Objectif utilisateur · Critères d'acceptation · Dépendances · Liens* · Étiquette : `Fonctionnalité` |
+    | **Modèle de Tension** | **Blocage inter-squads** (`Alerte`, partagé) | Rubriques : *Squad bloquée · Squad bloquante · Impact · Piste de déblocage* · Étiquette : `Blocage` |
     | **Modèle de Tension** | **RFC de chapitre** (`Gouvernance`, sur les Chapitres) | Rubriques : *Contexte · Proposition · Compromis · Plan d'adoption* · Étiquette : `RFC` |
-    | **Modèle de Tension** | **Rétrospective** (`Opérationnel`, récursif) | Rubriques : *À garder · À arrêter · À tester · Actions* |
-    | **Modèle de Projet** | **Sprint squad** (récursif) | Colonnes : `Backlog` → `Prêt` → `En cours` → `En revue` → `Terminé` |
+    | **Modèle de Tension** | **Rétrospective** (`Opérationnel`, partagé) | Rubriques : *À garder · À arrêter · À tester · Actions* |
+    | **Modèle de Projet** | **Sprint squad** (partagé) | Colonnes : `Backlog` → `Prêt` → `En cours` → `En revue` → `Terminé` |
     | **Modèle de Projet** | **Feuille de route chapitre** (sur les Chapitres) | Colonnes : `Proposé` → `En essai` → `Adopté` |
 
 ### Équipes autonomes { #self-managing-teams }
@@ -245,10 +245,10 @@ Des équipes de terrain gèrent leur propre travail, et un petit centre de servi
     |---|---|---|
     | **Modèle de Rôle** | **Membre de l'équipe** (`Pair`) | Raison d’être : servir les bénéficiaires locaux et cogérer l'équipe. Responsabilités : partager le planning, répartir les tâches de gestion, décider en équipe. |
     | **Modèle de Rôle** | **Coach** (`Pair`) | Raison d’être : aider les équipes à régler leurs tensions et gagner en autonomie sans décider à leur place. Domaines : accompagnement seul (aucune autorité opérationnelle). |
-    | **Modèle de Tension** | **Décision d'équipe** (`Gouvernance`, récursif) | Rubriques : *Situation · Proposition · Avis et objections des pairs · Décision retenue* · Étiquette : `Décision équipe` |
-    | **Modèle de Tension** | **Demande de support** (`Question / Aide`, récursif) | Rubriques : *Équipe · Besoin adressé au centre de services · Urgence · Contexte* · Étiquette : `Support` |
-    | **Modèle de Tension** | **Rétrospective d'équipe** (`Opérationnel`, récursif) | Rubriques : *Ce qui a bien marché · Frictions · Ajustements à tester* |
-    | **Modèle de Projet** | **Opérations d'équipe** (récursif) | Colonnes : `Nouveau` → `Pris en charge` → `En cours` → `Terminé` |
+    | **Modèle de Tension** | **Décision d'équipe** (`Gouvernance`, partagé) | Rubriques : *Situation · Proposition · Avis et objections des pairs · Décision retenue* · Étiquette : `Décision équipe` |
+    | **Modèle de Tension** | **Demande de support** (`Question / Aide`, partagé) | Rubriques : *Équipe · Besoin adressé au centre de services · Urgence · Contexte* · Étiquette : `Support` |
+    | **Modèle de Tension** | **Rétrospective d'équipe** (`Opérationnel`, partagé) | Rubriques : *Ce qui a bien marché · Frictions · Ajustements à tester* |
+    | **Modèle de Projet** | **Opérations d'équipe** (partagé) | Colonnes : `Nouveau` → `Pris en charge` → `En cours` → `Terminé` |
     | **Modèle de Projet** | **Guichet services** (sur Centre de services) | Colonnes : `Demandé` → `En cours` → `En attente` → `Résolu` |
 
 ### Cercles de rôles, façon holacratie { #holacracy }
@@ -283,11 +283,11 @@ L'autorité réside dans des rôles écrits, au sein de cercles imbriqués, et l
     | **Modèle de Rôle** | **Leader de cercle** (`Coordinateur`) | Raison d’être : porter la raison d'être globale du cercle. Responsabilités : attribuer les rôles, fixer les priorités, répartir les ressources. |
     | **Modèle de Rôle** | **Facilitateur** (`Pair`) | Raison d’être : faire respecter le cadre des réunions tactiques et de gouvernance. Responsabilités : animer les tours, tester les objections. |
     | **Modèle de Rôle** | **Secrétaire** (`Pair`) | Raison d’être : garder la mémoire écrite du cercle. Responsabilités : planifier les réunions, consigner les décisions, interpréter les politiques. |
-    | **Modèle de Tension** | **Proposition de gouvernance** (`Gouvernance`, récursif) | Rubriques : *Tension · Proposition (rôle ou politique) · Questions de clarification · Réactions · Objections et intégration* · Étiquette : `Gouvernance` |
-    | **Modèle de Tension** | **Réunion tactique** (`Opérationnel`, récursif) | Rubriques : *Tour d'ouverture · Listes de contrôle · Indicateurs · Point projets · Ordre du jour et actions · Clôture* · Étiquette : `Tactique` |
-    | **Modèle de Tension** | **Demande à un rôle** (`Opérationnel`, récursif) | Rubriques : *Rôle sollicité · Prochaine action ou projet attendu · Contexte* |
-    | **Modèle de Projet** | **Projets tactiques** (récursif) | Colonnes : `En attente` → `Prochaine action` → `En cours` → `Terminé` |
-    | **Modèle de Projet** | **File de gouvernance** (récursif) | Colonnes : `Tensions` → `Proposition` → `En revue` → `Adopté` |
+    | **Modèle de Tension** | **Proposition de gouvernance** (`Gouvernance`, partagé) | Rubriques : *Tension · Proposition (rôle ou politique) · Questions de clarification · Réactions · Objections et intégration* · Étiquette : `Gouvernance` |
+    | **Modèle de Tension** | **Réunion tactique** (`Opérationnel`, partagé) | Rubriques : *Tour d'ouverture · Listes de contrôle · Indicateurs · Point projets · Ordre du jour et actions · Clôture* · Étiquette : `Tactique` |
+    | **Modèle de Tension** | **Demande à un rôle** (`Opérationnel`, partagé) | Rubriques : *Rôle sollicité · Prochaine action ou projet attendu · Contexte* |
+    | **Modèle de Projet** | **Projets tactiques** (partagé) | Colonnes : `En attente` → `Prochaine action` → `En cours` → `Terminé` |
+    | **Modèle de Projet** | **File de gouvernance** (partagé) | Colonnes : `Tensions` → `Proposition` → `En revue` → `Adopté` |
 
 ### Cercles au consentement, façon sociocratie { #sociocracy }
 
@@ -322,10 +322,10 @@ Des cercles à autorité égale décident par consentement et partagent des memb
     | **Modèle de Rôle** | **Facilitateur** (`Pair`) | Raison d’être : garantir l'équité des tours de parole et du consentement. Responsabilités : guider les tours, tester et intégrer les objections. |
     | **Modèle de Rôle** | **Secrétaire** (`Pair`) | Raison d’être : garder la mémoire du cercle accessible. Responsabilités : consigner décisions et dates de révision, tenir le journal du cercle. |
     | **Modèle de Rôle** | **Membre du cercle** (`Pair`) | Raison d’être : contribuer au but du cercle et participer aux décisions par consentement. Responsabilités : participer aux tours, relire les propositions. |
-    | **Modèle de Tension** | **Proposition au consentement** (`Gouvernance`, récursif) | Rubriques : *Proposition · Questions de clarification · Réactions rapides · Tour de consentement et objections · Décision et date de révision* · Étiquette : `Consentement` |
-    | **Modèle de Tension** | **Réunion de cercle** (`Opérationnel`, récursif) | Rubriques : *Tour d'ouverture · Points admin et compte rendu · Consentement à l'ordre du jour · Sujets · En attente · Clôture* |
-    | **Modèle de Tension** | **Élection sans candidat** (`Gouvernance`, récursif) | Rubriques : *Rôle et durée · Critères · Nominations et motifs · Tour d'ajustement · Consentement* · Étiquette : `Élection` |
-    | **Modèle de Projet** | **Suivi de cercle** (récursif) | Colonnes : `En attente` → `Proposition` → `Tour de consentement` → `Actif` → `Évalué` |
+    | **Modèle de Tension** | **Proposition au consentement** (`Gouvernance`, partagé) | Rubriques : *Proposition · Questions de clarification · Réactions rapides · Tour de consentement et objections · Décision et date de révision* · Étiquette : `Consentement` |
+    | **Modèle de Tension** | **Réunion de cercle** (`Opérationnel`, partagé) | Rubriques : *Tour d'ouverture · Points admin et compte rendu · Consentement à l'ordre du jour · Sujets · En attente · Clôture* |
+    | **Modèle de Tension** | **Élection sans candidat** (`Gouvernance`, partagé) | Rubriques : *Rôle et durée · Critères · Nominations et motifs · Tour d'ajustement · Consentement* · Étiquette : `Élection` |
+    | **Modèle de Projet** | **Suivi de cercle** (partagé) | Colonnes : `En attente` → `Proposition` → `Tour de consentement` → `Actif` → `Évalué` |
 
 ### Communauté ouverte { #open-community }
 
@@ -359,11 +359,11 @@ Des contributeurs extérieurs entrent comme invités et gagnent des rôles dans 
     | **Modèle de Rôle** | **Membre du pilotage** (`Coordinateur`) | Raison d’être : veiller à la santé, aux biens et à la charte de la communauté. Responsabilités : trancher les escalades, encadrer les élections. |
     | **Modèle de Rôle** | **Mainteneur** (`Coordinateur`) | Raison d’être : porter la feuille de route et la qualité d'un groupe thématique. Responsabilités : trier les tickets, parrainer les nouveaux relecteurs, valider les versions. |
     | **Modèle de Rôle** | **Relecteur** (`Pair`) | Raison d’être : relire les contributions et guider les nouveaux venus. Responsabilités : trier, faire des retours, accompagner les contributeurs. |
-    | **Modèle de Tension** | **Rapport de bug** (`Opérationnel`, récursif) | Rubriques : *Étapes pour reproduire · Attendu · Observé · Environnement / version* · Étiquette : `Bug` |
-    | **Modèle de Tension** | **Amélioration / RFC** (`Opérationnel`, récursif) | Rubriques : *Problème · Proposition · Alternatives · Impact migration* · Étiquette : `RFC` |
-    | **Modèle de Tension** | **Vote consensus paresseux** (`Gouvernance`, récursif) | Rubriques : *Proposition · Votes (+1 / 0 / -1 argumenté) · Date de clôture* · Étiquette : `Vote` |
+    | **Modèle de Tension** | **Rapport de bug** (`Opérationnel`, partagé) | Rubriques : *Étapes pour reproduire · Attendu · Observé · Environnement / version* · Étiquette : `Bug` |
+    | **Modèle de Tension** | **Amélioration / RFC** (`Opérationnel`, partagé) | Rubriques : *Problème · Proposition · Alternatives · Impact migration* · Étiquette : `RFC` |
+    | **Modèle de Tension** | **Vote consensus paresseux** (`Gouvernance`, partagé) | Rubriques : *Proposition · Votes (+1 / 0 / -1 argumenté) · Date de clôture* · Étiquette : `Vote` |
     | **Modèle de Tension** | **Notes de version** (`Annonce`, sur la racine) | Rubriques : *Points forts · Changements incompatibles · Contributeurs* · Étiquette : `Version` |
-    | **Modèle de Projet** | **Tri des tickets** (récursif) | Colonnes : `Tri` → `Accepté` → `En cours` → `En revue` → `Publié` |
+    | **Modèle de Projet** | **Tri des tickets** (partagé) | Colonnes : `Tri` → `Accepté` → `En cours` → `En revue` → `Publié` |
     | **Modèle de Projet** | **Feuille de route** (sur la racine) | Colonnes : `RFC` → `Planifié` → `En cours` → `Livré` |
 
 ## Mélanger et changer { #mix-and-change }
@@ -404,7 +404,7 @@ Quatre autres structures que vous pouvez rencontrer, avec la structure ci-dessus
 
 - **Étape 1** : choisissez la structure la plus proche ci-dessus et créez votre organisation, publique ou privée. Voir le [Démarrage rapide](../start/quickstart.md).
 - **Étape 2** : dans **Paramètres** → **Organisation**, réglez les options d'accès et, si besoin, la **Terminologie**.
-- **Étape 3** : dans **Paramètres**, créez les **Etiquettes**, **Modèles de Rôles**, **Modèles de Tensions** et **Modèles de Projets** du kit sur le cercle racine (cochez **Récursif** sur les modèles de tensions et de projets).
+- **Étape 3** : dans **Paramètres**, créez les **Etiquettes**, **Modèles de Rôles**, **Modèles de Tensions** et **Modèles de Projets** du kit sur le cercle racine (cochez **Partager avec les sous-cercles** sur les modèles de tensions et de projets).
 - **Étape 4** : créez les cercles de départ avec leur mode de gouvernance, puis ajoutez les rôles à partir de vos **Modèles de Rôles** et invitez les membres. Voir [Invitations et adhésion](../invitations.md).
 - **Étape 5** : ouvrez votre premier tableau depuis un **Modèle de Projet** et vos premières tensions à partir des **Modèles de Tensions**. Faites évoluer la structure plus tard, pièce par pièce : [Mélanger et changer](#mix-and-change).
 

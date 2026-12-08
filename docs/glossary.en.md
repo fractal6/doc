@@ -7,6 +7,10 @@ description: Self-organisation glossary for Fractale. Plain definitions of tensi
 
 Look up each Fractale term in this self-organisation glossary: a plain definition, and a link to the page that covers it.
 
+### Branch { #branch }
+
+A circle together with all its sub-circles. An Alert reaches a whole branch, and a template can be shared with one. See [Circles](circle.md#circles).
+
 ### Circle { #circle }
 
 A team, called a *circle*: a group of roles and sub-circles around a common purpose. The organisation itself is the root circle. See [Circles](circle.md#circles).

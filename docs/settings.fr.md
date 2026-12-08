@@ -50,5 +50,5 @@ Dans les quatre autres onglets de **Paramètres**, vous gérez les étiquettes e
 |---|---|---|---|
 | **Etiquettes** | Étiquettes colorées (nom, couleur, description facultative) pour classer et filtrer les tensions | Toujours héritées par les sous-cercles | [Tensions – Étiquettes](tension.md#labels) |
 | **Modèles de Rôles** | Définitions de [rôles](glossary.md#role) réutilisables (nom, couleur, description, autorité et mandat) | Toujours hérités par les sous-cercles | [Cercles, rôles et permissions](circle.md) |
-| **Modèles de Tensions** | Formulaires de tension pré-remplis (nom, description, titre, message, type, étiquettes et assignés) | Partagés avec les sous-cercles si **Récursif** est coché | [Tensions](tension.md) |
-| **Modèles de Projets** | Dispositions de colonnes kanban réutilisables (nom, description et colonnes) | Partagés avec les sous-cercles si **Récursif** est coché | [Projets et tableaux](projects.md) |
+| **Modèles de Tensions** | Formulaires de tension pré-remplis (nom, description, titre, message, type, étiquettes et assignés) | Hérités si **Partager avec les sous-cercles** est coché | [Tensions](tension.md) |
+| **Modèles de Projets** | Dispositions de colonnes kanban réutilisables (nom, description et colonnes) | Hérités si **Partager avec les sous-cercles** est coché | [Projets et tableaux](projects.md) |

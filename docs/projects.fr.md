@@ -42,7 +42,7 @@ Faites glisser une carte pour la déplacer. Cliquez sur une carte pour la sélec
 
 Dans le formulaire du projet, le menu **Colonnes** propose par défaut **Kanban simple** : **À faire**, **En cours** et **Terminé**. Il liste aussi les modèles de projet disponibles dans le cercle et **Créer un nouveau modèle de projet**.
 
-Gérez les modèles de projet dans l'onglet **Paramètres**, sous **Modèles de Projets**. Un modèle défini dans un cercle avec l'option **Récursif** activée est aussi disponible dans ses sous-cercles. Créer et modifier des modèles demande les droits de coordinateur sur ce cercle.
+Gérez les modèles de projet dans l'onglet **Paramètres**, sous **Modèles de Projets**. Un modèle défini dans un cercle avec **Partager avec les sous-cercles** coché est aussi disponible dans ses sous-cercles. Créer et modifier des modèles demande les droits de coordinateur sur ce cercle.
 
 ## Qui peut modifier un tableau
 

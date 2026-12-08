@@ -42,7 +42,7 @@ Drag a card to move it. Click a card to select it, **Ctrl**+click (**Cmd**+click
 
 In the project form, the **Column layout** menu starts on **Simple Kanban**: **Todo**, **In Progress** and **Done**. It also lists the project templates available in the circle and **Create a new project template**.
 
-Manage project templates in the **Settings** tab, under **Project templates**. A template defined in a circle with the recursive option on is also available in its sub-circles. Creating and editing templates needs Coordinator rights on that circle.
+Manage project templates in the **Settings** tab, under **Project templates**. A template defined in a circle with **Share with sub-circles** checked is also available in its sub-circles. Creating and editing templates needs Coordinator rights on that circle.
 
 ## Who can edit a board
 

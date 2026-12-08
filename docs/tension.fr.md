@@ -19,7 +19,7 @@ Un fil de discussion adressé à un [cercle](glossary.md#circle) ou à un [rôle
 « Quelque chose me bloque : j'ouvre une tension et je l'adresse au cercle concerné. Deux collègues répondent, nous trouvons une solution, et la tension est fermée. »
 { .f6a-story }
 
-Une tension désigne l'écart entre là où vous êtes et là où vous voulez être. Pour en ouvrir une, cliquez sur le bouton **+** de la carte **Vue d’ensemble**, cliquez sur **+ Tension** dans l'onglet **Tensions**, ou ouvrez n'importe quel cercle ou rôle et adressez-lui une tension. Vous pouvez aussi ouvrir une tension en envoyant un email à un cercle ou à un rôle – voir [Ouvrir une tension par email](notifications.md#email-to-circle). Pour gagner du temps sur les sujets récurrents, les [coordinateurs](circle.md#coordinator) peuvent préremplir le formulaire avec des **Modèles de Tensions** réutilisables dans **Paramètres** → **Modèles de Tensions** (avec l'option **Récursif** pour les partager avec les sous-cercles).
+Une tension désigne l'écart entre là où vous êtes et là où vous voulez être. Pour en ouvrir une, cliquez sur le bouton **+** de la carte **Vue d’ensemble**, cliquez sur **+ Tension** dans l'onglet **Tensions**, ou ouvrez n'importe quel cercle ou rôle et adressez-lui une tension. Vous pouvez aussi ouvrir une tension en envoyant un email à un cercle ou à un rôle – voir [Ouvrir une tension par email](notifications.md#email-to-circle). Pour gagner du temps sur les sujets récurrents, les [coordinateurs](circle.md#coordinator) peuvent préremplir le formulaire avec des **Modèles de Tensions** réutilisables dans **Paramètres** → **Modèles de Tensions** (et [les partager avec les sous-cercles](settings.md#templates)).
 
 ## Les cinq types { #types }
 
@@ -30,7 +30,7 @@ Chaque tension a l'un de ces cinq types, qui fixe qui peut l'envoyer et qui est 
 | **<g>Opérationnel</g>** | Tâches quotidiennes, problèmes, idées et nouvelles | Toute personne autorisée à créer des tensions dans le cercle | Référent (si adressée à un rôle), assignés, abonnés, coordinateurs et pairs du cercle destinataire |
 | **<b>Gouvernance</b>** | Structure de l'organisation, cercles, rôles et mandats | Toute personne autorisée à créer des tensions dans le cercle | Comme Opérationnel |
 | **<o>Question / Aide</o>** | Questions, demandes d'aide et clarifications | Toute personne autorisée à créer des tensions dans le cercle | Comme Opérationnel |
-| **<r>Alerte</r>** | Messages internes urgents pour toute une branche | Les [coordinateurs](circle.md#coordinator) du cercle destinataire (et les propriétaires) | Tous les membres ayant un rôle dans le cercle destinataire et ses sous-cercles (invités compris si adressée au cercle racine) |
+| **<r>Alerte</r>** | Messages internes urgents pour toute une [branche](glossary.md#branch) | Les [coordinateurs](circle.md#coordinator) du cercle destinataire (et les propriétaires) | Tous les membres ayant un rôle dans le cercle destinataire et ses sous-cercles (invités compris si adressée au cercle racine) |
 | **<pr>Annonce</pr>** | Nouvelles pour toute l'organisation ou le public | Les coordinateurs du cercle racine (et les propriétaires) | Toutes les personnes qui suivent l'organisation |
 
 L'auteur, les assignés ou les [coordinateurs](circle.md#coordinator) peuvent changer le type d'une tension par la suite en cliquant sur son badge de type. Voir [Notifications et email](notifications.md) pour le détail des règles de notification.

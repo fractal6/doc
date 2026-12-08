@@ -15,13 +15,15 @@ Circles, roles and permissions decide who sees what and who can change what: a [
 
 A circle is a space that organises roles, policies and sub-circles around a common purpose.
 
+A circle and all its sub-circles form a [branch](glossary.md#branch). Some things apply to a whole branch: an [**Alert**](tension.md#types), [archiving](#archiving), and the [labels and templates](settings.md#templates) shared with sub-circles.
+
 Its visibility sets who can access its content:
 
 * **Public**: anyone.
 * **Private**: members of the organisation only, [Guests](#guest) included.
 * **Secret**: only the people who hold a role in that circle.
 
-The visibility of a circle also applies to the roles directly inside it.
+The visibility of a circle also applies to the roles directly inside it, but not to its sub-circles: each circle has its own visibility.
 
 ## Roles { #roles }
 

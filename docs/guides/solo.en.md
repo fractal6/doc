@@ -36,7 +36,7 @@ Put a thought on the board first, as a one-line draft. When an idea is worth tra
 
 ## When it grows: the mind map { #mind-map }
 
-When one board mixes clients, ideas and paperwork, add branches, each one a space called a [circle](../glossary.md#circle): **Clients**, **Ideas** and **Admin**. Then add sub-branches, which are sub-circles: one per client, one per kind of idea. The organisation map becomes your mind map.
+When one board mixes clients, ideas and paperwork, add [branches](../glossary.md#branch), each one a space called a [circle](../glossary.md#circle): **Clients**, **Ideas** and **Admin**. Then add sub-branches, which are sub-circles: one per client, one per kind of idea. The organisation map becomes your mind map.
 
 ```mermaid
 graph TD

@@ -50,5 +50,5 @@ In the other four tabs of **Settings**, you manage the labels and templates defi
 |---|---|---|---|
 | **Labels** | Coloured tags (name, colour, optional description) to categorise and filter tensions | Always inherited by sub-circles | [Tensions – Labels](tension.md#labels) |
 | **Role templates** | Reusable [role](glossary.md#role) definitions (name, colour, description, authority and mandate) | Always inherited by sub-circles | [Circles, roles and permissions](circle.md) |
-| **Tension templates** | Pre-filled tension forms (name, description, title, message, type, labels and assignees) | Shared with sub-circles when **Recursive** is checked | [Tensions](tension.md) |
-| **Project templates** | Reusable kanban board column layouts (name, description and columns) | Shared with sub-circles when **Recursive** is checked | [Projects and kanban boards](projects.md) |
+| **Tension templates** | Pre-filled tension forms (name, description, title, message, type, labels and assignees) | Inherited when **Share with sub-circles** is checked | [Tensions](tension.md) |
+| **Project templates** | Reusable kanban board column layouts (name, description and columns) | Inherited when **Share with sub-circles** is checked | [Projects and kanban boards](projects.md) |

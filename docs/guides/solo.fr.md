@@ -36,7 +36,7 @@ Posez d'abord une pensée sur le tableau, sous forme de draft d'une ligne. Quand
 
 ## Quand ça grandit : la carte mentale { #mind-map }
 
-Quand un seul tableau mélange clients, idées et paperasse, ajoutez des branches, chacune étant un espace appelé [cercle](../glossary.md#circle) : **Clients**, **Idées** et **Admin**. Ajoutez ensuite des sous-branches, qui sont des sous-cercles : un par client, un par type d'idée. La carte de l'organisation devient votre carte mentale.
+Quand un seul tableau mélange clients, idées et paperasse, ajoutez des [branches](../glossary.md#branch), chacune étant un espace appelé [cercle](../glossary.md#circle) : **Clients**, **Idées** et **Admin**. Ajoutez ensuite des sous-branches, qui sont des sous-cercles : un par client, un par type d'idée. La carte de l'organisation devient votre carte mentale.
 
 ```mermaid
 graph TD

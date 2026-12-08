@@ -19,7 +19,7 @@ A discussion thread sent to a [circle](glossary.md#circle) or a [role](glossary.
 “Something is blocking me, so I open a tension and send it to the circle in charge. Two colleagues reply, we agree on a fix, and the tension is closed.”
 { .f6a-story }
 
-A tension is the gap between where you are and where you want to be. To open one, click the **+** button on the **Overview** map, click **+ Tension** in the **Tensions** tab, or open any circle or role and send it a tension. You can also open a tension by sending an email to a circle or role – see [Open a tension by email](notifications.md#email-to-circle). To save time on recurring topics, [Coordinators](circle.md#coordinator) can pre-fill the form with reusable **Tension templates** in **Settings** → **Tension templates** (with an optional recursive setting to share them with sub-circles).
+A tension is the gap between where you are and where you want to be. To open one, click the **+** button on the **Overview** map, click **+ Tension** in the **Tensions** tab, or open any circle or role and send it a tension. You can also open a tension by sending an email to a circle or role – see [Open a tension by email](notifications.md#email-to-circle). To save time on recurring topics, [Coordinators](circle.md#coordinator) can pre-fill the form with reusable **Tension templates** in **Settings** → **Tension templates** (and [share them with sub-circles](settings.md#templates)).
 
 ## The five types { #types }
 
@@ -30,7 +30,7 @@ Every tension has one of five types, which sets who can send it and who is notif
 | **<g>Operational</g>** | Everyday tasks, issues, ideas and updates | Anyone who can create tensions in the circle | Lead link (if sent to a role), assignees, subscribers, Coordinators and Peers of the receiving circle |
 | **<b>Governance</b>** | Organisational structure, circles, roles and mandates | Anyone who can create tensions in the circle | Same as Operational |
 | **<o>Question & help</o>** | Questions, help requests and clarifications | Anyone who can create tensions in the circle | Same as Operational |
-| **<r>Alert</r>** | Urgent internal messages for a whole branch | [Coordinators](circle.md#coordinator) of the receiving circle (and Owners) | Every member with a role in the receiving circle and its sub-circles (Guests included if sent to the root circle) |
+| **<r>Alert</r>** | Urgent internal messages for a whole [branch](glossary.md#branch) | [Coordinators](circle.md#coordinator) of the receiving circle (and Owners) | Every member with a role in the receiving circle and its sub-circles (Guests included if sent to the root circle) |
 | **<pr>Announcement</pr>** | Organisation-wide or public news | Coordinators of the root circle (and Owners) | Everyone watching the organisation |
 
 The author, assignees or [Coordinators](circle.md#coordinator) can change a tension's type later by clicking its type badge. See [Notifications and email](notifications.md) for the full notification rules.
