@@ -10,5 +10,18 @@
   <meta property="og:image" content="{{ config.site_url }}assets/og-image.png">
   <meta property="og:locale" content="{{ config.theme.language }}">
   <meta name="twitter:card" content="summary">
+  <script>
+    // Language: the switcher choice, else the browser language, sends an English page to its translated twin.
+    // NOTE(gotcha): one-way on purpose, a /fr/ URL is an explicit choice (app Quick help, shared links).
+    try {
+      var lang = localStorage.getItem("f6-lang") || navigator.language.slice(0, 2);
+      document.addEventListener("click", function (e) {
+        var a = e.target.closest(".md-select__link[hreflang]");
+        if (a) localStorage.setItem("f6-lang", a.hreflang);
+      });
+      var alt = document.documentElement.lang === "en" && lang !== "en" && document.querySelector('link[rel="alternate"][hreflang="' + lang + '"]');
+      if (alt) location.replace(alt.href + location.search + location.hash);
+    } catch (e) {}
+  </script>
   {% endif %}
 {% endblock %}
