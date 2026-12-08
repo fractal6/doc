@@ -1,41 +1,131 @@
-# Welcome to Fractale documentation
+---
+title: Self-organisation platform for teams
+description: Fractale is a self-organisation platform. Discuss in tensions, run projects on kanban boards and map your teams as circles and roles.
+hide:
+  - toc
+---
 
-**Fractale** ([fractale.co](https://fractale.co){:target="_blank"}) is a platform for self-organisation. That means a shift from pyramidal management with subordination relationships towards fractal circles with relationships based on trust and peer to peer commitment.
+# Fractale, a self-organisation platform
 
-It is designed around the concept that an organisation can be represented as a tree and should follow principles of transparency, governance decentralization and authority distribution. A tree divides in branches and form leaves, likewise an organisation divides in **Circles** that can have **Roles**. Both, circles and roles have an associated descriptive document, called **Mandate**, intended to define its purpose and operating rules. Finally, the communication inside the organisation is done through **Tensions**, and make the link between users and organisations. You can think of a tension as an email, but more structured and more powerful.
+**Fractale** ([fractale.co](https://fractale.co){:target="_blank"}) brings discussions ([tensions](tension.md)), [kanban boards](projects.md) and a live map of [circles and roles](circle.md) together, so everyone sees who does what and can act with autonomy. Your team is a living organism with its own culture and rhythm. You build the structure that fits it and change it as it grows.
 
-The platform offers a radical transparency of the structure of the organisation, allows members to communicate through a tensions publishing system, and organisations to evolve. Its goal is to facilitate organisations to achieve their goals through mutual aid and collective intelligence.
+[Quick start (5 min)](start/quickstart.md){ .md-button .md-button--primary }
+[How it works](start/how-it-works.md){ .md-button }
+[Reference ↓](#reference){ .f6-cta-link }
+{ .f6-cta }
 
-To do so, the platform focus on three core design principles:
+## What are you looking for? { #start }
 
-* **Transparency**: each member of an organisation is able to see the organisation structure and its components according to their roles: [circles, roles, mandates](circle.md), [tensions and journals](tension.md).
-* **Tension-driven** decision making: Each member of the organisation can communicate through [tensions](tension.md) who can be collectively discussed in order to be solved.
-* **Adaptation**: organisations are dynamic and evolve through a dialogue between the current institutions and the tensions. This translates by the ability to [modify the structure of the organisation incrementally](_shorts/help.md).
+<div class="grid cards f6q" markdown>
 
-Organisations are seen like graphs, or trees, which are akin to living entities and where their members can intuitively visit them, and interact with, in order to:
+-   __[How do I keep track of a task or a problem?](tension.md)__
 
-* Quickly understand who is doing what.
-* Quickly understand what is to be done.
-* Quickly detect and respond to tensions.
-* Quickly find the right people to contact to get information.
-* Facilitate the on-boarding flow of newcomers.
-* Be robust to growth and reorganisation.
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "q-tension.html"
+    ///
 
+    Open a tension: one thread to discuss it, assign it and close it.
 
-It is inspired by several ideas and initiatives [^1]:
+-   __[How do I organise my own ideas?](guides/solo.md)__
 
-* The [Holacracy](https://en.wikipedia.org/wiki/Holacracy){:target="_blank"} and its [constitution](https://www.holacracy.org/constitution)
-* The [Sociocracy](https://en.wikipedia.org/wiki/Sociocracy){:target="_blank"}
-* The [Teal organisation](https://reinventingorganisationswiki.com){:target="_blank"}
-* The [Stigmergy](https://wiki.p2pfoundation.net/Stigmergy){:target="_blank"}
-<!--* The [liberated company](https://en.wikipedia.org/wiki/Liberated_company). -->
-* Collaborative tool for developer such as [Gitlab](https://en.wikipedia.org/wiki/GitLab){:target="_blank"} and [Github](https://github.com){:target="_blank"}.
-* The way living organism are designed, made up of organs that are simultaneously interdependent *and* autonomous but act towards a common purpose and capable of adaptation according to inner and outer tensions.
-* And some real-life experiences.
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "q-solo.html"
+    ///
 
-You are welcome to try and build your organisation on [Fractale](https://fractale.co). We invite you to contact us is you need help or have questions. Feedback are extremly important for us in order to drive the platform in accordance to real-word needs and deliver the best experience to improve collective intelligence.
+    A private space with one board and an idea inbox.
 
-Finally, Fractale is a free and open-source project licensed under AGPLv3. Our repository is available and open to contribution on Github: [https://github.com/fractal6](https://github.com/fractal6).
+-   __[How do I manage a project?](guides/project-board.md)__
 
-[^1]: But note that we do not pretend to conform to any of this solution and rather aims to be adaptable to a plurality of organisational approaches.
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "q-project.html"
+    ///
 
+    Put the work on a board and move the cards as it goes on.
+
+-   __[How do I design my organisation in Fractale?](guides/organisation-layout.md)__
+
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "q-structure.html"
+    ///
+
+    Shape your own org chart: when to use a circle, a role or a board, and who sees what.
+
+-   __[What organisation models can I build from?](guides/organisation-types.md)__
+
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "q-types.html"
+    ///
+
+    Eight reference structures, from a flat team to holacracy: what each solves, what it costs, and a starter kit to adapt.
+
+-   __[I was invited: what can I do?](start/what-can-i-do.md)__
+
+    /// html | div.f6n-img
+        markdown: html
+    --8<-- "q-invited.html"
+    ///
+
+    What you can see and do as a guest, a member or a coordinator.
+
+</div>
+
+## Reference { #reference }
+
+<div class="grid cards" markdown>
+
+-   :material-forum-outline:{ .lg .middle } __[Tensions](tension.md)__
+
+    ---
+
+    Discussion threads for tasks, issues and governance: types, labels, @mentions and templates.
+
+-   :material-view-column-outline:{ .lg .middle } __[Projects and boards](projects.md)__
+
+    ---
+
+    Kanban boards made of columns, tensions and drafts, with templates and collaborators.
+
+-   :material-chart-bubble:{ .lg .middle } __[Circles, roles and permissions](circle.md)__
+
+    ---
+
+    Visibility, mandates, Peer and Coordinator authority, and governance modes.
+
+-   :material-account-plus-outline:{ .lg .middle } __[Invitations and membership](invitations.md)__
+
+    ---
+
+    Invite people by username or email; Guest and Member statuses.
+
+-   :material-bell-outline:{ .lg .middle } __[Notifications and email](notifications.md)__
+
+    ---
+
+    Who gets notified, how email works, and how to get fewer notifications.
+
+-   :material-cog-outline:{ .lg .middle } __[Organisation settings](settings.md)__
+
+    ---
+
+    Avatar, access and tension switches, custom vocabulary, labels and templates.
+
+-   :material-lightning-bolt-outline:{ .lg .middle } __[Quick help](quick-help.md)__
+
+    ---
+
+    Short how-tos for everyday actions: open a tension, invite someone, add a role or a circle.
+
+-   :material-book-open-variant-outline:{ .lg .middle } __[Glossary](glossary.md)__
+
+    ---
+
+    The Fractale words in plain language: tension, circle, role, mandate, guest, member.
+
+</div>
+
+The code of Fractale is on [GitHub](https://github.com/fractal6){:target="_blank"} and open to contributions. For help or feedback, join the [Matrix chat](https://matrix.to/#/#fractal6:matrix.org){:target="_blank"}.

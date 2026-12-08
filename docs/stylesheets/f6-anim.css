@@ -1,0 +1,337 @@
+/*
+ * f6-anim: looping SVG scenes in the Fractale visual language. Pure CSS (no script, no @property),
+ * no theme framework class or variable, so the app welcome page can reuse this file as is.
+ *
+ * Markup: <figure class="f6a" tabindex="0"><svg viewBox="0 0 640 360" aria-hidden="true">...</svg></figure>
+ * Labels: <text class="f6a-label"><tspan data-l="en">Team</tspan><tspan data-l="fr">Équipe</tspan></text>,
+ *   the tspan not matching <html lang> is hidden.
+ *
+ * Looks (plain SVG shapes):
+ *   f6a-circle + f6a-lvl-0..3   circle-packing background by depth (0 = root)
+ *   f6a-role (peer by default)  + f6a-coordinator | f6a-guest | f6a-pending
+ *   f6a-user                    user disc drawn at the origin, placed by a <g transform="translate(x y)">:
+ *                               <g class="f6a-user" style="--c:#hex"><circle r="10"/><path d="GLYPH"/></g>
+ *                               person GLYPH: M-3.4-2.8a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0ZM-6 7Q-6 1.6 0 1.6T6 7Z
+ *                               agent GLYPH:  M-1.3-6.6a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0-2.6 0ZM-.6-5.4h1.2v2h-1.2Z
+ *                                             M-5.5-3.4h11v8.4h-11ZM-3.2-.6h2.2v2.2h-2.2ZM1-.6h2.2v2.2h-2.2Z
+ *   f6a-card, f6a-column        board card and column (rect)
+ *   f6a-bubble, f6a-badge       comment bubble, small pill (badge colour from --c)
+ *   f6a-tag                     white text on a badge (status tag, button)
+ *   f6a-mail, f6a-bell          envelope and bell outlines (draw the shape, the class paints it)
+ *                               + f6a-off: unlit (no notification)
+ *   f6a-edge, f6a-cursor        connector line, pointer arrow
+ *   f6a-label                   text
+ *
+ * Timeline: one loop of --f6a-loop (10s) in 10 slots of 1s. Slot 9 is the reset: everything fades
+ * out and returns to its start, so slots 0..8 are usable.
+ *   f6a-in-N    hidden until slot N, then pops in
+ *   f6a-out-N   visible (fades in at slot 0) until slot N, then fades out
+ *   f6a-move-N  translates by (--dx, --dy) during slot N (draw the element at its start position)
+ * The unanimated style is the final frame (shown under reduced motion): in = visible,
+ * out = hidden, move = translated.
+ *
+ * Continuous motions: f6a-pulse (role/node beat), f6a-breathe (slow scale), f6a-flow (dashed edge).
+ *
+ * Rules: one animated class per element; nest <g> to combine (e.g. <g class="f6a-in-2"><g class="f6a-move-4">).
+ * Animated classes set the CSS transform, which overrides an SVG transform attribute on the same element.
+ * Keyboard focus pauses the scene.
+ *
+ * NOTE(assume): the app's injected HTML may need -webkit- prefixed keyframes (docs/static-content.md),
+ * add them when the welcome page adopts this file.
+ */
+
+.f6a {
+    --f6a-loop: 10s;
+    --f6a-font: Quicksand, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+    /* Light theme, from fractal6-ui.elm assets/sass/fractal6-variables.scss ($f6-light-*) */
+    --f6a-primary: #7070ee;
+    --f6a-success: #1ca64c;
+    --f6a-warning: #d38e23;
+    --f6a-danger: #ff5338;
+    --f6a-link: #1293d8;
+    --f6a-text: hsl(221, 14%, 29%);
+    --f6a-name: hsl(221, 14%, 20%);
+    --f6a-surface: #fff;
+    --f6a-evidence: #f8f4fd;
+    --f6a-border: hsl(221, 14%, 60%);
+    --f6a-weak: hsl(221, 14%, 48%);
+    --f6a-avatar-bg: #eeeeff;
+    --f6a-lvl-0: #f6f8fa;
+    --f6a-lvl-1: #e5e5e5;
+    --f6a-lvl-2: #bababa;
+    --f6a-lvl-3: #a3a3a3;
+    --f6a-coordinator: #d38e23;
+    --f6a-peer: #7070ee;
+    --f6a-guest: #668099;
+    --f6a-pending: hsl(171, 100%, 41%);
+}
+
+[data-md-color-scheme="slate"] .f6a {
+    /* Dark theme ($f6-dark-*) */
+    --f6a-danger: hsl(348, 100%, 70%);
+    --f6a-link: #7af2bf;
+    --f6a-text: hsl(221, 14%, 71%);
+    --f6a-name: hsl(221, 14%, 90%);
+    --f6a-surface: hsl(221, 14%, 9%);
+    --f6a-evidence: #212830;
+    --f6a-border: hsl(221, 14%, 24%);
+    --f6a-weak: hsl(221, 14%, 53%);
+    --f6a-avatar-bg: #00000052;
+    --f6a-lvl-0: #202328;
+    --f6a-lvl-1: #3d3d52;
+    --f6a-lvl-2: #565673;
+    --f6a-lvl-3: #7272a3;
+}
+
+/* Layout: full width up to the viewBox size, scales down on small screens */
+figure.f6a {
+    display: block;
+    width: 100%;
+    max-width: 640px;
+    margin: 1.5em auto;
+    border-radius: 8px;
+}
+
+figure.f6a:focus-visible {
+    outline: 2px solid var(--f6a-link);
+    outline-offset: 4px;
+}
+
+.f6a svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
+
+.f6a svg * {
+    transform-box: fill-box;
+    transform-origin: center;
+}
+
+html:lang(fr) .f6a [data-l=en],
+html:not(:lang(fr)) .f6a [data-l=fr] {
+    display: none;
+}
+
+/*
+ * Looks
+ */
+
+.f6a-circle { fill: var(--f6a-lvl-0); }
+.f6a-lvl-0 { fill: var(--f6a-lvl-0); stroke: var(--f6a-border); stroke-width: 1.5; }
+.f6a-lvl-1 { fill: var(--f6a-lvl-1); }
+.f6a-lvl-2 { fill: var(--f6a-lvl-2); }
+.f6a-lvl-3 { fill: var(--f6a-lvl-3); }
+
+.f6a-role { fill: var(--f6a-peer); }
+.f6a-role.f6a-coordinator { fill: var(--f6a-coordinator); }
+.f6a-role.f6a-guest { fill: var(--f6a-guest); }
+.f6a-role.f6a-pending { fill: var(--f6a-pending); }
+
+.f6a-user > circle {
+    fill: var(--c, var(--f6a-link));
+    stroke: var(--f6a-surface);
+    stroke-width: 2;
+}
+
+.f6a-user > path { fill: #fff; fill-rule: evenodd; }
+
+.f6a-card {
+    fill: var(--f6a-surface);
+    stroke: var(--f6a-border);
+    stroke-width: 1;
+    rx: 6px;
+}
+
+.f6a-column {
+    fill: var(--f6a-lvl-0);
+    stroke: var(--f6a-border);
+    stroke-width: 1;
+    rx: 8px;
+}
+
+.f6a-bubble {
+    fill: var(--f6a-evidence);
+    stroke: var(--f6a-border);
+    stroke-width: 1;
+}
+
+.f6a-badge {
+    fill: var(--c, var(--f6a-primary));
+    rx: 8px;
+}
+
+.f6a-mail {
+    fill: var(--f6a-surface);
+    stroke: var(--f6a-link);
+    stroke-width: 2;
+    stroke-linejoin: round;
+}
+
+.f6a-bell {
+    fill: var(--f6a-warning);
+    stroke: var(--f6a-surface);
+    stroke-width: 1.5;
+}
+
+.f6a-bell.f6a-off,
+.f6a-mail.f6a-off {
+    fill: none;
+    stroke: var(--f6a-weak);
+}
+
+.f6a-edge {
+    fill: none;
+    stroke: var(--f6a-weak);
+    stroke-width: 2;
+    stroke-linecap: round;
+}
+
+.f6a-cursor {
+    fill: var(--f6a-text);
+    stroke: var(--f6a-surface);
+    stroke-width: 1.5;
+    stroke-linejoin: round;
+}
+
+.f6a-label {
+    fill: var(--f6a-name);
+    font-family: var(--f6a-font);
+    font-size: 15px;
+    font-weight: 700;
+    text-anchor: middle;
+}
+
+.f6a-tag {
+    fill: #fff;
+    font-family: var(--f6a-font);
+    font-size: 12px;
+    font-weight: 700;
+    text-anchor: middle;
+}
+
+/* Keep labels legible when the scene shrinks to phone width */
+@media (max-width: 480px) {
+    .f6a-label { font-size: 20px; }
+}
+
+/*
+ * Timeline
+ */
+
+.f6a [class*="f6a-in-"],
+.f6a [class*="f6a-out-"],
+.f6a [class*="f6a-move-"] {
+    animation-duration: var(--f6a-loop);
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+
+.f6a-out-1, .f6a-out-2, .f6a-out-3, .f6a-out-4,
+.f6a-out-5, .f6a-out-6, .f6a-out-7, .f6a-out-8 { opacity: 0; }
+
+.f6a-move-0, .f6a-move-1, .f6a-move-2, .f6a-move-3, .f6a-move-4,
+.f6a-move-5, .f6a-move-6, .f6a-move-7, .f6a-move-8 {
+    transform: translate(var(--dx, 0), var(--dy, 0));
+}
+
+.f6a-in-0 { animation-name: f6a-in-0; }
+.f6a-in-1 { animation-name: f6a-in-1; }
+.f6a-in-2 { animation-name: f6a-in-2; }
+.f6a-in-3 { animation-name: f6a-in-3; }
+.f6a-in-4 { animation-name: f6a-in-4; }
+.f6a-in-5 { animation-name: f6a-in-5; }
+.f6a-in-6 { animation-name: f6a-in-6; }
+.f6a-in-7 { animation-name: f6a-in-7; }
+.f6a-in-8 { animation-name: f6a-in-8; }
+
+.f6a-out-1 { animation-name: f6a-out-1; }
+.f6a-out-2 { animation-name: f6a-out-2; }
+.f6a-out-3 { animation-name: f6a-out-3; }
+.f6a-out-4 { animation-name: f6a-out-4; }
+.f6a-out-5 { animation-name: f6a-out-5; }
+.f6a-out-6 { animation-name: f6a-out-6; }
+.f6a-out-7 { animation-name: f6a-out-7; }
+.f6a-out-8 { animation-name: f6a-out-8; }
+
+.f6a-move-0 { animation-name: f6a-move-0; }
+.f6a-move-1 { animation-name: f6a-move-1; }
+.f6a-move-2 { animation-name: f6a-move-2; }
+.f6a-move-3 { animation-name: f6a-move-3; }
+.f6a-move-4 { animation-name: f6a-move-4; }
+.f6a-move-5 { animation-name: f6a-move-5; }
+.f6a-move-6 { animation-name: f6a-move-6; }
+.f6a-move-7 { animation-name: f6a-move-7; }
+.f6a-move-8 { animation-name: f6a-move-8; }
+
+/* in-N: pop in at N0%, hold, fade out in the reset slot (90-95%) */
+@keyframes f6a-in-0 { 0% { opacity: 0; transform: scale(.3); } 3% { opacity: 1; transform: scale(1.08); } 5%, 90% { opacity: 1; transform: none; } 95%, 100% { opacity: 0; transform: none; } }
+@keyframes f6a-in-1 { 0%, 10% { opacity: 0; transform: scale(.3); } 13% { opacity: 1; transform: scale(1.08); } 15%, 90% { opacity: 1; transform: none; } 95%, 100% { opacity: 0; transform: none; } }
+@keyframes f6a-in-2 { 0%, 20% { opacity: 0; transform: scale(.3); } 23% { opacity: 1; transform: scale(1.08); } 25%, 90% { opacity: 1; transform: none; } 95%, 100% { opacity: 0; transform: none; } }
+@keyframes f6a-in-3 { 0%, 30% { opacity: 0; transform: scale(.3); } 33% { opacity: 1; transform: scale(1.08); } 35%, 90% { opacity: 1; transform: none; } 95%, 100% { opacity: 0; transform: none; } }
+@keyframes f6a-in-4 { 0%, 40% { opacity: 0; transform: scale(.3); } 43% { opacity: 1; transform: scale(1.08); } 45%, 90% { opacity: 1; transform: none; } 95%, 100% { opacity: 0; transform: none; } }
+@keyframes f6a-in-5 { 0%, 50% { opacity: 0; transform: scale(.3); } 53% { opacity: 1; transform: scale(1.08); } 55%, 90% { opacity: 1; transform: none; } 95%, 100% { opacity: 0; transform: none; } }
+@keyframes f6a-in-6 { 0%, 60% { opacity: 0; transform: scale(.3); } 63% { opacity: 1; transform: scale(1.08); } 65%, 90% { opacity: 1; transform: none; } 95%, 100% { opacity: 0; transform: none; } }
+@keyframes f6a-in-7 { 0%, 70% { opacity: 0; transform: scale(.3); } 73% { opacity: 1; transform: scale(1.08); } 75%, 90% { opacity: 1; transform: none; } 95%, 100% { opacity: 0; transform: none; } }
+@keyframes f6a-in-8 { 0%, 80% { opacity: 0; transform: scale(.3); } 83% { opacity: 1; transform: scale(1.08); } 85%, 90% { opacity: 1; transform: none; } 95%, 100% { opacity: 0; transform: none; } }
+
+/* out-N: fade in at 0%, fade out at N0% */
+@keyframes f6a-out-1 { 0% { opacity: 0; } 3%, 10% { opacity: 1; } 14%, 100% { opacity: 0; } }
+@keyframes f6a-out-2 { 0% { opacity: 0; } 3%, 20% { opacity: 1; } 24%, 100% { opacity: 0; } }
+@keyframes f6a-out-3 { 0% { opacity: 0; } 3%, 30% { opacity: 1; } 34%, 100% { opacity: 0; } }
+@keyframes f6a-out-4 { 0% { opacity: 0; } 3%, 40% { opacity: 1; } 44%, 100% { opacity: 0; } }
+@keyframes f6a-out-5 { 0% { opacity: 0; } 3%, 50% { opacity: 1; } 54%, 100% { opacity: 0; } }
+@keyframes f6a-out-6 { 0% { opacity: 0; } 3%, 60% { opacity: 1; } 64%, 100% { opacity: 0; } }
+@keyframes f6a-out-7 { 0% { opacity: 0; } 3%, 70% { opacity: 1; } 74%, 100% { opacity: 0; } }
+@keyframes f6a-out-8 { 0% { opacity: 0; } 3%, 80% { opacity: 1; } 84%, 100% { opacity: 0; } }
+
+/* move-N: travel during N0%..N6%, return in the reset slot once faded (95-100%) */
+@keyframes f6a-move-0 { 0% { transform: none; } 6%, 95% { transform: translate(var(--dx, 0), var(--dy, 0)); } 100% { transform: none; } }
+@keyframes f6a-move-1 { 0%, 10% { transform: none; } 16%, 95% { transform: translate(var(--dx, 0), var(--dy, 0)); } 100% { transform: none; } }
+@keyframes f6a-move-2 { 0%, 20% { transform: none; } 26%, 95% { transform: translate(var(--dx, 0), var(--dy, 0)); } 100% { transform: none; } }
+@keyframes f6a-move-3 { 0%, 30% { transform: none; } 36%, 95% { transform: translate(var(--dx, 0), var(--dy, 0)); } 100% { transform: none; } }
+@keyframes f6a-move-4 { 0%, 40% { transform: none; } 46%, 95% { transform: translate(var(--dx, 0), var(--dy, 0)); } 100% { transform: none; } }
+@keyframes f6a-move-5 { 0%, 50% { transform: none; } 56%, 95% { transform: translate(var(--dx, 0), var(--dy, 0)); } 100% { transform: none; } }
+@keyframes f6a-move-6 { 0%, 60% { transform: none; } 66%, 95% { transform: translate(var(--dx, 0), var(--dy, 0)); } 100% { transform: none; } }
+@keyframes f6a-move-7 { 0%, 70% { transform: none; } 76%, 95% { transform: translate(var(--dx, 0), var(--dy, 0)); } 100% { transform: none; } }
+@keyframes f6a-move-8 { 0%, 80% { transform: none; } 86%, 95% { transform: translate(var(--dx, 0), var(--dy, 0)); } 100% { transform: none; } }
+
+/*
+ * Continuous motions (durations divide the loop, so they stay in phase with it)
+ */
+
+.f6a-pulse { animation: f6a-pulse calc(var(--f6a-loop) / 2) ease-in-out infinite; }
+.f6a-breathe { animation: f6a-breathe var(--f6a-loop) ease-in-out infinite; }
+.f6a-flow {
+    stroke-dasharray: 6 6;
+    animation: f6a-flow calc(var(--f6a-loop) / 10) linear infinite;
+}
+
+@keyframes f6a-pulse {
+    0%, 100% { transform: none; opacity: 1; }
+    50% { transform: scale(1.08); opacity: .8; }
+}
+
+@keyframes f6a-breathe {
+    0%, 100% { transform: none; }
+    50% { transform: scale(1.02); }
+}
+
+@keyframes f6a-flow {
+    to { stroke-dashoffset: -12; }
+}
+
+/*
+ * Accessibility: pause on keyboard focus (WCAG 2.2.2), no motion when reduced (shows the final frame)
+ */
+
+.f6a:focus-visible * {
+    animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .f6a * {
+        animation: none;
+    }
+}

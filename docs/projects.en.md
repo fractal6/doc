@@ -1,0 +1,61 @@
+---
+title: Projects and kanban boards
+description: "Follow a circle's work on projects and kanban boards in Fractale: columns, cards made of tensions or drafts, templates, collaborators and permissions."
+---
+
+# Projects and kanban boards
+
+Projects and kanban boards let a circle follow its work: a project is a board of columns whose cards are [tensions](glossary.md#tension) or drafts.
+
+--8<-- "board.html"
+“I take a card from Todo, drag it to In Progress, then to Done. The quick note I left as a draft becomes a tension the day it needs a discussion.”
+{ .f6a-story }
+
+For a step-by-step example, see [Run a project with a board](guides/project-board.md).
+
+## Projects
+
+A project belongs to the circle where it was created and is listed in that circle's **Projects** tab, under **Open** or **Closed**. The tab also lists the **Sub-circle projects**.
+
+A project has a **Name**, an optional **Description**, a column layout, **Collaborators** and **Permissions**. Anyone who can see the circle can see its projects; collaborators can always see them.
+
+Creating a project needs Coordinator rights on the circle, or to be an [Owner](circle.md#owner): in the **Projects** tab, click **New project**. From the project menu (**...**) in the list, the same people can **Edit** it, **Move** it to another circle, and **Close** or **Reopen** it.
+
+## Columns
+
+Each column has a name, a description and a colour. On the board, the **Add column** box after the last column adds one, and the column menu (**...**) has **Edit**, **Add tensions here**, **Select all cards**, **Delete column** and **Remove items from this column**. Drag a column header to reorder the columns.
+
+Tensions added with **Add tensions to project** land in a **Triage** column at the start of the board, hidden while it is empty.
+
+## Cards
+
+A card is one of two kinds:
+
+- **A tension**: the card opens the tension, with its comments, labels and assignees. A tension can be on several projects.
+- **A draft**: a title and an optional message, without a discussion thread. Create one with the **+** of a column header; the first line is the title. When it needs a thread, open its menu and choose **Convert draft to tension**, or **Delete draft**.
+
+To add existing tensions, click **Add tensions to project** on the board, or **Add tensions here** in a column menu. From a tension page, the **Projects** section adds the tension to a project.
+
+Drag a card to move it. Click a card to select it, **Ctrl**+click (**Cmd**+click on macOS) to select more, or use **Select all cards** in a column menu; dragging one selected card moves the whole selection. Adding a tension to a project and moving its card show up in the tension history.
+
+## Templates
+
+In the project form, the **Column layout** menu starts on **Simple Kanban**: **Todo**, **In Progress** and **Done**. It also lists the project templates available in the circle and **Create a new project template**.
+
+Manage project templates in the **Settings** tab, under **Project templates**. A template defined in a circle with **Share with sub-circles** checked is also available in its sub-circles. Creating and editing templates needs Coordinator rights on that circle.
+
+## Who can edit a board
+
+Editing a board means adding, moving and removing its columns and cards. These people can do it:
+
+| Who | When |
+|---|---|
+| Coordinators of the project's circle, and the Owners | Always |
+| **Collaborators** | Always; add them in the project form or in **Project settings** |
+| Members who hold a role | **Allow peers to edit** is on |
+| [Guests](circle.md#guest) | **Allow guests to edit** is on |
+
+Both options are off by default. Change them in the project form, or in the **Permissions** section of **Project settings**, opened from the board toolbar.
+
+!!! note
+    Collaborators and the two options open the board only. Renaming, moving, closing the project and changing its settings still need Coordinator rights on its circle.

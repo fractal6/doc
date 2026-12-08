@@ -6,7 +6,8 @@ pages:
     - main
   script:
     - uv sync --frozen
-    - uv run mkdocs build --site-dir public
+    - uv run python scripts/check_docs.py
+    - uv run mkdocs build --strict --site-dir public
   artifacts:
     paths:
       - public

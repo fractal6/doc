@@ -1,0 +1,313 @@
+/*
+ * f6-struct: circular organisation-structure diagrams inspired by sociocracy circle maps.
+ * Pure CSS over inline bilingual SVG (<tspan data-l="en"> / <tspan data-l="fr">).
+ * Works in light and dark (slate) themes.
+ *
+ * Markup:
+ *   <figure class="f6s"><svg viewBox="0 0 640 310" aria-hidden="true">...</svg></figure>
+ *
+ * Circle classes (combine colour + optional modifier):
+ *   f6s-c            base circle shape
+ *   f6s-neutral | f6s-green | f6s-blue | f6s-violet | f6s-amber | f6s-pink
+ *   f6s-secret       muted dashed circle (Secret circle; only in s-layout.html, the layout guide teaches visibility)
+ *   f6s-band         translucent horizontal ribbon (Chapters crossing Squads)
+ *
+ * Role dots (always inside their circle):
+ *   f6s-coord        Coordinator role (amber-gold disc with surface halo)
+ *   f6s-peer         Peer role (surface disc with ink stroke)
+ *
+ * Connectors & text:
+ *   f6s-flow         dashed line between two circles that work together. Never an arrow: in Fractale
+ *                    communication goes both ways (tensions travel up, down and sideways)
+ *   f6s-callout      thin plain line from a shape to its annotation
+ *   f6s-loop         soft dashed sociocratic feedback loop through linked circles
+ *   f6s-title        circle name (bold)
+ *   f6s-sub          small governance-mode tag under a circle name
+ *   f6s-note         annotation text beside arrows or dots
+ *
+ * Clickable overview tiles (s-typologies.html):
+ *   f6s-tile         <a> wrapper around one shape silhouette + title
+ *   f6s-tile-bg      rounded hit-area rect (transparent at rest, tinted on hover/focus)
+ *   f6s-tile-title   shape name under a tile silhouette
+ */
+
+.md-typeset figure.f6s,
+.f6s {
+    --f6s-surface: #fafbfc;
+    --f6s-border: rgba(30, 41, 59, 0.12);
+    --f6s-ink: #1e293b;
+    --f6s-muted: #526071;
+    --f6s-paper: #ffffff;
+    --f6s-coord: #f59e0b;
+    --f6s-coord-stroke: #92400e;
+    --f6s-flow: #64748b;
+    --f6s-loop: #ffffff;
+    --f6s-fill-alpha: 0.22;
+    --f6s-font: Quicksand, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+    --c-neutral: #64748b;
+    --c-green: #10b981;
+    --c-blue: #0ea5e9;
+    --c-violet: #7c5cfc;
+    --c-amber: #f59e0b;
+    --c-pink: #ec4899;
+
+    display: block;
+    width: 100%;
+    max-width: 680px;
+    box-sizing: border-box;
+    margin: 1rem auto 1.25rem;
+    padding: 0.65rem 0.85rem;
+    background: var(--f6s-surface);
+    border: 1px solid var(--f6s-border);
+    border-radius: 0.75rem;
+}
+
+[data-md-color-scheme="slate"] .md-typeset figure.f6s,
+[data-md-color-scheme="slate"] .f6s {
+    --f6s-surface: #1b2230;
+    --f6s-border: rgba(226, 232, 240, 0.14);
+    --f6s-ink: #f1f5f9;
+    --f6s-muted: #94a3b8;
+    --f6s-paper: #1e293b;
+    --f6s-coord: #fbbf24;
+    --f6s-coord-stroke: #fef3c7;
+    --f6s-flow: #94a3b8;
+    --f6s-loop: rgba(241, 245, 249, 0.75);
+    --f6s-fill-alpha: 0.26;
+
+    --c-neutral: #94a3b8;
+    --c-green: #34d399;
+    --c-blue: #38bdf8;
+    --c-violet: #a78bfa;
+    --c-amber: #fbbf24;
+    --c-pink: #f472b6;
+}
+
+.f6s svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    font-family: var(--f6s-font);
+}
+
+html:lang(fr) .f6s [data-l=en],
+html:not(:lang(fr)) .f6s [data-l=fr] {
+    display: none;
+}
+
+/* Circles */
+.f6s-c {
+    fill: var(--c, var(--c-neutral));
+    fill-opacity: var(--f6s-fill-alpha);
+    stroke: var(--c, var(--c-neutral));
+    stroke-width: 1.75;
+}
+
+.f6s-neutral { --c: var(--c-neutral); }
+.f6s-green   { --c: var(--c-green); }
+.f6s-blue    { --c: var(--c-blue); }
+.f6s-violet  { --c: var(--c-violet); }
+.f6s-amber   { --c: var(--c-amber); }
+.f6s-pink    { --c: var(--c-pink); }
+
+.f6s-secret {
+    fill-opacity: 0.16;
+    stroke-dasharray: 5 4;
+    stroke-width: 1.75;
+}
+
+.f6s-band {
+    fill: var(--c, var(--c-violet));
+    fill-opacity: 0.15;
+    stroke: var(--c, var(--c-violet));
+    stroke-width: 1.5;
+    stroke-dasharray: 4 3;
+}
+
+.f6s-card {
+    fill: var(--f6s-paper);
+    stroke: var(--f6s-flow);
+    stroke-width: 1.4;
+}
+
+/* Role dots */
+.f6s-coord {
+    fill: var(--f6s-coord);
+    stroke: var(--f6s-paper);
+    stroke-width: 2.2;
+}
+
+.f6s-coord-ring {
+    fill: none;
+    stroke: var(--f6s-coord-stroke);
+    stroke-width: 1.2;
+}
+
+.f6s-peer {
+    fill: var(--f6s-paper);
+    stroke: var(--f6s-ink);
+    stroke-width: 1.75;
+}
+
+/* Flows and loops */
+.f6s-flow {
+    fill: none;
+    stroke: var(--f6s-flow);
+    stroke-width: 1.7;
+    stroke-dasharray: 5 4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.f6s-flow-solid {
+    fill: none;
+    stroke: var(--f6s-flow);
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.f6s-callout {
+    fill: none;
+    stroke: var(--f6s-flow);
+    stroke-width: 1;
+    stroke-linecap: round;
+}
+
+.f6s-loop {
+    fill: none;
+    stroke: var(--f6s-loop);
+    stroke-width: 2.2;
+    stroke-dasharray: 5 5;
+    stroke-linecap: round;
+    opacity: 0.85;
+}
+
+/* Text */
+.f6s-title {
+    fill: var(--f6s-ink);
+    font-size: 13.5px;
+    font-weight: 700;
+    text-anchor: middle;
+}
+
+.f6s-sub {
+    fill: var(--f6s-muted);
+    font-size: 11px;
+    font-weight: 600;
+    text-anchor: middle;
+}
+
+.f6s-note {
+    fill: var(--f6s-muted);
+    font-size: 11.5px;
+    font-weight: 500;
+    text-anchor: middle;
+}
+
+.f6s-note-l { text-anchor: start; }
+.f6s-note-r { text-anchor: end; }
+
+/* Clickable overview tiles (s-typologies.html) */
+.f6s-tile {
+    cursor: pointer;
+    text-decoration: none;
+    outline: none;
+}
+
+.f6s-tile-bg {
+    fill: var(--f6s-ink);
+    fill-opacity: 0;
+    stroke: transparent;
+    stroke-width: 1.5;
+    transition: fill-opacity 0.15s ease, stroke 0.15s ease;
+}
+
+.f6s-tile:hover .f6s-tile-bg,
+.f6s-tile:focus-visible .f6s-tile-bg {
+    fill-opacity: 0.05;
+    stroke: var(--f6s-border);
+}
+
+.f6s-tile:focus-visible .f6s-tile-bg {
+    stroke: var(--f6s-flow);
+    stroke-width: 1.75;
+}
+
+.f6s-tile-title {
+    fill: var(--f6s-ink);
+    font-size: 12px;
+    font-weight: 700;
+    text-anchor: middle;
+}
+
+.f6s-tile .f6s-c          { stroke-width: 1.4; }
+.f6s-tile .f6s-band       { stroke-width: 1.2; stroke-dasharray: 3 2.5; }
+.f6s-tile .f6s-card       { stroke-width: 1.2; }
+.f6s-tile .f6s-coord      { stroke-width: 1.5; }
+.f6s-tile .f6s-coord-ring { stroke-width: 1; }
+.f6s-tile .f6s-peer       { stroke-width: 1.3; }
+.f6s-tile .f6s-flow       { stroke-width: 1.3; stroke-dasharray: 3.5 3; }
+.f6s-tile .f6s-loop       { stroke-width: 1.6; stroke-dasharray: 3.5 3.5; }
+
+/* Inline legend bar in how-to-read */
+.f6s-legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem 1.2rem;
+    margin: 0.8rem 0 1.2rem;
+    padding: 0.65rem 0.9rem;
+    font-size: 0.82rem;
+    background: var(--md-code-bg-color);
+    border-radius: 0.5rem;
+}
+
+.f6s-legend > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.f6s-dot {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    flex: none;
+}
+
+.f6s-dot-coord {
+    background: #f59e0b;
+    border: 1.5px solid #92400e;
+}
+
+.f6s-dot-peer {
+    background: #ffffff;
+    border: 1.8px solid #1e293b;
+}
+
+.f6s-line {
+    display: inline-block;
+    width: 22px;
+    border-top: 2px dashed #64748b;
+    flex: none;
+}
+
+.f6s-dot-circle {
+    width: 15px;
+    height: 15px;
+    background: rgba(16, 185, 129, 0.25);
+    border: 1.6px solid #10b981;
+}
+
+[data-md-color-scheme="slate"] .f6s-dot-peer {
+    background: #1e293b;
+    border-color: #f1f5f9;
+}
+
+[data-md-color-scheme="slate"] .f6s-dot-coord {
+    background: #fbbf24;
+    border-color: #fef3c7;
+}

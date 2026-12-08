@@ -1,0 +1,50 @@
+<figure class="f6a" tabindex="0">
+<svg viewBox="0 0 640 360" aria-hidden="true">
+  <!-- The board comes first and fills with cards (slots 0 to 2) -->
+  <g class="f6a-in-0">
+    <rect class="f6a-column" x="15" y="60" width="170" height="240"/>
+    <circle class="f6a-badge" cx="35" cy="88" r="6" style="--c:#01FF70"/>
+    <text class="f6a-label" x="105" y="93"><tspan data-l="en">Todo</tspan><tspan data-l="fr">À faire</tspan></text>
+    <rect class="f6a-card" x="25" y="110" width="150" height="44"/>
+    <circle class="f6a-badge" cx="40" cy="132" r="5" style="--c:var(--f6a-success)"/>
+    <line class="f6a-edge" x1="54" y1="132" x2="155" y2="132"/>
+  </g>
+  <g class="f6a-in-1">
+    <rect class="f6a-card" x="25" y="165" width="150" height="44"/>
+    <circle class="f6a-badge" cx="40" cy="187" r="5" style="--c:var(--f6a-success)"/>
+    <line class="f6a-edge" x1="54" y1="187" x2="145" y2="187"/>
+  </g>
+  <g class="f6a-in-2">
+    <rect class="f6a-card" x="25" y="220" width="150" height="44"/>
+    <circle class="f6a-badge" cx="40" cy="242" r="5" style="--c:var(--f6a-success)"/>
+    <line class="f6a-edge" x1="54" y1="242" x2="150" y2="242"/>
+  </g>
+  <!-- Then the branches grow as nested circles (slots 3 to 5) -->
+  <g class="f6a-breathe">
+    <circle class="f6a-circle f6a-lvl-0 f6a-in-3" cx="415" cy="182" r="160"/>
+    <g class="f6a-in-4">
+      <circle class="f6a-circle f6a-lvl-1" cx="475" cy="115" r="52"/>
+      <text class="f6a-label" x="475" y="90">Clients</text>
+    </g>
+    <g class="f6a-in-4">
+      <circle class="f6a-circle f6a-lvl-1" cx="500" cy="235" r="40"/>
+      <text class="f6a-label" x="500" y="240">Admin</text>
+    </g>
+    <g class="f6a-in-4">
+      <circle class="f6a-circle f6a-lvl-1" cx="365" cy="215" r="78"/>
+      <text class="f6a-label" x="365" y="166"><tspan data-l="en">Ideas</tspan><tspan data-l="fr">Idées</tspan></text>
+    </g>
+    <g class="f6a-in-5">
+      <circle class="f6a-circle f6a-lvl-2" cx="455" cy="128" r="14"/>
+      <circle class="f6a-circle f6a-lvl-2" cx="495" cy="128" r="14"/>
+      <circle class="f6a-circle f6a-lvl-2" cx="338" cy="222" r="22"/>
+      <circle class="f6a-circle f6a-lvl-2" cx="392" cy="222" r="22"/>
+      <circle class="f6a-circle f6a-lvl-2" cx="365" cy="265" r="16"/>
+    </g>
+  </g>
+  <!-- One card finds its branch (slot 6) -->
+  <g class="f6a-in-6">
+    <path class="f6a-edge f6a-flow" d="M177 187 C 240 187 250 222 314 222"/>
+  </g>
+</svg>
+</figure>
