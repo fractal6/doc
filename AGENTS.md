@@ -44,6 +44,7 @@ User documentation for [Fractale](https://fractale.co), published at https://doc
 - Quick help headings are linked from pages as `quick-help.md#<section>-<task>`, built from the TOML keys of `shorts/doc.*.toml` (same keys in EN and FR): rewording a header is safe, renaming a key means updating the links.
 - The left sidebar is the only menu: never set `hide: [navigation]` on a page.
 - An animated scene is followed by its user story (same text wherever it is used), and appears on at most one page per nav section.
+- Changing `theme.palette` in `mkdocs.yml` (options, scheme, primary or accent colour) means bumping `PALETTE_VERSION` in `overrides/main.html`, or returning visitors keep their saved old palette.
 - The starter kits in `guides/organisation-types` are the blueprint for a future organisation-template feature: keep their table shape.
 
 ## Commands

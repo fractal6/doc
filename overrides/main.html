@@ -1,6 +1,16 @@
 {% extends "base.html" %}
 {% block extrahead %}
   <link rel="apple-touch-icon" href="{{ 'assets/apple-touch-icon.png' | url }}">
+  <script>
+    // Palette: Material reapplies the visitor's saved palette over the config; drop it when PALETTE_VERSION changes.
+    try {
+      var PALETTE_VERSION = "2";
+      if (localStorage.getItem("f6-palette") !== PALETTE_VERSION) {
+        localStorage.removeItem(__md_scope.pathname + ".__palette");
+        localStorage.setItem("f6-palette", PALETTE_VERSION);
+      }
+    } catch (e) {}
+  </script>
   {% if page %}
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="{{ config.site_name }}">
